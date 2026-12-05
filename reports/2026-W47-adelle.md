@@ -191,3 +191,16 @@ Open checks:
 
 164,514 of the 182,448 triples have no gender. Probably many award holders aren't humans (films, bands, organisations), but compare with people.parquet to make sure the gender join works.
 Some award years are impossible (−39, 19577). Filter impossible years if award dates are used later.
+
+## 2026-12-5 - Evaluation cache #38
+
+I built `scripts/09_build_eval_cache.py`, which prepares everything needed for evaluation once, so every model is evaluated by the same rules.
+
+Read the frozen split and its manifest, so the cache uses the same settings as the split.
+Loaded the edge list, ID maps, split files, people table and covariates.
+Built the candidate sets: every award entity (P166) and every occupation entity (P106), so models only rank real awards instead of all 4.6M entities.
+Built the filter lists: for each val/test query, the person's other true awards, stored as sparse index lists, so a model isn't penalised for ranking another real award first.
+Built the group index: gender, region, training-graph degree and a degree bucket (1–10) for each query person.
+Saved everything to `data/cache/eval_p166_v1_seed42/` as small `.npy` files plus a manifest.
+Checked that the cache loads in under 10 s and that the group counts match the split.
+Wrote tests on a small fake graph that compare each step to a slow loop version, and ran the script on fake data about the size of the real data. All tests passed.
