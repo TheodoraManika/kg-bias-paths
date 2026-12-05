@@ -120,6 +120,12 @@ covariates: $(COVARIATES) ## 03: degrees, award counts, birth decade, degree dec
 $(COVARIATES): $(PEOPLE) $(W5M_FILES)
 	$(PY) scripts/03_compute_covariates.py --people $(PEOPLE) --out $(COVARIATES)
 
+SPLIT_SEED ?= 42
+SPLITS     := data/splits/p166_v1_seed$(SPLIT_SEED)/manifest.json
+splits: $(SPLITS) ## 04: frozen train/val/test split + val_dev5k
+$(SPLITS): $(EDGES) $(PEOPLE) $(COVARIATES)
+	$(PY) scripts/04_sample_and_split.py --seed $(SPLIT_SEED)
+
 # ---- clean-up -------------------------------------------------------------------------------
 
 # Removes what `make all` and `make graph-decade` build, so the next run rebuilds it. Never

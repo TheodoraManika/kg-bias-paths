@@ -1,0 +1,51 @@
+# Settings for the frozen P166 split (issue #25). Read by scripts/04_sample_and_split.py and
+# src/fairkg/data/split_builder.py. The seed is part of the output folder name, so a different
+# seed writes a NEW folder and never overwrites a frozen split.
+
+task_relation: P166            # the relation that is predicted (award received)
+nominated_relation: P1411      # "nominated for": removed for every val/test (person, award) pair
+sensitive_relations: [P21, P27]  # never training edges (gender, country of citizenship)
+drop_sensitive_from_train: true
+
+seed: 42                       # drives every random choice in the split
+val_fraction: 0.10             # share of the pool's P166 triples used for validation
+test_fraction: 0.10            # share used for testing (same as TEST_FRACTION in script 02)
+
+# ---- group-size guarantee --------------------------------------------------------------------
+min_test_per_group: 200        # test triples needed in every gender x region group
+# Regions are merged until each group has min_test_per_group / test_fraction * merge_safety_factor
+# triples in the pool. The factor leaves room for the few triples moved back to training.
+merge_safety_factor: 1.2
+analysed_genders: [male, female]   # compared directly; everyone else is reported descriptively
+exempt_regions: [no_region, multiple]  # not real regions: never merged, reported descriptively
+
+# ---- stratification ----------------------------------------------------------------------------
+# Strata = gender x region x degree decile x birth era x occupation. A stratum with fewer than
+# this many triples is merged into a coarser one (occupation, then era, then decile are dropped).
+min_stratum_size: 30
+
+# ---- "does each split look like the pool?" ---------------------------------------------------
+smd_threshold: 0.1             # every covariate must have |SMD| below this (plan: below about 0.1)
+smd_min_level_share: 0.005     # categories rarer than this are listed but do not gate (noise)
+fail_on_smd: true              # stop (and write nothing) if a split fails the SMD check
+
+# ---- fixed development validation sample ------------------------------------------------------
+dev_size: 5000                 # written as val_dev5k.npy
+
+# ---- inputs (relative to the repository root) -------------------------------------------------
+inputs:
+  sample: data/processed/people_v1_sample_oversample_seed42_n200000_awardkept.parquet
+  people: data/processed/people_v2.parquet
+  covariates: data/processed/covariates_v1.parquet
+
+columns:
+  id: id
+  gender: gender_status        # same column the stratified sampling uses
+  region_list: regions
+  birth_decade: birth_decade
+  occupation: occupation_class
+  degree: degree_noaward       # degree without award edges (the award edges are the outcome)
+  degree_decile: degree_noaward_decile
+
+output:
+  dir: data/splits             # -> data/splits/p166_v1_seed42/

@@ -1,0 +1,16 @@
+group,gender,region,pool,train,val,test,status
+female|002+009+142,female,002+009+142,3704,2964,370,370,ok
+female|019,female,019,10989,8791,1099,1099,ok
+female|150,female,150,9871,7897,987,987,ok
+female|multiple,female,multiple,1498,1198,150,150,descriptive_only
+female|no_region,female,no_region,924,740,92,92,descriptive_only
+male|002+009+142,male,002+009+142,14764,11812,1476,1476,ok
+male|019,male,019,45800,36640,4580,4580,ok
+male|150,male,150,69580,55664,6958,6958,ok
+male|multiple,male,multiple,6439,5151,644,644,ok_not_required
+male|no_region,male,no_region,6325,5061,632,632,ok_not_required
+other|002+009+142,other,002+009+142,21,17,2,2,descriptive_only
+other|019,other,019,54,44,5,5,descriptive_only
+other|150,other,150,25,21,2,2,descriptive_only
+other|multiple,other,multiple,7,5,1,1,descriptive_only
+other|no_region,other,no_region,8,6,1,1,descriptive_only
