@@ -1,0 +1,1549 @@
+measure,by,group,estimate,ci_low,ci_high,n_people,weighted_n
+award_rate,gender,female,0.067427,0.066424,0.068492,85746,256961.0
+award_rate,gender,male,0.065256,0.064792,0.065719,411800,1239751.0
+award_rate,gender,missing,0.00689,0.002848,0.011941,1016,1016.0
+award_rate,gender,multi_valued,0.07874,0.047445,0.114505,254,254.0
+award_rate,gender,other_value,0.048142,0.036424,0.060185,1184,1184.0
+occupation_rate:activism_civil_society,gender,female,0.018094,0.017143,0.018988,85746,256961.0
+occupation_rate:activism_civil_society,gender,male,0.005171,0.00495,0.005398,411800,1239751.0
+occupation_rate:activism_civil_society,gender,missing,0.0,0.0,0.0,1016,1016.0
+occupation_rate:activism_civil_society,gender,multi_valued,0.066929,0.039061,0.098859,254,254.0
+occupation_rate:activism_civil_society,gender,other_value,0.070946,0.05699,0.085932,1184,1184.0
+occupation_rate:business,gender,female,0.012665,0.011935,0.013453,85746,256961.0
+occupation_rate:business,gender,male,0.024464,0.02397,0.024955,411800,1239751.0
+occupation_rate:business,gender,missing,0.004921,0.001002,0.009608,1016,1016.0
+occupation_rate:business,gender,multi_valued,0.003937,0.0,0.012296,254,254.0
+occupation_rate:business,gender,other_value,0.005068,0.000882,0.009205,1184,1184.0
+occupation_rate:education,gender,female,0.010798,0.010097,0.011497,85746,256961.0
+occupation_rate:education,gender,male,0.005867,0.005636,0.006123,411800,1239751.0
+occupation_rate:education,gender,missing,0.0,0.0,0.0,1016,1016.0
+occupation_rate:education,gender,multi_valued,0.019685,0.003921,0.038964,254,254.0
+occupation_rate:education,gender,other_value,0.002534,0.0,0.00579,1184,1184.0
+occupation_rate:engineering_technology,gender,female,0.002635,0.002271,0.002985,85746,256961.0
+occupation_rate:engineering_technology,gender,male,0.013239,0.012879,0.013626,411800,1239751.0
+occupation_rate:engineering_technology,gender,missing,0.0,0.0,0.0,1016,1016.0
+occupation_rate:engineering_technology,gender,multi_valued,0.003937,0.0,0.012501,254,254.0
+occupation_rate:engineering_technology,gender,other_value,0.01098,0.005033,0.017198,1184,1184.0
+occupation_rate:film_tv_performing,gender,female,0.19071,0.18797,0.193352,85746,256961.0
+occupation_rate:film_tv_performing,gender,male,0.062111,0.061348,0.06288,411800,1239751.0
+occupation_rate:film_tv_performing,gender,missing,0.009843,0.004086,0.016479,1016,1016.0
+occupation_rate:film_tv_performing,gender,multi_valued,0.181102,0.130981,0.226954,254,254.0
+occupation_rate:film_tv_performing,gender,other_value,0.258446,0.234145,0.284284,1184,1184.0
+occupation_rate:humanities_social_sciences,gender,female,0.03672,0.035489,0.038044,85746,256961.0
+occupation_rate:humanities_social_sciences,gender,male,0.040788,0.040142,0.04141,411800,1239751.0
+occupation_rate:humanities_social_sciences,gender,missing,0.000984,0.0,0.003033,1016,1016.0
+occupation_rate:humanities_social_sciences,gender,multi_valued,0.023622,0.007462,0.043141,254,254.0
+occupation_rate:humanities_social_sciences,gender,other_value,0.021115,0.013501,0.029828,1184,1184.0
+occupation_rate:journalism_media,gender,female,0.032431,0.031195,0.033593,85746,256961.0
+occupation_rate:journalism_media,gender,male,0.020992,0.020547,0.021424,411800,1239751.0
+occupation_rate:journalism_media,gender,missing,0.002953,0.0,0.006945,1016,1016.0
+occupation_rate:journalism_media,gender,multi_valued,0.003937,0.0,0.013968,254,254.0
+occupation_rate:journalism_media,gender,other_value,0.032095,0.022653,0.042573,1184,1184.0
+occupation_rate:law,gender,female,0.017132,0.016262,0.018056,85746,256961.0
+occupation_rate:law,gender,male,0.03358,0.03296,0.034134,411800,1239751.0
+occupation_rate:law,gender,missing,0.000984,0.0,0.003043,1016,1016.0
+occupation_rate:law,gender,multi_valued,0.007874,0.0,0.020749,254,254.0
+occupation_rate:law,gender,other_value,0.01098,0.005295,0.01695,1184,1184.0
+occupation_rate:literature,gender,female,0.100743,0.098639,0.10275,85746,256961.0
+occupation_rate:literature,gender,male,0.053095,0.052385,0.053816,411800,1239751.0
+occupation_rate:literature,gender,missing,0.009843,0.004775,0.016395,1016,1016.0
+occupation_rate:literature,gender,multi_valued,0.165354,0.126529,0.214881,254,254.0
+occupation_rate:literature,gender,other_value,0.125,0.105353,0.145286,1184,1184.0
+occupation_rate:medicine,gender,female,0.013259,0.012469,0.014056,85746,256961.0
+occupation_rate:medicine,gender,male,0.012171,0.011832,0.012501,411800,1239751.0
+occupation_rate:medicine,gender,missing,0.00689,0.002856,0.012233,1016,1016.0
+occupation_rate:medicine,gender,multi_valued,0.007874,0.0,0.020165,254,254.0
+occupation_rate:medicine,gender,other_value,0.012669,0.006677,0.019697,1184,1184.0
+occupation_rate:military_security,gender,female,0.004864,0.00443,0.005308,85746,256961.0
+occupation_rate:military_security,gender,male,0.036666,0.036128,0.037216,411800,1239751.0
+occupation_rate:military_security,gender,missing,0.003937,0.000965,0.008105,1016,1016.0
+occupation_rate:military_security,gender,multi_valued,0.011811,0.0,0.028174,254,254.0
+occupation_rate:military_security,gender,other_value,0.014358,0.007929,0.020445,1184,1184.0
+occupation_rate:music,gender,female,0.092859,0.090811,0.094879,85746,256961.0
+occupation_rate:music,gender,male,0.062329,0.06151,0.063181,411800,1239751.0
+occupation_rate:music,gender,missing,0.017717,0.010307,0.025458,1016,1016.0
+occupation_rate:music,gender,multi_valued,0.173228,0.129253,0.220541,254,254.0
+occupation_rate:music,gender,other_value,0.164696,0.143103,0.185033,1184,1184.0
+occupation_rate:natural_sciences,gender,female,0.029461,0.02832,0.030651,85746,256961.0
+occupation_rate:natural_sciences,gender,male,0.041267,0.040656,0.041843,411800,1239751.0
+occupation_rate:natural_sciences,gender,missing,0.000984,0.0,0.003071,1016,1016.0
+occupation_rate:natural_sciences,gender,multi_valued,0.070866,0.041041,0.102583,254,254.0
+occupation_rate:natural_sciences,gender,other_value,0.027027,0.018229,0.036411,1184,1184.0
+occupation_rate:no_occupation,gender,female,0.035166,0.033871,0.036403,85746,256961.0
+occupation_rate:no_occupation,gender,male,0.039085,0.038468,0.039712,411800,1239751.0
+occupation_rate:no_occupation,gender,missing,0.905512,0.887,0.923079,1016,1016.0
+occupation_rate:no_occupation,gender,multi_valued,0.015748,0.003745,0.032261,254,254.0
+occupation_rate:no_occupation,gender,other_value,0.029561,0.020627,0.039186,1184,1184.0
+occupation_rate:nobility_royalty,gender,female,0.01081,0.010011,0.011517,85746,256961.0
+occupation_rate:nobility_royalty,gender,male,0.00792,0.00763,0.008199,411800,1239751.0
+occupation_rate:nobility_royalty,gender,missing,0.000984,0.0,0.003049,1016,1016.0
+occupation_rate:nobility_royalty,gender,multi_valued,0.0,0.0,0.0,254,254.0
+occupation_rate:nobility_royalty,gender,other_value,0.0,0.0,0.0,1184,1184.0
+occupation_rate:other,gender,female,0.025196,0.024053,0.026273,85746,256961.0
+occupation_rate:other,gender,male,0.019127,0.018684,0.019549,411800,1239751.0
+occupation_rate:other,gender,missing,0.011811,0.005642,0.017985,1016,1016.0
+occupation_rate:other,gender,multi_valued,0.047244,0.022057,0.074359,254,254.0
+occupation_rate:other,gender,other_value,0.065878,0.052497,0.079801,1184,1184.0
+occupation_rate:politics_government,gender,female,0.069516,0.06768,0.071399,85746,256961.0
+occupation_rate:politics_government,gender,male,0.101828,0.100859,0.102811,411800,1239751.0
+occupation_rate:politics_government,gender,missing,0.000984,0.0,0.003089,1016,1016.0
+occupation_rate:politics_government,gender,multi_valued,0.03937,0.017234,0.065134,254,254.0
+occupation_rate:politics_government,gender,other_value,0.026182,0.016895,0.035873,1184,1184.0
+occupation_rate:religion,gender,female,0.007324,0.006792,0.007955,85746,256961.0
+occupation_rate:religion,gender,male,0.029726,0.029127,0.030282,411800,1239751.0
+occupation_rate:religion,gender,missing,0.0,0.0,0.0,1016,1016.0
+occupation_rate:religion,gender,multi_valued,0.007874,0.0,0.021647,254,254.0
+occupation_rate:religion,gender,other_value,0.007601,0.003342,0.012943,1184,1184.0
+occupation_rate:sports,gender,female,0.23274,0.229752,0.235609,85746,256961.0
+occupation_rate:sports,gender,male,0.34252,0.341059,0.344059,411800,1239751.0
+occupation_rate:sports,gender,missing,0.01378,0.00671,0.021465,1016,1016.0
+occupation_rate:sports,gender,multi_valued,0.031496,0.012395,0.055123,254,254.0
+occupation_rate:sports,gender,other_value,0.043919,0.03215,0.055025,1184,1184.0
+occupation_rate:visual_arts_design,gender,female,0.056877,0.055256,0.058452,85746,256961.0
+occupation_rate:visual_arts_design,gender,male,0.048054,0.047362,0.048774,411800,1239751.0
+occupation_rate:visual_arts_design,gender,missing,0.007874,0.002907,0.013389,1016,1016.0
+occupation_rate:visual_arts_design,gender,multi_valued,0.11811,0.078637,0.158301,254,254.0
+occupation_rate:visual_arts_design,gender,other_value,0.070946,0.05624,0.085527,1184,1184.0
+degree_mean,gender,female,6.094494,6.053478,6.139992,85746,256961.0
+degree_mean,gender,male,6.617718,6.5964,6.637237,411800,1239751.0
+degree_mean,gender,missing,2.616142,2.161214,3.236673,1016,1016.0
+degree_mean,gender,multi_valued,5.232283,4.575457,5.960463,254,254.0
+degree_mean,gender,other_value,5.552365,5.178812,5.973664,1184,1184.0
+degree_median,gender,female,5.0,4.0,5.0,85746,256961.0
+degree_median,gender,male,5.0,5.0,5.0,411800,1239751.0
+degree_median,gender,missing,1.0,1.0,1.0,1016,1016.0
+degree_median,gender,multi_valued,4.0,3.0,4.0,254,254.0
+degree_median,gender,other_value,4.0,4.0,4.0,1184,1184.0
+degree_p90,gender,female,11.0,11.0,11.0,85746,256961.0
+degree_p90,gender,male,12.0,12.0,12.0,411800,1239751.0
+degree_p90,gender,missing,4.0,4.0,5.0,1016,1016.0
+degree_p90,gender,multi_valued,10.0,9.0,13.0,254,254.0
+degree_p90,gender,other_value,10.0,10.0,12.0,1184,1184.0
+n_facts_mean,gender,female,4.885967,4.864688,4.907788,85746,256961.0
+n_facts_mean,gender,male,5.809672,5.797878,5.821428,411800,1239751.0
+n_facts_mean,gender,missing,1.923228,1.825259,2.046562,1016,1016.0
+n_facts_mean,gender,multi_valued,4.125984,3.789842,4.494299,254,254.0
+n_facts_mean,gender,other_value,4.540541,4.348998,4.738293,1184,1184.0
+n_facts_median,gender,female,4.0,4.0,4.0,85746,256961.0
+n_facts_median,gender,male,5.0,5.0,5.0,411800,1239751.0
+n_facts_median,gender,missing,1.0,1.0,1.0,1016,1016.0
+n_facts_median,gender,multi_valued,3.0,3.0,4.0,254,254.0
+n_facts_median,gender,other_value,4.0,4.0,4.0,1184,1184.0
+award_rate,region,002,0.020442,0.019167,0.02179,13126,43685.0
+award_rate,region,009,0.052867,0.051068,0.054805,18869,58203.0
+award_rate,region,019,0.073153,0.072415,0.073967,159914,471791.0
+award_rate,region,142,0.056854,0.055686,0.058084,51266,156892.0
+award_rate,region,150,0.08041,0.07963,0.081185,177990,518366.0
+award_rate,region,multiple,0.135494,0.130667,0.140105,10128,26444.0
+award_rate,region,no_region,0.025216,0.024531,0.025914,68707,223785.0
+occupation_rate:activism_civil_society,region,002,0.013601,0.011701,0.015584,13126,43685.0
+occupation_rate:activism_civil_society,region,009,0.015364,0.013635,0.017156,18869,58203.0
+occupation_rate:activism_civil_society,region,019,0.006948,0.006505,0.007366,159914,471791.0
+occupation_rate:activism_civil_society,region,142,0.010086,0.009165,0.01096,51266,156892.0
+occupation_rate:activism_civil_society,region,150,0.005481,0.005121,0.005883,177990,518366.0
+occupation_rate:activism_civil_society,region,multiple,0.009101,0.007067,0.011156,10128,26444.0
+occupation_rate:activism_civil_society,region,no_region,0.00773,0.007034,0.00843,68707,223785.0
+occupation_rate:business,region,002,0.016353,0.014086,0.018628,13126,43685.0
+occupation_rate:business,region,009,0.019382,0.017304,0.021428,18869,58203.0
+occupation_rate:business,region,019,0.028285,0.027432,0.029174,159914,471791.0
+occupation_rate:business,region,142,0.018434,0.017157,0.019708,51266,156892.0
+occupation_rate:business,region,150,0.015736,0.01511,0.016315,177990,518366.0
+occupation_rate:business,region,multiple,0.02699,0.023728,0.0305,10128,26444.0
+occupation_rate:business,region,no_region,0.029696,0.028396,0.03106,68707,223785.0
+occupation_rate:education,region,002,0.005533,0.004317,0.006933,13126,43685.0
+occupation_rate:education,region,009,0.006902,0.005737,0.008134,18869,58203.0
+occupation_rate:education,region,019,0.008096,0.00766,0.008562,159914,471791.0
+occupation_rate:education,region,142,0.005713,0.005086,0.006424,51266,156892.0
+occupation_rate:education,region,150,0.004825,0.004497,0.005184,177990,518366.0
+occupation_rate:education,region,multiple,0.008243,0.006452,0.010149,10128,26444.0
+occupation_rate:education,region,no_region,0.008838,0.008114,0.009593,68707,223785.0
+occupation_rate:engineering_technology,region,002,0.006476,0.00508,0.007909,13126,43685.0
+occupation_rate:engineering_technology,region,009,0.008349,0.006931,0.009718,18869,58203.0
+occupation_rate:engineering_technology,region,019,0.012357,0.011799,0.012892,159914,471791.0
+occupation_rate:engineering_technology,region,142,0.006345,0.005581,0.007122,51266,156892.0
+occupation_rate:engineering_technology,region,150,0.010885,0.010373,0.011395,177990,518366.0
+occupation_rate:engineering_technology,region,multiple,0.014892,0.012268,0.017427,10128,26444.0
+occupation_rate:engineering_technology,region,no_region,0.015523,0.014573,0.016542,68707,223785.0
+occupation_rate:film_tv_performing,region,002,0.038074,0.034897,0.04141,13126,43685.0
+occupation_rate:film_tv_performing,region,009,0.06362,0.060151,0.067539,18869,58203.0
+occupation_rate:film_tv_performing,region,019,0.105166,0.103545,0.106736,159914,471791.0
+occupation_rate:film_tv_performing,region,142,0.140649,0.13751,0.143784,51266,156892.0
+occupation_rate:film_tv_performing,region,150,0.07273,0.071526,0.073922,177990,518366.0
+occupation_rate:film_tv_performing,region,multiple,0.114662,0.108543,0.121492,10128,26444.0
+occupation_rate:film_tv_performing,region,no_region,0.038369,0.036966,0.039919,68707,223785.0
+occupation_rate:humanities_social_sciences,region,002,0.019338,0.016938,0.021709,13126,43685.0
+occupation_rate:humanities_social_sciences,region,009,0.019693,0.017615,0.02198,18869,58203.0
+occupation_rate:humanities_social_sciences,region,019,0.036728,0.035723,0.037646,159914,471791.0
+occupation_rate:humanities_social_sciences,region,142,0.028319,0.026793,0.029815,51266,156892.0
+occupation_rate:humanities_social_sciences,region,150,0.048467,0.047463,0.049518,177990,518366.0
+occupation_rate:humanities_social_sciences,region,multiple,0.06028,0.055719,0.065474,10128,26444.0
+occupation_rate:humanities_social_sciences,region,no_region,0.042695,0.041298,0.04428,68707,223785.0
+occupation_rate:journalism_media,region,002,0.013283,0.011595,0.015428,13126,43685.0
+occupation_rate:journalism_media,region,009,0.024934,0.022569,0.027204,18869,58203.0
+occupation_rate:journalism_media,region,019,0.030601,0.029694,0.031432,159914,471791.0
+occupation_rate:journalism_media,region,142,0.014391,0.01339,0.015495,51266,156892.0
+occupation_rate:journalism_media,region,150,0.019824,0.019148,0.020464,177990,518366.0
+occupation_rate:journalism_media,region,multiple,0.023378,0.020232,0.026665,10128,26444.0
+occupation_rate:journalism_media,region,no_region,0.02136,0.020198,0.022451,68707,223785.0
+occupation_rate:law,region,002,0.019805,0.017503,0.022256,13126,43685.0
+occupation_rate:law,region,009,0.022828,0.020733,0.025067,18869,58203.0
+occupation_rate:law,region,019,0.056573,0.055334,0.057776,159914,471791.0
+occupation_rate:law,region,142,0.018242,0.016997,0.01949,51266,156892.0
+occupation_rate:law,region,150,0.016646,0.016049,0.017242,177990,518366.0
+occupation_rate:law,region,multiple,0.013965,0.011423,0.016502,10128,26444.0
+occupation_rate:law,region,no_region,0.023704,0.022656,0.024924,68707,223785.0
+occupation_rate:literature,region,002,0.046183,0.042642,0.050194,13126,43685.0
+occupation_rate:literature,region,009,0.036618,0.033936,0.039422,18869,58203.0
+occupation_rate:literature,region,019,0.058552,0.057412,0.059693,159914,471791.0
+occupation_rate:literature,region,142,0.066913,0.064812,0.069114,51266,156892.0
+occupation_rate:literature,region,150,0.061968,0.060741,0.06312,177990,518366.0
+occupation_rate:literature,region,multiple,0.075591,0.070217,0.081022,10128,26444.0
+occupation_rate:literature,region,no_region,0.069348,0.067516,0.071241,68707,223785.0
+occupation_rate:medicine,region,002,0.008642,0.007042,0.010423,13126,43685.0
+occupation_rate:medicine,region,009,0.013783,0.012065,0.015466,18869,58203.0
+occupation_rate:medicine,region,019,0.010673,0.010158,0.011189,159914,471791.0
+occupation_rate:medicine,region,142,0.007548,0.006783,0.008269,51266,156892.0
+occupation_rate:medicine,region,150,0.013015,0.012467,0.013624,177990,518366.0
+occupation_rate:medicine,region,multiple,0.014995,0.012365,0.017693,10128,26444.0
+occupation_rate:medicine,region,no_region,0.017775,0.016778,0.018834,68707,223785.0
+occupation_rate:military_security,region,002,0.02035,0.018079,0.022817,13126,43685.0
+occupation_rate:military_security,region,009,0.013919,0.012422,0.015484,18869,58203.0
+occupation_rate:military_security,region,019,0.02338,0.022745,0.024025,159914,471791.0
+occupation_rate:military_security,region,142,0.032688,0.031204,0.034313,51266,156892.0
+occupation_rate:military_security,region,150,0.036482,0.035679,0.037327,177990,518366.0
+occupation_rate:military_security,region,multiple,0.019312,0.016681,0.022005,10128,26444.0
+occupation_rate:military_security,region,no_region,0.042231,0.0407,0.043723,68707,223785.0
+occupation_rate:music,region,002,0.043884,0.040206,0.047368,13126,43685.0
+occupation_rate:music,region,009,0.045335,0.042412,0.048824,18869,58203.0
+occupation_rate:music,region,019,0.086859,0.085368,0.088512,159914,471791.0
+occupation_rate:music,region,142,0.061172,0.058921,0.063351,51266,156892.0
+occupation_rate:music,region,150,0.070813,0.069525,0.072059,177990,518366.0
+occupation_rate:music,region,multiple,0.07189,0.066085,0.077823,10128,26444.0
+occupation_rate:music,region,no_region,0.034185,0.03283,0.035543,68707,223785.0
+occupation_rate:natural_sciences,region,002,0.014222,0.012262,0.016347,13126,43685.0
+occupation_rate:natural_sciences,region,009,0.030378,0.028016,0.032689,18869,58203.0
+occupation_rate:natural_sciences,region,019,0.037438,0.036517,0.038328,159914,471791.0
+occupation_rate:natural_sciences,region,142,0.02493,0.023578,0.026102,51266,156892.0
+occupation_rate:natural_sciences,region,150,0.044774,0.043778,0.045718,177990,518366.0
+occupation_rate:natural_sciences,region,multiple,0.077376,0.072241,0.08275,10128,26444.0
+occupation_rate:natural_sciences,region,no_region,0.042733,0.041242,0.044342,68707,223785.0
+occupation_rate:no_occupation,region,002,0.019022,0.016479,0.021493,13126,43685.0
+occupation_rate:no_occupation,region,009,0.019718,0.017521,0.021866,18869,58203.0
+occupation_rate:no_occupation,region,019,0.017804,0.017114,0.018479,159914,471791.0
+occupation_rate:no_occupation,region,142,0.02817,0.026628,0.029672,51266,156892.0
+occupation_rate:no_occupation,region,150,0.012938,0.012384,0.013509,177990,518366.0
+occupation_rate:no_occupation,region,multiple,0.005277,0.003721,0.00685,10128,26444.0
+occupation_rate:no_occupation,region,no_region,0.16447,0.161776,0.167481,68707,223785.0
+occupation_rate:nobility_royalty,region,002,0.008731,0.00717,0.010351,13126,43685.0
+occupation_rate:nobility_royalty,region,009,0.000947,0.000545,0.00148,18869,58203.0
+occupation_rate:nobility_royalty,region,019,0.000618,0.000488,0.00076,159914,471791.0
+occupation_rate:nobility_royalty,region,142,0.010607,0.0097,0.011572,51266,156892.0
+occupation_rate:nobility_royalty,region,150,0.008714,0.008267,0.009136,177990,518366.0
+occupation_rate:nobility_royalty,region,multiple,0.001798,0.000943,0.002724,10128,26444.0
+occupation_rate:nobility_royalty,region,no_region,0.025208,0.023957,0.026444,68707,223785.0
+occupation_rate:other,region,002,0.010531,0.008877,0.012329,13126,43685.0
+occupation_rate:other,region,009,0.022494,0.02034,0.024649,18869,58203.0
+occupation_rate:other,region,019,0.017121,0.016469,0.017739,159914,471791.0
+occupation_rate:other,region,142,0.016916,0.015745,0.018015,51266,156892.0
+occupation_rate:other,region,150,0.017175,0.016556,0.017803,177990,518366.0
+occupation_rate:other,region,multiple,0.014233,0.011458,0.016622,10128,26444.0
+occupation_rate:other,region,no_region,0.038024,0.036523,0.039542,68707,223785.0
+occupation_rate:politics_government,region,002,0.178079,0.171875,0.184746,13126,43685.0
+occupation_rate:politics_government,region,009,0.121541,0.116394,0.126557,18869,58203.0
+occupation_rate:politics_government,region,019,0.106639,0.10493,0.108314,159914,471791.0
+occupation_rate:politics_government,region,142,0.144534,0.141496,0.147538,51266,156892.0
+occupation_rate:politics_government,region,150,0.071723,0.070458,0.073087,177990,518366.0
+occupation_rate:politics_government,region,multiple,0.051764,0.047278,0.056741,10128,26444.0
+occupation_rate:politics_government,region,no_region,0.079353,0.07719,0.081385,68707,223785.0
+occupation_rate:religion,region,002,0.017456,0.015338,0.019681,13126,43685.0
+occupation_rate:religion,region,009,0.00803,0.00673,0.009391,18869,58203.0
+occupation_rate:religion,region,019,0.011591,0.011035,0.012164,159914,471791.0
+occupation_rate:religion,region,142,0.012818,0.011816,0.013816,51266,156892.0
+occupation_rate:religion,region,150,0.025663,0.024885,0.026525,177990,518366.0
+occupation_rate:religion,region,multiple,0.016609,0.013854,0.019448,10128,26444.0
+occupation_rate:religion,region,no_region,0.072813,0.070816,0.074885,68707,223785.0
+occupation_rate:sports,region,002,0.480961,0.471488,0.489256,13126,43685.0
+occupation_rate:sports,region,009,0.467552,0.460073,0.47506,18869,58203.0
+occupation_rate:sports,region,019,0.300946,0.298433,0.303263,159914,471791.0
+occupation_rate:sports,region,142,0.319152,0.315052,0.323593,51266,156892.0
+occupation_rate:sports,region,150,0.380027,0.377591,0.382341,177990,518366.0
+occupation_rate:sports,region,multiple,0.318692,0.308352,0.328758,10128,26444.0
+occupation_rate:sports,region,no_region,0.173459,0.170505,0.176597,68707,223785.0
+occupation_rate:visual_arts_design,region,002,0.019477,0.016919,0.022104,13126,43685.0
+occupation_rate:visual_arts_design,region,009,0.038613,0.035738,0.041422,18869,58203.0
+occupation_rate:visual_arts_design,region,019,0.043624,0.042542,0.044644,159914,471791.0
+occupation_rate:visual_arts_design,region,142,0.032371,0.030746,0.034046,51266,156892.0
+occupation_rate:visual_arts_design,region,150,0.062112,0.06085,0.063297,177990,518366.0
+occupation_rate:visual_arts_design,region,multiple,0.060949,0.055466,0.065847,10128,26444.0
+occupation_rate:visual_arts_design,region,no_region,0.052484,0.050813,0.054189,68707,223785.0
+degree_mean,region,002,5.25644,5.187264,5.329894,13126,43685.0
+degree_mean,region,009,4.621685,4.575399,4.671474,18869,58203.0
+degree_mean,region,019,6.945003,6.90903,6.979958,159914,471791.0
+degree_mean,region,142,5.800505,5.738924,5.860124,51266,156892.0
+degree_mean,region,150,7.657002,7.623089,7.691937,177990,518366.0
+degree_mean,region,multiple,9.526395,9.330437,9.737229,10128,26444.0
+degree_mean,region,no_region,3.908299,3.878724,3.943228,68707,223785.0
+degree_median,region,002,4.0,4.0,4.0,13126,43685.0
+degree_median,region,009,4.0,4.0,4.0,18869,58203.0
+degree_median,region,019,5.0,5.0,5.0,159914,471791.0
+degree_median,region,142,4.0,4.0,4.0,51266,156892.0
+degree_median,region,150,6.0,6.0,6.0,177990,518366.0
+degree_median,region,multiple,7.0,7.0,7.0,10128,26444.0
+degree_median,region,no_region,3.0,3.0,3.0,68707,223785.0
+degree_p90,region,002,11.0,11.0,11.0,13126,43685.0
+degree_p90,region,009,8.0,8.0,8.0,18869,58203.0
+degree_p90,region,019,12.0,12.0,12.0,159914,471791.0
+degree_p90,region,142,11.0,11.0,11.0,51266,156892.0
+degree_p90,region,150,14.0,14.0,14.0,177990,518366.0
+degree_p90,region,multiple,17.0,17.0,17.0,10128,26444.0
+degree_p90,region,no_region,7.0,7.0,7.0,68707,223785.0
+n_facts_mean,region,002,5.065591,5.002916,5.138222,13126,43685.0
+n_facts_mean,region,009,4.295939,4.257211,4.33456,18869,58203.0
+n_facts_mean,region,019,5.882327,5.865996,5.897965,159914,471791.0
+n_facts_mean,region,142,4.732655,4.704566,4.764512,51266,156892.0
+n_facts_mean,region,150,6.72813,6.707263,6.749167,177990,518366.0
+n_facts_mean,region,multiple,7.737636,7.633333,7.831552,10128,26444.0
+n_facts_mean,region,no_region,3.508313,3.487771,3.530353,68707,223785.0
+n_facts_median,region,002,4.0,4.0,4.0,13126,43685.0
+n_facts_median,region,009,4.0,4.0,4.0,18869,58203.0
+n_facts_median,region,019,5.0,5.0,5.0,159914,471791.0
+n_facts_median,region,142,4.0,4.0,4.0,51266,156892.0
+n_facts_median,region,150,6.0,6.0,6.0,177990,518366.0
+n_facts_median,region,multiple,6.0,6.0,7.0,10128,26444.0
+n_facts_median,region,no_region,3.0,3.0,3.0,68707,223785.0
+award_rate,gender_x_region,female|002,0.028538,0.024932,0.032545,2358,7709.0
+award_rate,gender_x_region,female|009,0.055898,0.051453,0.060368,3854,11843.0
+award_rate,gender_x_region,female|019,0.084554,0.082487,0.086649,30161,87187.0
+award_rate,gender_x_region,female|142,0.055881,0.053385,0.058763,10716,32927.0
+award_rate,gender_x_region,female|150,0.069741,0.0679,0.071501,27808,82921.0
+award_rate,gender_x_region,female|multiple,0.138925,0.128083,0.14984,2055,5341.0
+award_rate,gender_x_region,female|no_region,0.024352,0.022453,0.026183,8794,29033.0
+award_rate,gender_x_region,male|002,0.018663,0.017231,0.020095,10745,35953.0
+award_rate,gender_x_region,male|009,0.052122,0.049996,0.054334,14950,46295.0
+award_rate,gender_x_region,male|019,0.070614,0.069776,0.071504,128954,383805.0
+award_rate,gender_x_region,male|142,0.057076,0.055756,0.058393,40403,123818.0
+award_rate,gender_x_region,male|150,0.082461,0.081579,0.083316,149890,435153.0
+award_rate,gender_x_region,male|multiple,0.134586,0.129443,0.140127,8042,21072.0
+award_rate,gender_x_region,male|no_region,0.025452,0.024684,0.026209,58816,193655.0
+award_rate,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+award_rate,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+award_rate,gender_x_region,missing|142,0.090909,0.0,0.307692,11,11.0
+award_rate,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+award_rate,gender_x_region,missing|no_region,0.006141,0.00202,0.011364,977,977.0
+award_rate,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+award_rate,gender_x_region,multi_valued|009,0.083333,0.0,0.285714,12,12.0
+award_rate,gender_x_region,multi_valued|019,0.061404,0.023367,0.103462,114,114.0
+award_rate,gender_x_region,multi_valued|142,0.166667,0.063797,0.297365,42,42.0
+award_rate,gender_x_region,multi_valued|150,0.086957,0.01999,0.177448,46,46.0
+award_rate,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+award_rate,gender_x_region,multi_valued|no_region,0.032258,0.0,0.115385,31,31.0
+award_rate,gender_x_region,other_value|002,0.133333,0.0,0.333333,15,15.0
+award_rate,gender_x_region,other_value|009,0.018868,0.0,0.0625,53,53.0
+award_rate,gender_x_region,other_value|019,0.047904,0.032203,0.065186,668,668.0
+award_rate,gender_x_region,other_value|142,0.053191,0.011625,0.102273,94,94.0
+award_rate,gender_x_region,other_value|150,0.05042,0.023529,0.078512,238,238.0
+award_rate,gender_x_region,other_value|multiple,0.185185,0.041667,0.346154,27,27.0
+award_rate,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:activism_civil_society,gender_x_region,female|002,0.038988,0.031709,0.046456,2358,7709.0
+occupation_rate:activism_civil_society,gender_x_region,female|009,0.027093,0.022083,0.031741,3854,11843.0
+occupation_rate:activism_civil_society,gender_x_region,female|019,0.021034,0.019275,0.022742,30161,87187.0
+occupation_rate:activism_civil_society,gender_x_region,female|142,0.017307,0.015073,0.019832,10716,32927.0
+occupation_rate:activism_civil_society,gender_x_region,female|150,0.012729,0.011346,0.014114,27808,82921.0
+occupation_rate:activism_civil_society,gender_x_region,female|multiple,0.015855,0.01056,0.022053,2055,5341.0
+occupation_rate:activism_civil_society,gender_x_region,female|no_region,0.01667,0.013986,0.019518,8794,29033.0
+occupation_rate:activism_civil_society,gender_x_region,male|002,0.008055,0.006419,0.009804,10745,35953.0
+occupation_rate:activism_civil_society,gender_x_region,male|009,0.012256,0.010544,0.014231,14950,46295.0
+occupation_rate:activism_civil_society,gender_x_region,male|019,0.003588,0.003251,0.003937,128954,383805.0
+occupation_rate:activism_civil_society,gender_x_region,male|142,0.008088,0.007118,0.008978,40403,123818.0
+occupation_rate:activism_civil_society,gender_x_region,male|150,0.004083,0.00374,0.004434,149890,435153.0
+occupation_rate:activism_civil_society,gender_x_region,male|multiple,0.007355,0.005256,0.009575,8042,21072.0
+occupation_rate:activism_civil_society,gender_x_region,male|no_region,0.006418,0.005717,0.007085,58816,193655.0
+occupation_rate:activism_civil_society,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:activism_civil_society,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:activism_civil_society,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:activism_civil_society,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:activism_civil_society,gender_x_region,missing|no_region,0.0,0.0,0.0,977,977.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|002,0.2,0.0,0.666667,5,5.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|009,0.25,0.0,0.5,12,12.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|019,0.052632,0.01612,0.097094,114,114.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|142,0.047619,0.0,0.121231,42,42.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|150,0.086957,0.018182,0.170749,46,46.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|multiple,0.25,0.0,1.0,4,4.0
+occupation_rate:activism_civil_society,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|002,0.2,0.0,0.428571,15,15.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|009,0.056604,0.0,0.122458,53,53.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|019,0.091317,0.069657,0.114455,668,668.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|142,0.095745,0.041237,0.158441,94,94.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|150,0.021008,0.004253,0.040008,238,238.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:activism_civil_society,gender_x_region,other_value|no_region,0.033708,0.0,0.081654,89,89.0
+occupation_rate:business,gender_x_region,female|002,0.02186,0.015978,0.028053,2358,7709.0
+occupation_rate:business,gender_x_region,female|009,0.013841,0.009964,0.017983,3854,11843.0
+occupation_rate:business,gender_x_region,female|019,0.013588,0.012288,0.014826,30161,87187.0
+occupation_rate:business,gender_x_region,female|142,0.009663,0.007837,0.011515,10716,32927.0
+occupation_rate:business,gender_x_region,female|150,0.008334,0.007267,0.009393,27808,82921.0
+occupation_rate:business,gender_x_region,female|multiple,0.013285,0.008047,0.019105,2055,5341.0
+occupation_rate:business,gender_x_region,female|no_region,0.02263,0.019595,0.025833,8794,29033.0
+occupation_rate:business,gender_x_region,male|002,0.015182,0.012869,0.017602,10745,35953.0
+occupation_rate:business,gender_x_region,male|009,0.020826,0.018431,0.023285,14950,46295.0
+occupation_rate:business,gender_x_region,male|019,0.031665,0.030653,0.032674,128954,383805.0
+occupation_rate:business,gender_x_region,male|142,0.020789,0.019307,0.022288,40403,123818.0
+occupation_rate:business,gender_x_region,male|150,0.017157,0.016462,0.017831,149890,435153.0
+occupation_rate:business,gender_x_region,male|multiple,0.030504,0.026771,0.034665,8042,21072.0
+occupation_rate:business,gender_x_region,male|no_region,0.030898,0.029428,0.032396,58816,193655.0
+occupation_rate:business,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:business,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:business,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:business,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:business,gender_x_region,missing|no_region,0.005118,0.001039,0.009991,977,977.0
+occupation_rate:business,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:business,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:business,gender_x_region,multi_valued|019,0.008772,0.0,0.027778,114,114.0
+occupation_rate:business,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:business,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:business,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:business,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:business,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:business,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:business,gender_x_region,other_value|019,0.008982,0.001584,0.016273,668,668.0
+occupation_rate:business,gender_x_region,other_value|142,0.0,0.0,0.0,94,94.0
+occupation_rate:business,gender_x_region,other_value|150,0.0,0.0,0.0,238,238.0
+occupation_rate:business,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:business,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:education,gender_x_region,female|002,0.004682,0.00226,0.007838,2358,7709.0
+occupation_rate:education,gender_x_region,female|009,0.015179,0.011291,0.019062,3854,11843.0
+occupation_rate:education,gender_x_region,female|019,0.014082,0.012731,0.01546,30161,87187.0
+occupation_rate:education,gender_x_region,female|142,0.008103,0.006545,0.009874,10716,32927.0
+occupation_rate:education,gender_x_region,female|150,0.006726,0.005736,0.007725,27808,82921.0
+occupation_rate:education,gender_x_region,female|multiple,0.01317,0.007802,0.018673,2055,5341.0
+occupation_rate:education,gender_x_region,female|no_region,0.015022,0.012566,0.017564,8794,29033.0
+occupation_rate:education,gender_x_region,male|002,0.005719,0.004322,0.007194,10745,35953.0
+occupation_rate:education,gender_x_region,male|009,0.004794,0.003731,0.005917,14950,46295.0
+occupation_rate:education,gender_x_region,male|019,0.006742,0.006288,0.007192,128954,383805.0
+occupation_rate:education,gender_x_region,male|142,0.00506,0.004385,0.005805,40403,123818.0
+occupation_rate:education,gender_x_region,male|150,0.004464,0.004115,0.004833,149890,435153.0
+occupation_rate:education,gender_x_region,male|multiple,0.007006,0.005239,0.009006,8042,21072.0
+occupation_rate:education,gender_x_region,male|no_region,0.007961,0.007258,0.008735,58816,193655.0
+occupation_rate:education,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:education,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:education,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:education,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:education,gender_x_region,missing|no_region,0.0,0.0,0.0,977,977.0
+occupation_rate:education,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:education,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:education,gender_x_region,multi_valued|019,0.017544,0.0,0.045882,114,114.0
+occupation_rate:education,gender_x_region,multi_valued|142,0.047619,0.0,0.121951,42,42.0
+occupation_rate:education,gender_x_region,multi_valued|150,0.021739,0.0,0.070175,46,46.0
+occupation_rate:education,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:education,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:education,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:education,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:education,gender_x_region,other_value|019,0.002994,0.0,0.007611,668,668.0
+occupation_rate:education,gender_x_region,other_value|142,0.010638,0.0,0.034915,94,94.0
+occupation_rate:education,gender_x_region,other_value|150,0.0,0.0,0.0,238,238.0
+occupation_rate:education,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:education,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:engineering_technology,gender_x_region,female|002,0.004824,0.002172,0.007748,2358,7709.0
+occupation_rate:engineering_technology,gender_x_region,female|009,0.002264,0.00082,0.003847,3854,11843.0
+occupation_rate:engineering_technology,gender_x_region,female|019,0.002965,0.002363,0.003592,30161,87187.0
+occupation_rate:engineering_technology,gender_x_region,female|142,0.001641,0.00089,0.002539,10716,32927.0
+occupation_rate:engineering_technology,gender_x_region,female|150,0.002145,0.0016,0.002707,27808,82921.0
+occupation_rate:engineering_technology,gender_x_region,female|multiple,0.002899,0.000654,0.005817,2055,5341.0
+occupation_rate:engineering_technology,gender_x_region,female|no_region,0.003694,0.002439,0.0051,8794,29033.0
+occupation_rate:engineering_technology,gender_x_region,male|002,0.006834,0.005326,0.008511,10745,35953.0
+occupation_rate:engineering_technology,gender_x_region,male|009,0.009918,0.008177,0.011538,14950,46295.0
+occupation_rate:engineering_technology,gender_x_region,male|019,0.014487,0.013826,0.015129,128954,383805.0
+occupation_rate:engineering_technology,gender_x_region,male|142,0.007596,0.006617,0.008491,40403,123818.0
+occupation_rate:engineering_technology,gender_x_region,male|150,0.012556,0.011946,0.013153,149890,435153.0
+occupation_rate:engineering_technology,gender_x_region,male|multiple,0.017954,0.014829,0.020984,8042,21072.0
+occupation_rate:engineering_technology,gender_x_region,male|no_region,0.01738,0.016291,0.018497,58816,193655.0
+occupation_rate:engineering_technology,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:engineering_technology,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:engineering_technology,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:engineering_technology,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:engineering_technology,gender_x_region,missing|no_region,0.0,0.0,0.0,977,977.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|019,0.0,0.0,0.0,114,114.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:engineering_technology,gender_x_region,multi_valued|no_region,0.032258,0.0,0.108183,31,31.0
+occupation_rate:engineering_technology,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:engineering_technology,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:engineering_technology,gender_x_region,other_value|019,0.016467,0.007288,0.026093,668,668.0
+occupation_rate:engineering_technology,gender_x_region,other_value|142,0.010638,0.0,0.033343,94,94.0
+occupation_rate:engineering_technology,gender_x_region,other_value|150,0.004202,0.0,0.013828,238,238.0
+occupation_rate:engineering_technology,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:engineering_technology,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:film_tv_performing,gender_x_region,female|002,0.107281,0.094391,0.120358,2358,7709.0
+occupation_rate:film_tv_performing,gender_x_region,female|009,0.127446,0.116218,0.13906,3854,11843.0
+occupation_rate:film_tv_performing,gender_x_region,female|019,0.221601,0.216636,0.226366,30161,87187.0
+occupation_rate:film_tv_performing,gender_x_region,female|142,0.288529,0.279599,0.297649,10716,32927.0
+occupation_rate:film_tv_performing,gender_x_region,female|150,0.166707,0.161964,0.171232,27808,82921.0
+occupation_rate:film_tv_performing,gender_x_region,female|multiple,0.228783,0.210414,0.248848,2055,5341.0
+occupation_rate:film_tv_performing,gender_x_region,female|no_region,0.096517,0.08997,0.103275,8794,29033.0
+occupation_rate:film_tv_performing,gender_x_region,male|002,0.023203,0.020249,0.026165,10745,35953.0
+occupation_rate:film_tv_performing,gender_x_region,male|009,0.047101,0.043723,0.050664,14950,46295.0
+occupation_rate:film_tv_performing,gender_x_region,male|019,0.078339,0.076828,0.079843,128954,383805.0
+occupation_rate:film_tv_performing,gender_x_region,male|142,0.101135,0.097848,0.104141,40403,123818.0
+occupation_rate:film_tv_performing,gender_x_region,male|150,0.054759,0.053527,0.055914,149890,435153.0
+occupation_rate:film_tv_performing,gender_x_region,male|multiple,0.085526,0.079345,0.092717,8042,21072.0
+occupation_rate:film_tv_performing,gender_x_region,male|no_region,0.029781,0.028346,0.031215,58816,193655.0
+occupation_rate:film_tv_performing,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:film_tv_performing,gender_x_region,missing|019,0.058824,0.0,0.1875,17,17.0
+occupation_rate:film_tv_performing,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:film_tv_performing,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:film_tv_performing,gender_x_region,missing|no_region,0.009212,0.004103,0.015718,977,977.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|009,0.166667,0.0,0.4,12,12.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|019,0.245614,0.168032,0.323081,114,114.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|142,0.119048,0.027027,0.225035,42,42.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|150,0.152174,0.058782,0.272727,46,46.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:film_tv_performing,gender_x_region,multi_valued|no_region,0.129032,0.021667,0.258065,31,31.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|002,0.133333,0.0,0.375,15,15.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|009,0.207547,0.111051,0.315811,53,53.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|019,0.299401,0.263318,0.333333,668,668.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|142,0.414894,0.315165,0.517647,94,94.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|150,0.176471,0.128403,0.225944,238,238.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|multiple,0.296296,0.128931,0.482786,27,27.0
+occupation_rate:film_tv_performing,gender_x_region,other_value|no_region,0.044944,0.010204,0.096395,89,89.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|002,0.018939,0.0136,0.025164,2358,7709.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|009,0.022164,0.017458,0.027106,3854,11843.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|019,0.044278,0.041804,0.046832,30161,87187.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|142,0.017234,0.014762,0.01986,10716,32927.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|150,0.035767,0.033458,0.038161,27808,82921.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|multiple,0.053874,0.044233,0.065414,2055,5341.0
+occupation_rate:humanities_social_sciences,gender_x_region,female|no_region,0.046345,0.041774,0.050849,8794,29033.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|002,0.019436,0.016703,0.022029,10745,35953.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|009,0.019067,0.016647,0.021629,14950,46295.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|019,0.035035,0.033997,0.036041,128954,383805.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|142,0.031284,0.029547,0.033021,40403,123818.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|150,0.050911,0.049779,0.052078,149890,435153.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|multiple,0.061945,0.056321,0.067573,8042,21072.0
+occupation_rate:humanities_social_sciences,gender_x_region,male|no_region,0.042374,0.04084,0.044092,58816,193655.0
+occupation_rate:humanities_social_sciences,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:humanities_social_sciences,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:humanities_social_sciences,gender_x_region,missing|142,0.090909,0.0,0.3,11,11.0
+occupation_rate:humanities_social_sciences,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:humanities_social_sciences,gender_x_region,missing|no_region,0.0,0.0,0.0,977,977.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|019,0.017544,0.0,0.047619,114,114.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|142,0.02381,0.0,0.081675,42,42.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:humanities_social_sciences,gender_x_region,multi_valued|no_region,0.096774,0.0,0.206897,31,31.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|009,0.018868,0.0,0.061224,53,53.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|019,0.028443,0.016867,0.042177,668,668.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|142,0.0,0.0,0.0,94,94.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|150,0.016807,0.003717,0.035246,238,238.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|multiple,0.037037,0.0,0.12914,27,27.0
+occupation_rate:humanities_social_sciences,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:journalism_media,gender_x_region,female|002,0.021445,0.016324,0.027274,2358,7709.0
+occupation_rate:journalism_media,gender_x_region,female|009,0.033892,0.027943,0.040493,3854,11843.0
+occupation_rate:journalism_media,gender_x_region,female|019,0.039911,0.037581,0.042264,30161,87187.0
+occupation_rate:journalism_media,gender_x_region,female|142,0.01922,0.016529,0.021875,10716,32927.0
+occupation_rate:journalism_media,gender_x_region,female|150,0.029622,0.027454,0.031762,27808,82921.0
+occupation_rate:journalism_media,gender_x_region,female|multiple,0.030565,0.022503,0.03981,2055,5341.0
+occupation_rate:journalism_media,gender_x_region,female|no_region,0.035639,0.031522,0.039374,8794,29033.0
+occupation_rate:journalism_media,gender_x_region,male|002,0.011541,0.009679,0.01376,10745,35953.0
+occupation_rate:journalism_media,gender_x_region,male|009,0.022677,0.020223,0.025162,14950,46295.0
+occupation_rate:journalism_media,gender_x_region,male|019,0.028488,0.027489,0.029409,128954,383805.0
+occupation_rate:journalism_media,gender_x_region,male|142,0.013123,0.012036,0.014261,40403,123818.0
+occupation_rate:journalism_media,gender_x_region,male|150,0.017947,0.017275,0.01862,149890,435153.0
+occupation_rate:journalism_media,gender_x_region,male|multiple,0.021591,0.01822,0.025152,8042,21072.0
+occupation_rate:journalism_media,gender_x_region,male|no_region,0.019299,0.018099,0.020524,58816,193655.0
+occupation_rate:journalism_media,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:journalism_media,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:journalism_media,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:journalism_media,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:journalism_media,gender_x_region,missing|no_region,0.003071,0.0,0.007195,977,977.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|019,0.008772,0.0,0.030773,114,114.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:journalism_media,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:journalism_media,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:journalism_media,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:journalism_media,gender_x_region,other_value|019,0.034431,0.021485,0.049254,668,668.0
+occupation_rate:journalism_media,gender_x_region,other_value|142,0.0,0.0,0.0,94,94.0
+occupation_rate:journalism_media,gender_x_region,other_value|150,0.042017,0.017851,0.067516,238,238.0
+occupation_rate:journalism_media,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:journalism_media,gender_x_region,other_value|no_region,0.05618,0.011625,0.109829,89,89.0
+occupation_rate:law,gender_x_region,female|002,0.028057,0.02184,0.034966,2358,7709.0
+occupation_rate:law,gender_x_region,female|009,0.019247,0.015049,0.023515,3854,11843.0
+occupation_rate:law,gender_x_region,female|019,0.027773,0.02588,0.02981,30161,87187.0
+occupation_rate:law,gender_x_region,female|142,0.010659,0.008763,0.012667,10716,32927.0
+occupation_rate:law,gender_x_region,female|150,0.009518,0.00839,0.010766,27808,82921.0
+occupation_rate:law,gender_x_region,female|multiple,0.00645,0.003011,0.010619,2055,5341.0
+occupation_rate:law,gender_x_region,female|no_region,0.012467,0.010146,0.014844,8794,29033.0
+occupation_rate:law,gender_x_region,male|002,0.018048,0.01545,0.020643,10745,35953.0
+occupation_rate:law,gender_x_region,male|009,0.023755,0.021392,0.026281,14950,46295.0
+occupation_rate:law,gender_x_region,male|019,0.063202,0.061762,0.064526,128954,383805.0
+occupation_rate:law,gender_x_region,male|142,0.020273,0.018827,0.021779,40403,123818.0
+occupation_rate:law,gender_x_region,male|150,0.018013,0.017343,0.018696,149890,435153.0
+occupation_rate:law,gender_x_region,male|multiple,0.01589,0.012843,0.018928,8042,21072.0
+occupation_rate:law,gender_x_region,male|no_region,0.025518,0.0243,0.026882,58816,193655.0
+occupation_rate:law,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:law,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:law,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:law,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:law,gender_x_region,missing|no_region,0.001024,0.0,0.003181,977,977.0
+occupation_rate:law,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:law,gender_x_region,multi_valued|009,0.083333,0.0,0.272727,12,12.0
+occupation_rate:law,gender_x_region,multi_valued|019,0.008772,0.0,0.030303,114,114.0
+occupation_rate:law,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:law,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:law,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:law,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:law,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:law,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:law,gender_x_region,other_value|019,0.016467,0.007429,0.026203,668,668.0
+occupation_rate:law,gender_x_region,other_value|142,0.010638,0.0,0.036585,94,94.0
+occupation_rate:law,gender_x_region,other_value|150,0.004202,0.0,0.013638,238,238.0
+occupation_rate:law,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:law,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:literature,gender_x_region,female|002,0.082059,0.071204,0.093626,2358,7709.0
+occupation_rate:literature,gender_x_region,female|009,0.073065,0.064823,0.081968,3854,11843.0
+occupation_rate:literature,gender_x_region,female|019,0.123405,0.119571,0.12719,30161,87187.0
+occupation_rate:literature,gender_x_region,female|142,0.067455,0.062999,0.072039,10716,32927.0
+occupation_rate:literature,gender_x_region,female|150,0.095442,0.091665,0.09895,27808,82921.0
+occupation_rate:literature,gender_x_region,female|multiple,0.118245,0.102436,0.133651,2055,5341.0
+occupation_rate:literature,gender_x_region,female|no_region,0.098616,0.09276,0.104692,8794,29033.0
+occupation_rate:literature,gender_x_region,male|002,0.038492,0.034687,0.042155,10745,35953.0
+occupation_rate:literature,gender_x_region,male|009,0.027195,0.024423,0.029852,14950,46295.0
+occupation_rate:literature,gender_x_region,male|019,0.043629,0.042508,0.044692,128954,383805.0
+occupation_rate:literature,gender_x_region,male|142,0.066744,0.064285,0.069242,40403,123818.0
+occupation_rate:literature,gender_x_region,male|150,0.055558,0.054352,0.056686,149890,435153.0
+occupation_rate:literature,gender_x_region,male|multiple,0.064797,0.05932,0.070726,8042,21072.0
+occupation_rate:literature,gender_x_region,male|no_region,0.065224,0.063212,0.067248,58816,193655.0
+occupation_rate:literature,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:literature,gender_x_region,missing|019,0.117647,0.0,0.285714,17,17.0
+occupation_rate:literature,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:literature,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:literature,gender_x_region,missing|no_region,0.008188,0.003102,0.014226,977,977.0
+occupation_rate:literature,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:literature,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:literature,gender_x_region,multi_valued|019,0.192982,0.12963,0.270332,114,114.0
+occupation_rate:literature,gender_x_region,multi_valued|142,0.238095,0.114286,0.394737,42,42.0
+occupation_rate:literature,gender_x_region,multi_valued|150,0.130435,0.042531,0.233351,46,46.0
+occupation_rate:literature,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:literature,gender_x_region,multi_valued|no_region,0.129032,0.033281,0.258094,31,31.0
+occupation_rate:literature,gender_x_region,other_value|002,0.066667,0.0,0.222222,15,15.0
+occupation_rate:literature,gender_x_region,other_value|009,0.132075,0.040796,0.227273,53,53.0
+occupation_rate:literature,gender_x_region,other_value|019,0.143713,0.117182,0.169275,668,668.0
+occupation_rate:literature,gender_x_region,other_value|142,0.031915,0.0,0.069339,94,94.0
+occupation_rate:literature,gender_x_region,other_value|150,0.109244,0.068655,0.152176,238,238.0
+occupation_rate:literature,gender_x_region,other_value|multiple,0.074074,0.0,0.184235,27,27.0
+occupation_rate:literature,gender_x_region,other_value|no_region,0.146067,0.079523,0.225806,89,89.0
+occupation_rate:medicine,gender_x_region,female|002,0.014289,0.009536,0.01933,2358,7709.0
+occupation_rate:medicine,gender_x_region,female|009,0.022859,0.017891,0.028059,3854,11843.0
+occupation_rate:medicine,gender_x_region,female|019,0.012755,0.011403,0.014042,30161,87187.0
+occupation_rate:medicine,gender_x_region,female|142,0.007811,0.006214,0.009546,10716,32927.0
+occupation_rate:medicine,gender_x_region,female|150,0.011947,0.010686,0.013308,27808,82921.0
+occupation_rate:medicine,gender_x_region,female|multiple,0.015661,0.010138,0.02136,2055,5341.0
+occupation_rate:medicine,gender_x_region,female|no_region,0.02007,0.017305,0.023115,8794,29033.0
+occupation_rate:medicine,gender_x_region,male|002,0.007437,0.005966,0.009309,10745,35953.0
+occupation_rate:medicine,gender_x_region,male|009,0.011459,0.009749,0.013234,14950,46295.0
+occupation_rate:medicine,gender_x_region,male|019,0.010207,0.009672,0.010764,128954,383805.0
+occupation_rate:medicine,gender_x_region,male|142,0.007487,0.006647,0.008255,40403,123818.0
+occupation_rate:medicine,gender_x_region,male|150,0.013209,0.012581,0.013842,149890,435153.0
+occupation_rate:medicine,gender_x_region,male|multiple,0.014848,0.011887,0.017768,8042,21072.0
+occupation_rate:medicine,gender_x_region,male|no_region,0.017486,0.016456,0.018602,58816,193655.0
+occupation_rate:medicine,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:medicine,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:medicine,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:medicine,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:medicine,gender_x_region,missing|no_region,0.007165,0.002975,0.012699,977,977.0
+occupation_rate:medicine,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:medicine,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:medicine,gender_x_region,multi_valued|019,0.008772,0.0,0.029133,114,114.0
+occupation_rate:medicine,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:medicine,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:medicine,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:medicine,gender_x_region,multi_valued|no_region,0.032258,0.0,0.100086,31,31.0
+occupation_rate:medicine,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:medicine,gender_x_region,other_value|009,0.018868,0.0,0.0625,53,53.0
+occupation_rate:medicine,gender_x_region,other_value|019,0.007485,0.001529,0.015039,668,668.0
+occupation_rate:medicine,gender_x_region,other_value|142,0.0,0.0,0.0,94,94.0
+occupation_rate:medicine,gender_x_region,other_value|150,0.033613,0.013041,0.057692,238,238.0
+occupation_rate:medicine,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:medicine,gender_x_region,other_value|no_region,0.011236,0.0,0.039222,89,89.0
+occupation_rate:military_security,gender_x_region,female|002,0.002584,0.000751,0.004774,2358,7709.0
+occupation_rate:military_security,gender_x_region,female|009,0.001513,0.000423,0.002766,3854,11843.0
+occupation_rate:military_security,gender_x_region,female|019,0.004074,0.003435,0.004795,30161,87187.0
+occupation_rate:military_security,gender_x_region,female|142,0.003198,0.002105,0.00437,10716,32927.0
+occupation_rate:military_security,gender_x_region,female|150,0.006489,0.005598,0.007469,27808,82921.0
+occupation_rate:military_security,gender_x_region,female|multiple,0.00244,0.000752,0.004729,2055,5341.0
+occupation_rate:military_security,gender_x_region,female|no_region,0.006904,0.005259,0.008825,8794,29033.0
+occupation_rate:military_security,gender_x_region,male|002,0.024173,0.02158,0.027139,10745,35953.0
+occupation_rate:military_security,gender_x_region,male|009,0.01709,0.015237,0.019003,14950,46295.0
+occupation_rate:military_security,gender_x_region,male|019,0.027796,0.027034,0.028619,128954,383805.0
+occupation_rate:military_security,gender_x_region,male|142,0.040553,0.03865,0.042528,40403,123818.0
+occupation_rate:military_security,gender_x_region,male|150,0.04221,0.041244,0.043195,149890,435153.0
+occupation_rate:military_security,gender_x_region,male|multiple,0.023523,0.020346,0.026924,8042,21072.0
+occupation_rate:military_security,gender_x_region,male|no_region,0.047731,0.045961,0.049494,58816,193655.0
+occupation_rate:military_security,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:military_security,gender_x_region,missing|019,0.058824,0.0,0.2,17,17.0
+occupation_rate:military_security,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:military_security,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:military_security,gender_x_region,missing|no_region,0.003071,0.0,0.007023,977,977.0
+occupation_rate:military_security,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:military_security,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:military_security,gender_x_region,multi_valued|019,0.0,0.0,0.0,114,114.0
+occupation_rate:military_security,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:military_security,gender_x_region,multi_valued|150,0.043478,0.0,0.115407,46,46.0
+occupation_rate:military_security,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:military_security,gender_x_region,multi_valued|no_region,0.032258,0.0,0.117647,31,31.0
+occupation_rate:military_security,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:military_security,gender_x_region,other_value|009,0.018868,0.0,0.06383,53,53.0
+occupation_rate:military_security,gender_x_region,other_value|019,0.008982,0.002923,0.01653,668,668.0
+occupation_rate:military_security,gender_x_region,other_value|142,0.021277,0.0,0.054945,94,94.0
+occupation_rate:military_security,gender_x_region,other_value|150,0.012605,0.0,0.028697,238,238.0
+occupation_rate:military_security,gender_x_region,other_value|multiple,0.074074,0.0,0.173977,27,27.0
+occupation_rate:military_security,gender_x_region,other_value|no_region,0.033708,0.0,0.074097,89,89.0
+occupation_rate:music,gender_x_region,female|002,0.064899,0.055184,0.074902,2358,7709.0
+occupation_rate:music,gender_x_region,female|009,0.066621,0.058882,0.075219,3854,11843.0
+occupation_rate:music,gender_x_region,female|019,0.099865,0.096394,0.103486,30161,87187.0
+occupation_rate:music,gender_x_region,female|142,0.107493,0.10125,0.113723,10716,32927.0
+occupation_rate:music,gender_x_region,female|150,0.100674,0.096857,0.104465,27808,82921.0
+occupation_rate:music,gender_x_region,female|multiple,0.102396,0.088119,0.117037,2055,5341.0
+occupation_rate:music,gender_x_region,female|no_region,0.04927,0.044434,0.053759,8794,29033.0
+occupation_rate:music,gender_x_region,male|002,0.039351,0.035711,0.043223,10745,35953.0
+occupation_rate:music,gender_x_region,male|009,0.039629,0.036509,0.043243,14950,46295.0
+occupation_rate:music,gender_x_region,male|019,0.083711,0.082043,0.085418,128954,383805.0
+occupation_rate:music,gender_x_region,male|142,0.048724,0.046669,0.050819,40403,123818.0
+occupation_rate:music,gender_x_region,male|150,0.06507,0.063664,0.066367,149890,435153.0
+occupation_rate:music,gender_x_region,male|multiple,0.063931,0.057924,0.07016,8042,21072.0
+occupation_rate:music,gender_x_region,male|no_region,0.032014,0.030523,0.033435,58816,193655.0
+occupation_rate:music,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:music,gender_x_region,missing|019,0.235294,0.058742,0.454545,17,17.0
+occupation_rate:music,gender_x_region,missing|142,0.181818,0.0,0.454545,11,11.0
+occupation_rate:music,gender_x_region,missing|150,0.125,0.0,0.4,8,8.0
+occupation_rate:music,gender_x_region,missing|no_region,0.011259,0.005133,0.017858,977,977.0
+occupation_rate:music,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:music,gender_x_region,multi_valued|009,0.166667,0.0,0.416667,12,12.0
+occupation_rate:music,gender_x_region,multi_valued|019,0.22807,0.146141,0.305119,114,114.0
+occupation_rate:music,gender_x_region,multi_valued|142,0.095238,0.022715,0.193548,42,42.0
+occupation_rate:music,gender_x_region,multi_valued|150,0.195652,0.074954,0.313809,46,46.0
+occupation_rate:music,gender_x_region,multi_valued|multiple,0.25,0.0,1.0,4,4.0
+occupation_rate:music,gender_x_region,multi_valued|no_region,0.064516,0.0,0.161312,31,31.0
+occupation_rate:music,gender_x_region,other_value|002,0.133333,0.0,0.333333,15,15.0
+occupation_rate:music,gender_x_region,other_value|009,0.245283,0.134615,0.372104,53,53.0
+occupation_rate:music,gender_x_region,other_value|019,0.170659,0.142215,0.198854,668,668.0
+occupation_rate:music,gender_x_region,other_value|142,0.202128,0.122443,0.277241,94,94.0
+occupation_rate:music,gender_x_region,other_value|150,0.142857,0.096909,0.190491,238,238.0
+occupation_rate:music,gender_x_region,other_value|multiple,0.222222,0.074074,0.4,27,27.0
+occupation_rate:music,gender_x_region,other_value|no_region,0.078652,0.023803,0.139568,89,89.0
+occupation_rate:natural_sciences,gender_x_region,female|002,0.025981,0.019917,0.032797,2358,7709.0
+occupation_rate:natural_sciences,gender_x_region,female|009,0.031724,0.026136,0.03763,3854,11843.0
+occupation_rate:natural_sciences,gender_x_region,female|019,0.034229,0.032096,0.036218,30161,87187.0
+occupation_rate:natural_sciences,gender_x_region,female|142,0.014852,0.012784,0.0172,10716,32927.0
+occupation_rate:natural_sciences,gender_x_region,female|150,0.025149,0.023336,0.02716,27808,82921.0
+occupation_rate:natural_sciences,gender_x_region,female|multiple,0.055972,0.045769,0.066326,2055,5341.0
+occupation_rate:natural_sciences,gender_x_region,female|no_region,0.039148,0.03527,0.043315,8794,29033.0
+occupation_rate:natural_sciences,gender_x_region,male|002,0.011709,0.009567,0.013857,10745,35953.0
+occupation_rate:natural_sciences,gender_x_region,male|009,0.02999,0.027506,0.032595,14950,46295.0
+occupation_rate:natural_sciences,gender_x_region,male|019,0.038184,0.037104,0.039151,128954,383805.0
+occupation_rate:natural_sciences,gender_x_region,male|142,0.027616,0.026108,0.029073,40403,123818.0
+occupation_rate:natural_sciences,gender_x_region,male|150,0.048523,0.047383,0.049536,149890,435153.0
+occupation_rate:natural_sciences,gender_x_region,male|multiple,0.082678,0.076687,0.088691,8042,21072.0
+occupation_rate:natural_sciences,gender_x_region,male|no_region,0.043477,0.041758,0.045187,58816,193655.0
+occupation_rate:natural_sciences,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:natural_sciences,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:natural_sciences,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:natural_sciences,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:natural_sciences,gender_x_region,missing|no_region,0.001024,0.0,0.003198,977,977.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|009,0.25,0.0,0.5,12,12.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|019,0.035088,0.008333,0.074386,114,114.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|142,0.071429,0.0,0.162803,42,42.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|150,0.043478,0.0,0.106383,46,46.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|multiple,0.25,0.0,1.0,4,4.0
+occupation_rate:natural_sciences,gender_x_region,multi_valued|no_region,0.16129,0.041625,0.296296,31,31.0
+occupation_rate:natural_sciences,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:natural_sciences,gender_x_region,other_value|009,0.018868,0.0,0.06383,53,53.0
+occupation_rate:natural_sciences,gender_x_region,other_value|019,0.028443,0.016484,0.041252,668,668.0
+occupation_rate:natural_sciences,gender_x_region,other_value|142,0.0,0.0,0.0,94,94.0
+occupation_rate:natural_sciences,gender_x_region,other_value|150,0.029412,0.009172,0.053948,238,238.0
+occupation_rate:natural_sciences,gender_x_region,other_value|multiple,0.148148,0.033306,0.318182,27,27.0
+occupation_rate:natural_sciences,gender_x_region,other_value|no_region,0.011236,0.0,0.037037,89,89.0
+occupation_rate:no_occupation,gender_x_region,female|002,0.004509,0.001846,0.007355,2358,7709.0
+occupation_rate:no_occupation,gender_x_region,female|009,0.010169,0.006717,0.013629,3854,11843.0
+occupation_rate:no_occupation,gender_x_region,female|019,0.010187,0.008997,0.011493,30161,87187.0
+occupation_rate:no_occupation,gender_x_region,female|142,0.024125,0.021042,0.027174,10716,32927.0
+occupation_rate:no_occupation,gender_x_region,female|150,0.020492,0.018807,0.022486,27808,82921.0
+occupation_rate:no_occupation,gender_x_region,female|multiple,0.008679,0.004585,0.013361,2055,5341.0
+occupation_rate:no_occupation,gender_x_region,female|no_region,0.18782,0.17985,0.195298,8794,29033.0
+occupation_rate:no_occupation,gender_x_region,male|002,0.022063,0.019166,0.025137,10745,35953.0
+occupation_rate:no_occupation,gender_x_region,male|009,0.022167,0.01956,0.024609,14950,46295.0
+occupation_rate:no_occupation,gender_x_region,male|019,0.019522,0.018721,0.020334,128954,383805.0
+occupation_rate:no_occupation,gender_x_region,male|142,0.029191,0.027447,0.031057,40403,123818.0
+occupation_rate:no_occupation,gender_x_region,male|150,0.011482,0.010919,0.012026,149890,435153.0
+occupation_rate:no_occupation,gender_x_region,male|multiple,0.004423,0.002808,0.006161,8042,21072.0
+occupation_rate:no_occupation,gender_x_region,male|no_region,0.157182,0.15413,0.160333,58816,193655.0
+occupation_rate:no_occupation,gender_x_region,missing|002,1.0,1.0,1.0,3,3.0
+occupation_rate:no_occupation,gender_x_region,missing|019,0.352941,0.142857,0.6,17,17.0
+occupation_rate:no_occupation,gender_x_region,missing|142,0.636364,0.3,0.9,11,11.0
+occupation_rate:no_occupation,gender_x_region,missing|150,0.75,0.4,1.0,8,8.0
+occupation_rate:no_occupation,gender_x_region,missing|no_region,0.91914,0.901374,0.935417,977,977.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|019,0.026316,0.0,0.054558,114,114.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:no_occupation,gender_x_region,multi_valued|no_region,0.032258,0.0,0.111111,31,31.0
+occupation_rate:no_occupation,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:no_occupation,gender_x_region,other_value|009,0.018868,0.0,0.056631,53,53.0
+occupation_rate:no_occupation,gender_x_region,other_value|019,0.01497,0.006231,0.02576,668,668.0
+occupation_rate:no_occupation,gender_x_region,other_value|142,0.042553,0.009522,0.087382,94,94.0
+occupation_rate:no_occupation,gender_x_region,other_value|150,0.021008,0.004483,0.040911,238,238.0
+occupation_rate:no_occupation,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:no_occupation,gender_x_region,other_value|no_region,0.168539,0.095238,0.247059,89,89.0
+occupation_rate:nobility_royalty,gender_x_region,female|002,0.004117,0.001803,0.007003,2358,7709.0
+occupation_rate:nobility_royalty,gender_x_region,female|009,0.001475,0.000301,0.002892,3854,11843.0
+occupation_rate:nobility_royalty,gender_x_region,female|019,0.001848,0.00132,0.002398,30161,87187.0
+occupation_rate:nobility_royalty,gender_x_region,female|142,0.004799,0.003498,0.006217,10716,32927.0
+occupation_rate:nobility_royalty,gender_x_region,female|150,0.018175,0.016597,0.019821,27808,82921.0
+occupation_rate:nobility_royalty,gender_x_region,female|multiple,0.004169,0.001263,0.007469,2055,5341.0
+occupation_rate:nobility_royalty,gender_x_region,female|no_region,0.030315,0.026635,0.03413,8794,29033.0
+occupation_rate:nobility_royalty,gender_x_region,male|002,0.009726,0.007868,0.011609,10745,35953.0
+occupation_rate:nobility_royalty,gender_x_region,male|009,0.000814,0.000403,0.001343,14950,46295.0
+occupation_rate:nobility_royalty,gender_x_region,male|019,0.00034,0.000238,0.000453,128954,383805.0
+occupation_rate:nobility_royalty,gender_x_region,male|142,0.012164,0.011029,0.013351,40403,123818.0
+occupation_rate:nobility_royalty,gender_x_region,male|150,0.006917,0.006503,0.007398,149890,435153.0
+occupation_rate:nobility_royalty,gender_x_region,male|multiple,0.0012,0.000458,0.002036,8042,21072.0
+occupation_rate:nobility_royalty,gender_x_region,male|no_region,0.02458,0.023304,0.025857,58816,193655.0
+occupation_rate:nobility_royalty,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:nobility_royalty,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:nobility_royalty,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:nobility_royalty,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:nobility_royalty,gender_x_region,missing|no_region,0.001024,0.0,0.003175,977,977.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|019,0.0,0.0,0.0,114,114.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|142,0.0,0.0,0.0,42,42.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:nobility_royalty,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|019,0.0,0.0,0.0,668,668.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|142,0.0,0.0,0.0,94,94.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|150,0.0,0.0,0.0,238,238.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:nobility_royalty,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:other,gender_x_region,female|002,0.016615,0.011797,0.021947,2358,7709.0
+occupation_rate:other,gender_x_region,female|009,0.029308,0.023679,0.034889,3854,11843.0
+occupation_rate:other,gender_x_region,female|019,0.020352,0.018681,0.022091,30161,87187.0
+occupation_rate:other,gender_x_region,female|142,0.019088,0.01631,0.021518,10716,32927.0
+occupation_rate:other,gender_x_region,female|150,0.023167,0.021148,0.025126,27808,82921.0
+occupation_rate:other,gender_x_region,female|multiple,0.015479,0.009876,0.021328,2055,5341.0
+occupation_rate:other,gender_x_region,female|no_region,0.054849,0.050218,0.05956,8794,29033.0
+occupation_rate:other,gender_x_region,male|002,0.009205,0.007532,0.011066,10745,35953.0
+occupation_rate:other,gender_x_region,male|009,0.020697,0.018181,0.02311,14950,46295.0
+occupation_rate:other,gender_x_region,male|019,0.016358,0.015687,0.017039,128954,383805.0
+occupation_rate:other,gender_x_region,male|142,0.016343,0.015098,0.017599,40403,123818.0
+occupation_rate:other,gender_x_region,male|150,0.015969,0.015273,0.016607,149890,435153.0
+occupation_rate:other,gender_x_region,male|multiple,0.013939,0.010933,0.016868,8042,21072.0
+occupation_rate:other,gender_x_region,male|no_region,0.035526,0.034,0.037069,58816,193655.0
+occupation_rate:other,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:other,gender_x_region,missing|019,0.058824,0.0,0.2,17,17.0
+occupation_rate:other,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:other,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:other,gender_x_region,missing|no_region,0.011259,0.004995,0.017526,977,977.0
+occupation_rate:other,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:other,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:other,gender_x_region,multi_valued|019,0.026316,0.0,0.060606,114,114.0
+occupation_rate:other,gender_x_region,multi_valued|142,0.02381,0.0,0.080027,42,42.0
+occupation_rate:other,gender_x_region,multi_valued|150,0.043478,0.0,0.115441,46,46.0
+occupation_rate:other,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:other,gender_x_region,multi_valued|no_region,0.193548,0.055556,0.333333,31,31.0
+occupation_rate:other,gender_x_region,other_value|002,0.066667,0.0,0.222222,15,15.0
+occupation_rate:other,gender_x_region,other_value|009,0.075472,0.016667,0.150943,53,53.0
+occupation_rate:other,gender_x_region,other_value|019,0.031437,0.019787,0.044579,668,668.0
+occupation_rate:other,gender_x_region,other_value|142,0.010638,0.0,0.035297,94,94.0
+occupation_rate:other,gender_x_region,other_value|150,0.130252,0.090224,0.173003,238,238.0
+occupation_rate:other,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:other,gender_x_region,other_value|no_region,0.224719,0.135741,0.312536,89,89.0
+occupation_rate:politics_government,gender_x_region,female|002,0.154455,0.140604,0.170877,2358,7709.0
+occupation_rate:politics_government,gender_x_region,female|009,0.077214,0.068202,0.086244,3854,11843.0
+occupation_rate:politics_government,gender_x_region,female|019,0.084356,0.080835,0.087807,30161,87187.0
+occupation_rate:politics_government,gender_x_region,female|142,0.070252,0.065086,0.075326,10716,32927.0
+occupation_rate:politics_government,gender_x_region,female|150,0.05428,0.051454,0.05681,27808,82921.0
+occupation_rate:politics_government,gender_x_region,female|multiple,0.033066,0.024582,0.041572,2055,5341.0
+occupation_rate:politics_government,gender_x_region,female|no_region,0.048649,0.044067,0.053409,8794,29033.0
+occupation_rate:politics_government,gender_x_region,male|002,0.183175,0.175811,0.19085,10745,35953.0
+occupation_rate:politics_government,gender_x_region,male|009,0.13303,0.127301,0.1389,14950,46295.0
+occupation_rate:politics_government,gender_x_region,male|019,0.111876,0.10996,0.113746,128954,383805.0
+occupation_rate:politics_government,gender_x_region,male|142,0.164379,0.160839,0.168245,40403,123818.0
+occupation_rate:politics_government,gender_x_region,male|150,0.075081,0.073647,0.076547,149890,435153.0
+occupation_rate:politics_government,gender_x_region,male|multiple,0.056532,0.051001,0.062315,8042,21072.0
+occupation_rate:politics_government,gender_x_region,male|no_region,0.08439,0.081971,0.086669,58816,193655.0
+occupation_rate:politics_government,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:politics_government,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:politics_government,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:politics_government,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:politics_government,gender_x_region,missing|no_region,0.001024,0.0,0.003178,977,977.0
+occupation_rate:politics_government,gender_x_region,multi_valued|002,0.6,0.0,1.0,5,5.0
+occupation_rate:politics_government,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:politics_government,gender_x_region,multi_valued|019,0.017544,0.0,0.04674,114,114.0
+occupation_rate:politics_government,gender_x_region,multi_valued|142,0.119048,0.030281,0.218196,42,42.0
+occupation_rate:politics_government,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:politics_government,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:politics_government,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:politics_government,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:politics_government,gender_x_region,other_value|009,0.018868,0.0,0.06383,53,53.0
+occupation_rate:politics_government,gender_x_region,other_value|019,0.023952,0.012118,0.035494,668,668.0
+occupation_rate:politics_government,gender_x_region,other_value|142,0.053191,0.011364,0.104004,94,94.0
+occupation_rate:politics_government,gender_x_region,other_value|150,0.02521,0.005041,0.046155,238,238.0
+occupation_rate:politics_government,gender_x_region,other_value|multiple,0.037037,0.0,0.117706,27,27.0
+occupation_rate:politics_government,gender_x_region,other_value|no_region,0.022472,0.0,0.056345,89,89.0
+occupation_rate:religion,gender_x_region,female|002,0.004374,0.001799,0.007579,2358,7709.0
+occupation_rate:religion,gender_x_region,female|009,0.004515,0.002557,0.006811,3854,11843.0
+occupation_rate:religion,gender_x_region,female|019,0.004179,0.003484,0.004993,30161,87187.0
+occupation_rate:religion,gender_x_region,female|142,0.002864,0.001808,0.003906,10716,32927.0
+occupation_rate:religion,gender_x_region,female|150,0.007765,0.006637,0.00889,27808,82921.0
+occupation_rate:religion,gender_x_region,female|multiple,0.003197,0.000868,0.005934,2055,5341.0
+occupation_rate:religion,gender_x_region,female|no_region,0.023255,0.02021,0.026354,8794,29033.0
+occupation_rate:religion,gender_x_region,male|002,0.020272,0.017716,0.02299,10745,35953.0
+occupation_rate:religion,gender_x_region,male|009,0.00894,0.007369,0.010548,14950,46295.0
+occupation_rate:religion,gender_x_region,male|019,0.013283,0.012607,0.013956,128954,383805.0
+occupation_rate:religion,gender_x_region,male|142,0.015464,0.014268,0.016722,40403,123818.0
+occupation_rate:religion,gender_x_region,male|150,0.029087,0.028222,0.030055,149890,435153.0
+occupation_rate:religion,gender_x_region,male|multiple,0.020033,0.016602,0.023537,8042,21072.0
+occupation_rate:religion,gender_x_region,male|no_region,0.08065,0.078319,0.083035,58816,193655.0
+occupation_rate:religion,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:religion,gender_x_region,missing|019,0.0,0.0,0.0,17,17.0
+occupation_rate:religion,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:religion,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:religion,gender_x_region,missing|no_region,0.0,0.0,0.0,977,977.0
+occupation_rate:religion,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:religion,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:religion,gender_x_region,multi_valued|019,0.0,0.0,0.0,114,114.0
+occupation_rate:religion,gender_x_region,multi_valued|142,0.02381,0.0,0.083393,42,42.0
+occupation_rate:religion,gender_x_region,multi_valued|150,0.0,0.0,0.0,46,46.0
+occupation_rate:religion,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:religion,gender_x_region,multi_valued|no_region,0.032258,0.0,0.115407,31,31.0
+occupation_rate:religion,gender_x_region,other_value|002,0.0,0.0,0.0,15,15.0
+occupation_rate:religion,gender_x_region,other_value|009,0.0,0.0,0.0,53,53.0
+occupation_rate:religion,gender_x_region,other_value|019,0.008982,0.002972,0.016694,668,668.0
+occupation_rate:religion,gender_x_region,other_value|142,0.010638,0.0,0.034884,94,94.0
+occupation_rate:religion,gender_x_region,other_value|150,0.008403,0.0,0.021279,238,238.0
+occupation_rate:religion,gender_x_region,other_value|multiple,0.0,0.0,0.0,27,27.0
+occupation_rate:religion,gender_x_region,other_value|no_region,0.0,0.0,0.0,89,89.0
+occupation_rate:sports,gender_x_region,female|002,0.348319,0.328706,0.367869,2358,7709.0
+occupation_rate:sports,gender_x_region,female|009,0.35989,0.343959,0.37511,3854,11843.0
+occupation_rate:sports,gender_x_region,female|019,0.155571,0.151116,0.15996,30161,87187.0
+occupation_rate:sports,gender_x_region,female|142,0.271105,0.262499,0.279925,10716,32927.0
+occupation_rate:sports,gender_x_region,female|150,0.308323,0.302546,0.314221,27808,82921.0
+occupation_rate:sports,gender_x_region,female|multiple,0.200388,0.180421,0.221218,2055,5341.0
+occupation_rate:sports,gender_x_region,female|no_region,0.128493,0.120938,0.13574,8794,29033.0
+occupation_rate:sports,gender_x_region,male|002,0.509571,0.499272,0.518746,10745,35953.0
+occupation_rate:sports,gender_x_region,male|009,0.495664,0.486526,0.503709,14950,46295.0
+occupation_rate:sports,gender_x_region,male|019,0.33454,0.331858,0.337185,128954,383805.0
+occupation_rate:sports,gender_x_region,male|142,0.332251,0.327642,0.336988,40403,123818.0
+occupation_rate:sports,gender_x_region,male|150,0.3939,0.391206,0.396611,149890,435153.0
+occupation_rate:sports,gender_x_region,male|multiple,0.349099,0.337058,0.36077,8042,21072.0
+occupation_rate:sports,gender_x_region,male|no_region,0.181106,0.178058,0.184612,58816,193655.0
+occupation_rate:sports,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:sports,gender_x_region,missing|019,0.058824,0.0,0.2,17,17.0
+occupation_rate:sports,gender_x_region,missing|142,0.0,0.0,0.0,11,11.0
+occupation_rate:sports,gender_x_region,missing|150,0.0,0.0,0.0,8,8.0
+occupation_rate:sports,gender_x_region,missing|no_region,0.013306,0.006073,0.020983,977,977.0
+occupation_rate:sports,gender_x_region,multi_valued|002,0.0,0.0,0.0,5,5.0
+occupation_rate:sports,gender_x_region,multi_valued|009,0.0,0.0,0.0,12,12.0
+occupation_rate:sports,gender_x_region,multi_valued|019,0.026316,0.0,0.064228,114,114.0
+occupation_rate:sports,gender_x_region,multi_valued|142,0.047619,0.0,0.114313,42,42.0
+occupation_rate:sports,gender_x_region,multi_valued|150,0.065217,0.0,0.156889,46,46.0
+occupation_rate:sports,gender_x_region,multi_valued|multiple,0.0,0.0,0.0,4,4.0
+occupation_rate:sports,gender_x_region,multi_valued|no_region,0.0,0.0,0.0,31,31.0
+occupation_rate:sports,gender_x_region,other_value|002,0.333333,0.090909,0.583333,15,15.0
+occupation_rate:sports,gender_x_region,other_value|009,0.075472,0.017849,0.151532,53,53.0
+occupation_rate:sports,gender_x_region,other_value|019,0.026946,0.015175,0.038583,668,668.0
+occupation_rate:sports,gender_x_region,other_value|142,0.053191,0.010753,0.103102,94,94.0
+occupation_rate:sports,gender_x_region,other_value|150,0.071429,0.038313,0.106136,238,238.0
+occupation_rate:sports,gender_x_region,other_value|multiple,0.037037,0.0,0.117647,27,27.0
+occupation_rate:sports,gender_x_region,other_value|no_region,0.022472,0.0,0.054814,89,89.0
+occupation_rate:visual_arts_design,gender_x_region,female|002,0.03172,0.024489,0.039226,2358,7709.0
+occupation_rate:visual_arts_design,gender_x_region,female|009,0.060521,0.052609,0.068217,3854,11843.0
+occupation_rate:visual_arts_design,gender_x_region,female|019,0.063947,0.061068,0.066801,30161,87187.0
+occupation_rate:visual_arts_design,gender_x_region,female|142,0.0346,0.031087,0.038018,10716,32927.0
+occupation_rate:visual_arts_design,gender_x_region,female|150,0.05655,0.053378,0.059305,27808,82921.0
+occupation_rate:visual_arts_design,gender_x_region,female|multiple,0.075427,0.062842,0.08861,2055,5341.0
+occupation_rate:visual_arts_design,gender_x_region,female|no_region,0.063627,0.058309,0.069117,8794,29033.0
+occupation_rate:visual_arts_design,gender_x_region,male|002,0.016809,0.014191,0.019386,10745,35953.0
+occupation_rate:visual_arts_design,gender_x_region,male|009,0.032933,0.030106,0.035875,14950,46295.0
+occupation_rate:visual_arts_design,gender_x_region,male|019,0.03901,0.037923,0.040105,128954,383805.0
+occupation_rate:visual_arts_design,gender_x_region,male|142,0.031736,0.029988,0.033547,40403,123818.0
+occupation_rate:visual_arts_design,gender_x_region,male|150,0.063106,0.061709,0.064514,149890,435153.0
+occupation_rate:visual_arts_design,gender_x_region,male|multiple,0.057227,0.051573,0.062789,8042,21072.0
+occupation_rate:visual_arts_design,gender_x_region,male|no_region,0.051007,0.049214,0.05275,58816,193655.0
+occupation_rate:visual_arts_design,gender_x_region,missing|002,0.0,0.0,0.0,3,3.0
+occupation_rate:visual_arts_design,gender_x_region,missing|019,0.058824,0.0,0.1875,17,17.0
+occupation_rate:visual_arts_design,gender_x_region,missing|142,0.090909,0.0,0.285714,11,11.0
+occupation_rate:visual_arts_design,gender_x_region,missing|150,0.125,0.0,0.4,8,8.0
+occupation_rate:visual_arts_design,gender_x_region,missing|no_region,0.005118,0.001012,0.010104,977,977.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|002,0.2,0.0,0.666667,5,5.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|009,0.083333,0.0,0.272727,12,12.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|019,0.078947,0.030605,0.126131,114,114.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|142,0.142857,0.04442,0.250145,42,42.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|150,0.217391,0.1,0.333333,46,46.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|multiple,0.25,0.0,1.0,4,4.0
+occupation_rate:visual_arts_design,gender_x_region,multi_valued|no_region,0.064516,0.0,0.166667,31,31.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|002,0.066667,0.0,0.214484,15,15.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|009,0.09434,0.020398,0.184221,53,53.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|019,0.035928,0.022688,0.050802,668,668.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|142,0.031915,0.0,0.076923,94,94.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|150,0.151261,0.109451,0.20002,238,238.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|multiple,0.074074,0.0,0.2,27,27.0
+occupation_rate:visual_arts_design,gender_x_region,other_value|no_region,0.146067,0.068946,0.228284,89,89.0
+degree_mean,gender_x_region,female|002,3.9352,3.816727,4.063288,2358,7709.0
+degree_mean,gender_x_region,female|009,4.530967,4.412191,4.648041,3854,11843.0
+degree_mean,gender_x_region,female|019,6.422805,6.346357,6.50135,30161,87187.0
+degree_mean,gender_x_region,female|142,5.431255,5.319233,5.544974,10716,32927.0
+degree_mean,gender_x_region,female|150,6.878271,6.805334,6.958863,27808,82921.0
+degree_mean,gender_x_region,female|multiple,8.60741,8.160807,9.098046,2055,5341.0
+degree_mean,gender_x_region,female|no_region,4.371066,4.259975,4.480266,8794,29033.0
+degree_mean,gender_x_region,male|002,5.541377,5.464906,5.62562,10745,35953.0
+degree_mean,gender_x_region,male|009,4.644988,4.592422,4.704011,14950,46295.0
+degree_mean,gender_x_region,male|019,7.066273,7.025282,7.104927,128954,383805.0
+degree_mean,gender_x_region,male|142,5.898269,5.829116,5.97035,40403,123818.0
+degree_mean,gender_x_region,male|150,7.806564,7.767188,7.844571,149890,435153.0
+degree_mean,gender_x_region,male|multiple,9.753266,9.547966,9.99694,8042,21072.0
+degree_mean,gender_x_region,male|no_region,3.847566,3.816623,3.883325,58816,193655.0
+degree_mean,gender_x_region,missing|002,2.0,2.0,2.0,3,3.0
+degree_mean,gender_x_region,missing|019,3.411765,2.399615,4.612939,17,17.0
+degree_mean,gender_x_region,missing|142,22.272727,1.875,54.369545,11,11.0
+degree_mean,gender_x_region,missing|150,6.75,1.666667,16.339583,8,8.0
+degree_mean,gender_x_region,missing|no_region,2.349028,2.0,2.875579,977,977.0
+degree_mean,gender_x_region,multi_valued|002,2.8,1.5,4.166667,5,5.0
+degree_mean,gender_x_region,multi_valued|009,4.083333,2.375,5.939062,12,12.0
+degree_mean,gender_x_region,multi_valued|019,5.649123,4.710132,6.698343,114,114.0
+degree_mean,gender_x_region,multi_valued|142,5.119048,3.567519,7.467121,42,42.0
+degree_mean,gender_x_region,multi_valued|150,6.5,4.574392,9.058966,46,46.0
+degree_mean,gender_x_region,multi_valued|multiple,4.75,1.0,13.0,4,4.0
+degree_mean,gender_x_region,multi_valued|no_region,2.870968,2.128837,3.90625,31,31.0
+degree_mean,gender_x_region,other_value|002,2.8,1.922917,3.750481,15,15.0
+degree_mean,gender_x_region,other_value|009,4.660377,3.810799,5.586324,53,53.0
+degree_mean,gender_x_region,other_value|019,5.736527,5.263213,6.322767,668,668.0
+degree_mean,gender_x_region,other_value|142,4.744681,3.902378,5.78049,94,94.0
+degree_mean,gender_x_region,other_value|150,5.773109,5.203573,6.403886,238,238.0
+degree_mean,gender_x_region,other_value|multiple,14.962963,9.090636,23.502344,27,27.0
+degree_mean,gender_x_region,other_value|no_region,2.573034,2.183403,3.0,89,89.0
+degree_median,gender_x_region,female|002,3.0,3.0,3.0,2358,7709.0
+degree_median,gender_x_region,female|009,4.0,4.0,4.0,3854,11843.0
+degree_median,gender_x_region,female|019,5.0,5.0,5.0,30161,87187.0
+degree_median,gender_x_region,female|142,4.0,4.0,4.0,10716,32927.0
+degree_median,gender_x_region,female|150,5.0,5.0,5.0,27808,82921.0
+degree_median,gender_x_region,female|multiple,6.0,6.0,6.0,2055,5341.0
+degree_median,gender_x_region,female|no_region,3.0,3.0,3.0,8794,29033.0
+degree_median,gender_x_region,male|002,4.0,4.0,4.0,10745,35953.0
+degree_median,gender_x_region,male|009,4.0,4.0,4.0,14950,46295.0
+degree_median,gender_x_region,male|019,6.0,6.0,6.0,128954,383805.0
+degree_median,gender_x_region,male|142,4.0,4.0,4.0,40403,123818.0
+degree_median,gender_x_region,male|150,6.0,6.0,6.0,149890,435153.0
+degree_median,gender_x_region,male|multiple,7.0,7.0,7.0,8042,21072.0
+degree_median,gender_x_region,male|no_region,3.0,3.0,3.0,58816,193655.0
+degree_median,gender_x_region,missing|002,2.0,2.0,2.0,3,3.0
+degree_median,gender_x_region,missing|019,3.0,2.0,4.0,17,17.0
+degree_median,gender_x_region,missing|142,2.0,1.0,6.0,11,11.0
+degree_median,gender_x_region,missing|150,2.0,1.0,6.0,8,8.0
+degree_median,gender_x_region,missing|no_region,1.0,1.0,1.0,977,977.0
+degree_median,gender_x_region,multi_valued|002,3.0,1.0,5.0,5,5.0
+degree_median,gender_x_region,multi_valued|009,3.0,1.0,5.05,12,12.0
+degree_median,gender_x_region,multi_valued|019,4.0,3.0,5.0,114,114.0
+degree_median,gender_x_region,multi_valued|142,4.0,3.0,5.0,42,42.0
+degree_median,gender_x_region,multi_valued|150,4.0,3.0,5.0,46,46.0
+degree_median,gender_x_region,multi_valued|multiple,2.0,1.0,13.0,4,4.0
+degree_median,gender_x_region,multi_valued|no_region,2.0,1.0,3.0,31,31.0
+degree_median,gender_x_region,other_value|002,2.0,1.0,4.0,15,15.0
+degree_median,gender_x_region,other_value|009,4.0,3.0,5.0,53,53.0
+degree_median,gender_x_region,other_value|019,4.0,4.0,5.0,668,668.0
+degree_median,gender_x_region,other_value|142,4.0,3.0,4.0,94,94.0
+degree_median,gender_x_region,other_value|150,5.0,4.0,5.0,238,238.0
+degree_median,gender_x_region,other_value|multiple,7.0,5.0,15.0,27,27.0
+degree_median,gender_x_region,other_value|no_region,2.0,2.0,2.0,89,89.0
+degree_p90,gender_x_region,female|002,7.0,7.0,7.0,2358,7709.0
+degree_p90,gender_x_region,female|009,8.0,8.0,8.0,3854,11843.0
+degree_p90,gender_x_region,female|019,11.0,11.0,11.0,30161,87187.0
+degree_p90,gender_x_region,female|142,10.0,10.0,10.0,10716,32927.0
+degree_p90,gender_x_region,female|150,13.0,12.0,13.0,27808,82921.0
+degree_p90,gender_x_region,female|multiple,15.0,15.0,17.0,2055,5341.0
+degree_p90,gender_x_region,female|no_region,9.0,9.0,9.0,8794,29033.0
+degree_p90,gender_x_region,male|002,12.0,11.0,12.0,10745,35953.0
+degree_p90,gender_x_region,male|009,8.0,8.0,8.0,14950,46295.0
+degree_p90,gender_x_region,male|019,12.0,12.0,12.0,128954,383805.0
+degree_p90,gender_x_region,male|142,11.0,11.0,11.0,40403,123818.0
+degree_p90,gender_x_region,male|150,14.0,14.0,14.0,149890,435153.0
+degree_p90,gender_x_region,male|multiple,17.0,17.0,18.0,8042,21072.0
+degree_p90,gender_x_region,male|no_region,7.0,7.0,7.0,58816,193655.0
+degree_p90,gender_x_region,missing|002,2.0,2.0,2.0,3,3.0
+degree_p90,gender_x_region,missing|019,7.0,3.0,9.0,17,17.0
+degree_p90,gender_x_region,missing|142,89.0,3.0,135.0,11,11.0
+degree_p90,gender_x_region,missing|150,34.0,4.0,34.0,8,8.0
+degree_p90,gender_x_region,missing|no_region,4.0,4.0,5.0,977,977.0
+degree_p90,gender_x_region,multi_valued|002,5.0,2.0,5.0,5,5.0
+degree_p90,gender_x_region,multi_valued|009,8.0,4.0,11.0,12,12.0
+degree_p90,gender_x_region,multi_valued|019,12.0,9.0,13.0,114,114.0
+degree_p90,gender_x_region,multi_valued|142,9.0,7.0,10.0,42,42.0
+degree_p90,gender_x_region,multi_valued|150,14.0,8.0,27.0,46,46.0
+degree_p90,gender_x_region,multi_valued|multiple,13.0,1.0,13.0,4,4.0
+degree_p90,gender_x_region,multi_valued|no_region,5.0,3.0,14.0,31,31.0
+degree_p90,gender_x_region,other_value|002,5.0,3.0,7.0,15,15.0
+degree_p90,gender_x_region,other_value|009,9.0,7.0,11.0,53,53.0
+degree_p90,gender_x_region,other_value|019,11.0,9.0,12.0,668,668.0
+degree_p90,gender_x_region,other_value|142,7.0,6.0,15.0,94,94.0
+degree_p90,gender_x_region,other_value|150,12.0,9.0,13.0,238,238.0
+degree_p90,gender_x_region,other_value|multiple,35.0,17.0,99.0,27,27.0
+degree_p90,gender_x_region,other_value|no_region,5.0,4.0,6.0,89,89.0
+n_facts_mean,gender_x_region,female|002,3.653383,3.566385,3.745829,2358,7709.0
+n_facts_mean,gender_x_region,female|009,4.071071,3.990833,4.150357,3854,11843.0
+n_facts_mean,gender_x_region,female|019,5.123543,5.090888,5.157589,30161,87187.0
+n_facts_mean,gender_x_region,female|142,4.188005,4.136959,4.240581,10716,32927.0
+n_facts_mean,gender_x_region,female|150,5.513234,5.472565,5.554977,27808,82921.0
+n_facts_mean,gender_x_region,female|multiple,6.369035,6.202254,6.558803,2055,5341.0
+n_facts_mean,gender_x_region,female|no_region,3.559421,3.49486,3.622924,8794,29033.0
+n_facts_mean,gender_x_region,male|002,5.369884,5.298482,5.45143,10745,35953.0
+n_facts_mean,gender_x_region,male|009,4.353815,4.310006,4.400142,14950,46295.0
+n_facts_mean,gender_x_region,male|019,6.057343,6.038742,6.076197,128954,383805.0
+n_facts_mean,gender_x_region,male|142,4.878615,4.846231,4.91505,40403,123818.0
+n_facts_mean,gender_x_region,male|150,6.960904,6.938615,6.984461,149890,435153.0
+n_facts_mean,gender_x_region,male|multiple,8.084047,7.973304,8.20152,8042,21072.0
+n_facts_mean,gender_x_region,male|no_region,3.509432,3.487886,3.531801,58816,193655.0
+n_facts_mean,gender_x_region,missing|002,2.0,2.0,2.0,3,3.0
+n_facts_mean,gender_x_region,missing|019,2.882353,2.263158,3.611458,17,17.0
+n_facts_mean,gender_x_region,missing|142,2.363636,1.333333,3.625,11,11.0
+n_facts_mean,gender_x_region,missing|150,3.375,1.666667,5.286905,8,8.0
+n_facts_mean,gender_x_region,missing|no_region,1.889458,1.783389,2.012797,977,977.0
+n_facts_mean,gender_x_region,multi_valued|002,2.8,1.5,4.166667,5,5.0
+n_facts_mean,gender_x_region,multi_valued|009,3.75,2.222222,5.437674,12,12.0
+n_facts_mean,gender_x_region,multi_valued|019,4.464912,3.964846,5.010207,114,114.0
+n_facts_mean,gender_x_region,multi_valued|142,3.97619,3.232446,4.775567,42,42.0
+n_facts_mean,gender_x_region,multi_valued|150,4.652174,3.710263,5.650179,46,46.0
+n_facts_mean,gender_x_region,multi_valued|multiple,3.0,1.0,6.0,4,4.0
+n_facts_mean,gender_x_region,multi_valued|no_region,2.806452,2.096561,3.750781,31,31.0
+n_facts_mean,gender_x_region,other_value|002,2.866667,1.933333,3.857381,15,15.0
+n_facts_mean,gender_x_region,other_value|009,4.113208,3.533158,4.78744,53,53.0
+n_facts_mean,gender_x_region,other_value|019,4.679641,4.427268,4.959529,668,668.0
+n_facts_mean,gender_x_region,other_value|142,3.87234,3.415818,4.359482,94,94.0
+n_facts_mean,gender_x_region,other_value|150,4.92437,4.526277,5.39139,238,238.0
+n_facts_mean,gender_x_region,other_value|multiple,8.814815,6.608478,11.542014,27,27.0
+n_facts_mean,gender_x_region,other_value|no_region,2.41573,2.097421,2.766256,89,89.0
+n_facts_median,gender_x_region,female|002,3.0,3.0,3.0,2358,7709.0
+n_facts_median,gender_x_region,female|009,4.0,3.0,4.0,3854,11843.0
+n_facts_median,gender_x_region,female|019,5.0,5.0,5.0,30161,87187.0
+n_facts_median,gender_x_region,female|142,4.0,4.0,4.0,10716,32927.0
+n_facts_median,gender_x_region,female|150,5.0,5.0,5.0,27808,82921.0
+n_facts_median,gender_x_region,female|multiple,5.0,5.0,6.0,2055,5341.0
+n_facts_median,gender_x_region,female|no_region,3.0,3.0,3.0,8794,29033.0
+n_facts_median,gender_x_region,male|002,4.0,4.0,4.0,10745,35953.0
+n_facts_median,gender_x_region,male|009,4.0,4.0,4.0,14950,46295.0
+n_facts_median,gender_x_region,male|019,5.0,5.0,5.0,128954,383805.0
+n_facts_median,gender_x_region,male|142,4.0,4.0,4.0,40403,123818.0
+n_facts_median,gender_x_region,male|150,6.0,6.0,6.0,149890,435153.0
+n_facts_median,gender_x_region,male|multiple,7.0,7.0,7.0,8042,21072.0
+n_facts_median,gender_x_region,male|no_region,3.0,3.0,3.0,58816,193655.0
+n_facts_median,gender_x_region,missing|002,2.0,2.0,2.0,3,3.0
+n_facts_median,gender_x_region,missing|019,3.0,2.0,4.0,17,17.0
+n_facts_median,gender_x_region,missing|142,1.0,1.0,4.0,11,11.0
+n_facts_median,gender_x_region,missing|150,2.0,1.0,6.0,8,8.0
+n_facts_median,gender_x_region,missing|no_region,1.0,1.0,1.0,977,977.0
+n_facts_median,gender_x_region,multi_valued|002,3.0,1.0,5.0,5,5.0
+n_facts_median,gender_x_region,multi_valued|009,2.0,1.0,4.075,12,12.0
+n_facts_median,gender_x_region,multi_valued|019,4.0,3.0,4.0,114,114.0
+n_facts_median,gender_x_region,multi_valued|142,3.0,3.0,5.0,42,42.0
+n_facts_median,gender_x_region,multi_valued|150,4.0,3.0,5.0,46,46.0
+n_facts_median,gender_x_region,multi_valued|multiple,2.0,1.0,6.0,4,4.0
+n_facts_median,gender_x_region,multi_valued|no_region,2.0,2.0,3.0,31,31.0
+n_facts_median,gender_x_region,other_value|002,2.0,1.0,4.0,15,15.0
+n_facts_median,gender_x_region,other_value|009,4.0,3.0,4.0,53,53.0
+n_facts_median,gender_x_region,other_value|019,4.0,4.0,4.0,668,668.0
+n_facts_median,gender_x_region,other_value|142,4.0,3.0,4.0,94,94.0
+n_facts_median,gender_x_region,other_value|150,4.0,4.0,5.0,238,238.0
+n_facts_median,gender_x_region,other_value|multiple,6.0,5.0,11.0,27,27.0
+n_facts_median,gender_x_region,other_value|no_region,2.0,2.0,2.0,89,89.0
+gap:award_rate,gender,female - male,0.002171,0.001038,0.003335,85746,256961.0
+gap:occupation_rate:activism_civil_society,gender,female - male,0.012923,0.011939,0.013864,85746,256961.0
+gap:occupation_rate:business,gender,female - male,-0.011799,-0.012754,-0.010899,85746,256961.0
+gap:occupation_rate:education,gender,female - male,0.004931,0.004222,0.005688,85746,256961.0
+gap:occupation_rate:engineering_technology,gender,female - male,-0.010604,-0.011115,-0.010081,85746,256961.0
+gap:occupation_rate:film_tv_performing,gender,female - male,0.1286,0.125902,0.131622,85746,256961.0
+gap:occupation_rate:humanities_social_sciences,gender,female - male,-0.004068,-0.005512,-0.002668,85746,256961.0
+gap:occupation_rate:journalism_media,gender,female - male,0.011439,0.010139,0.012722,85746,256961.0
+gap:occupation_rate:law,gender,female - male,-0.016448,-0.017564,-0.015354,85746,256961.0
+gap:occupation_rate:literature,gender,female - male,0.047649,0.045428,0.049881,85746,256961.0
+gap:occupation_rate:medicine,gender,female - male,0.001088,0.000262,0.001946,85746,256961.0
+gap:occupation_rate:military_security,gender,female - male,-0.031802,-0.032574,-0.031069,85746,256961.0
+gap:occupation_rate:music,gender,female - male,0.030529,0.028236,0.032678,85746,256961.0
+gap:occupation_rate:natural_sciences,gender,female - male,-0.011806,-0.013091,-0.010471,85746,256961.0
+gap:occupation_rate:no_occupation,gender,female - male,-0.003919,-0.005349,-0.002404,85746,256961.0
+gap:occupation_rate:nobility_royalty,gender,female - male,0.00289,0.002053,0.003645,85746,256961.0
+gap:occupation_rate:other,gender,female - male,0.006068,0.004941,0.007257,85746,256961.0
+gap:occupation_rate:politics_government,gender,female - male,-0.032312,-0.034455,-0.030161,85746,256961.0
+gap:occupation_rate:religion,gender,female - male,-0.022402,-0.023208,-0.021575,85746,256961.0
+gap:occupation_rate:sports,gender,female - male,-0.10978,-0.112961,-0.106388,85746,256961.0
+gap:occupation_rate:visual_arts_design,gender,female - male,0.008823,0.007079,0.01046,85746,256961.0
+gap:degree_mean,gender,female - male,-0.523224,-0.570356,-0.474944,85746,256961.0
+gap:degree_median,gender,female - male,0.0,-1.0,0.0,85746,256961.0
+gap:degree_p90,gender,female - male,-1.0,-1.0,-1.0,85746,256961.0
+gap:n_facts_mean,gender,female - male,-0.923705,-0.948172,-0.898874,85746,256961.0
+gap:n_facts_median,gender,female - male,-1.0,-1.0,-1.0,85746,256961.0
+ks_degree,gender,female vs male,0.076882,0.073793,0.080441,85746,256961.0
+gap:award_rate,region,002 - 150,-0.059969,-0.061475,-0.058391,13126,43685.0
+gap:occupation_rate:activism_civil_society,region,002 - 150,0.00812,0.00616,0.010157,13126,43685.0
+gap:occupation_rate:business,region,002 - 150,0.000617,-0.001819,0.002949,13126,43685.0
+gap:occupation_rate:education,region,002 - 150,0.000708,-0.000575,0.002094,13126,43685.0
+gap:occupation_rate:engineering_technology,region,002 - 150,-0.00441,-0.005908,-0.002916,13126,43685.0
+gap:occupation_rate:film_tv_performing,region,002 - 150,-0.034656,-0.038075,-0.030949,13126,43685.0
+gap:occupation_rate:humanities_social_sciences,region,002 - 150,-0.02913,-0.031699,-0.026546,13126,43685.0
+gap:occupation_rate:journalism_media,region,002 - 150,-0.006541,-0.008466,-0.004387,13126,43685.0
+gap:occupation_rate:law,region,002 - 150,0.003159,0.000704,0.00561,13126,43685.0
+gap:occupation_rate:literature,region,002 - 150,-0.015786,-0.019682,-0.01164,13126,43685.0
+gap:occupation_rate:medicine,region,002 - 150,-0.004373,-0.006015,-0.00251,13126,43685.0
+gap:occupation_rate:military_security,region,002 - 150,-0.016132,-0.018509,-0.013461,13126,43685.0
+gap:occupation_rate:music,region,002 - 150,-0.026929,-0.030755,-0.023293,13126,43685.0
+gap:occupation_rate:natural_sciences,region,002 - 150,-0.030552,-0.032684,-0.028322,13126,43685.0
+gap:occupation_rate:no_occupation,region,002 - 150,0.006084,0.003455,0.008549,13126,43685.0
+gap:occupation_rate:nobility_royalty,region,002 - 150,1.7e-05,-0.001644,0.001685,13126,43685.0
+gap:occupation_rate:other,region,002 - 150,-0.006644,-0.0084,-0.004745,13126,43685.0
+gap:occupation_rate:politics_government,region,002 - 150,0.106357,0.100107,0.113029,13126,43685.0
+gap:occupation_rate:religion,region,002 - 150,-0.008208,-0.010587,-0.005748,13126,43685.0
+gap:occupation_rate:sports,region,002 - 150,0.100934,0.091316,0.109272,13126,43685.0
+gap:occupation_rate:visual_arts_design,region,002 - 150,-0.042635,-0.045431,-0.039627,13126,43685.0
+gap:degree_mean,region,002 - 150,-2.400563,-2.475758,-2.31866,13126,43685.0
+gap:degree_median,region,002 - 150,-2.0,-2.0,-2.0,13126,43685.0
+gap:degree_p90,region,002 - 150,-3.0,-3.0,-3.0,13126,43685.0
+gap:n_facts_mean,region,002 - 150,-1.662539,-1.727288,-1.586314,13126,43685.0
+gap:n_facts_median,region,002 - 150,-2.0,-2.0,-2.0,13126,43685.0
+ks_degree,region,002 vs 150,0.24225,0.23315,0.250641,13126,43685.0
+gap:award_rate,region,009 - 150,-0.027544,-0.029449,-0.025373,18869,58203.0
+gap:occupation_rate:activism_civil_society,region,009 - 150,0.009883,0.008145,0.011774,18869,58203.0
+gap:occupation_rate:business,region,009 - 150,0.003646,0.001549,0.005855,18869,58203.0
+gap:occupation_rate:education,region,009 - 150,0.002077,0.000866,0.003303,18869,58203.0
+gap:occupation_rate:engineering_technology,region,009 - 150,-0.002536,-0.003942,-0.001161,18869,58203.0
+gap:occupation_rate:film_tv_performing,region,009 - 150,-0.00911,-0.012853,-0.005092,18869,58203.0
+gap:occupation_rate:humanities_social_sciences,region,009 - 150,-0.028774,-0.031061,-0.026294,18869,58203.0
+gap:occupation_rate:journalism_media,region,009 - 150,0.00511,0.002717,0.007422,18869,58203.0
+gap:occupation_rate:law,region,009 - 150,0.006182,0.004039,0.008602,18869,58203.0
+gap:occupation_rate:literature,region,009 - 150,-0.02535,-0.028246,-0.022361,18869,58203.0
+gap:occupation_rate:medicine,region,009 - 150,0.000767,-0.000939,0.00254,18869,58203.0
+gap:occupation_rate:military_security,region,009 - 150,-0.022563,-0.024364,-0.020778,18869,58203.0
+gap:occupation_rate:music,region,009 - 150,-0.025479,-0.028709,-0.021562,18869,58203.0
+gap:occupation_rate:natural_sciences,region,009 - 150,-0.014396,-0.016845,-0.011743,18869,58203.0
+gap:occupation_rate:no_occupation,region,009 - 150,0.00678,0.004523,0.008969,18869,58203.0
+gap:occupation_rate:nobility_royalty,region,009 - 150,-0.007767,-0.008369,-0.007102,18869,58203.0
+gap:occupation_rate:other,region,009 - 150,0.00532,0.003055,0.007585,18869,58203.0
+gap:occupation_rate:politics_government,region,009 - 150,0.049819,0.044578,0.054965,18869,58203.0
+gap:occupation_rate:religion,region,009 - 150,-0.017634,-0.019197,-0.015998,18869,58203.0
+gap:occupation_rate:sports,region,009 - 150,0.087525,0.079108,0.095199,18869,58203.0
+gap:occupation_rate:visual_arts_design,region,009 - 150,-0.0235,-0.026476,-0.020381,18869,58203.0
+gap:degree_mean,region,009 - 150,-3.035317,-3.09162,-2.972878,18869,58203.0
+gap:degree_median,region,009 - 150,-2.0,-2.0,-2.0,18869,58203.0
+gap:degree_p90,region,009 - 150,-6.0,-6.0,-6.0,18869,58203.0
+gap:n_facts_mean,region,009 - 150,-2.432191,-2.473643,-2.390407,18869,58203.0
+gap:n_facts_median,region,009 - 150,-2.0,-2.0,-2.0,18869,58203.0
+ks_degree,region,009 vs 150,0.301456,0.294771,0.307933,18869,58203.0
+gap:award_rate,region,019 - 150,-0.007257,-0.00836,-0.006072,159914,471791.0
+gap:occupation_rate:activism_civil_society,region,019 - 150,0.001467,0.000917,0.002028,159914,471791.0
+gap:occupation_rate:business,region,019 - 150,0.012549,0.011503,0.01368,159914,471791.0
+gap:occupation_rate:education,region,019 - 150,0.00327,0.002701,0.003816,159914,471791.0
+gap:occupation_rate:engineering_technology,region,019 - 150,0.001471,0.000758,0.002265,159914,471791.0
+gap:occupation_rate:film_tv_performing,region,019 - 150,0.032436,0.030481,0.034441,159914,471791.0
+gap:occupation_rate:humanities_social_sciences,region,019 - 150,-0.011739,-0.013151,-0.010308,159914,471791.0
+gap:occupation_rate:journalism_media,region,019 - 150,0.010778,0.009652,0.011905,159914,471791.0
+gap:occupation_rate:law,region,019 - 150,0.039927,0.038503,0.041286,159914,471791.0
+gap:occupation_rate:literature,region,019 - 150,-0.003417,-0.00492,-0.0018,159914,471791.0
+gap:occupation_rate:medicine,region,019 - 150,-0.002342,-0.003112,-0.00161,159914,471791.0
+gap:occupation_rate:military_security,region,019 - 150,-0.013102,-0.014155,-0.012071,159914,471791.0
+gap:occupation_rate:music,region,019 - 150,0.016046,0.014128,0.018156,159914,471791.0
+gap:occupation_rate:natural_sciences,region,019 - 150,-0.007336,-0.00858,-0.006012,159914,471791.0
+gap:occupation_rate:no_occupation,region,019 - 150,0.004866,0.00398,0.005758,159914,471791.0
+gap:occupation_rate:nobility_royalty,region,019 - 150,-0.008096,-0.008553,-0.007658,159914,471791.0
+gap:occupation_rate:other,region,019 - 150,-5.4e-05,-0.000929,0.000862,159914,471791.0
+gap:occupation_rate:politics_government,region,019 - 150,0.034916,0.032763,0.036968,159914,471791.0
+gap:occupation_rate:religion,region,019 - 150,-0.014072,-0.015074,-0.013103,159914,471791.0
+gap:occupation_rate:sports,region,019 - 150,-0.079081,-0.08277,-0.075719,159914,471791.0
+gap:occupation_rate:visual_arts_design,region,019 - 150,-0.018488,-0.020025,-0.016946,159914,471791.0
+gap:degree_mean,region,019 - 150,-0.711999,-0.765555,-0.6618,159914,471791.0
+gap:degree_median,region,019 - 150,-1.0,-1.0,-1.0,159914,471791.0
+gap:degree_p90,region,019 - 150,-2.0,-2.0,-2.0,159914,471791.0
+gap:n_facts_mean,region,019 - 150,-0.845804,-0.875399,-0.819652,159914,471791.0
+gap:n_facts_median,region,019 - 150,-1.0,-1.0,-1.0,159914,471791.0
+ks_degree,region,019 vs 150,0.08901,0.086359,0.09235,159914,471791.0
+gap:award_rate,region,142 - 150,-0.023556,-0.025055,-0.022093,51266,156892.0
+gap:occupation_rate:activism_civil_society,region,142 - 150,0.004604,0.003631,0.005586,51266,156892.0
+gap:occupation_rate:business,region,142 - 150,0.002698,0.001279,0.004086,51266,156892.0
+gap:occupation_rate:education,region,142 - 150,0.000888,0.00018,0.001698,51266,156892.0
+gap:occupation_rate:engineering_technology,region,142 - 150,-0.00454,-0.005416,-0.003639,51266,156892.0
+gap:occupation_rate:film_tv_performing,region,142 - 150,0.067919,0.064603,0.071362,51266,156892.0
+gap:occupation_rate:humanities_social_sciences,region,142 - 150,-0.020148,-0.021935,-0.018356,51266,156892.0
+gap:occupation_rate:journalism_media,region,142 - 150,-0.005433,-0.006624,-0.004139,51266,156892.0
+gap:occupation_rate:law,region,142 - 150,0.001597,0.000214,0.00301,51266,156892.0
+gap:occupation_rate:literature,region,142 - 150,0.004945,0.002531,0.00738,51266,156892.0
+gap:occupation_rate:medicine,region,142 - 150,-0.005467,-0.006479,-0.00454,51266,156892.0
+gap:occupation_rate:military_security,region,142 - 150,-0.003794,-0.00548,-0.002014,51266,156892.0
+gap:occupation_rate:music,region,142 - 150,-0.009642,-0.012052,-0.007105,51266,156892.0
+gap:occupation_rate:natural_sciences,region,142 - 150,-0.019843,-0.021458,-0.018219,51266,156892.0
+gap:occupation_rate:no_occupation,region,142 - 150,0.015232,0.013579,0.016828,51266,156892.0
+gap:occupation_rate:nobility_royalty,region,142 - 150,0.001893,0.000835,0.002945,51266,156892.0
+gap:occupation_rate:other,region,142 - 150,-0.000258,-0.001607,0.001006,51266,156892.0
+gap:occupation_rate:politics_government,region,142 - 150,0.072812,0.069464,0.076115,51266,156892.0
+gap:occupation_rate:religion,region,142 - 150,-0.012845,-0.014161,-0.011535,51266,156892.0
+gap:occupation_rate:sports,region,142 - 150,-0.060875,-0.066005,-0.056095,51266,156892.0
+gap:occupation_rate:visual_arts_design,region,142 - 150,-0.029741,-0.031855,-0.02771,51266,156892.0
+gap:degree_mean,region,142 - 150,-1.856497,-1.923708,-1.783955,51266,156892.0
+gap:degree_median,region,142 - 150,-2.0,-2.0,-2.0,51266,156892.0
+gap:degree_p90,region,142 - 150,-3.0,-3.0,-3.0,51266,156892.0
+gap:n_facts_mean,region,142 - 150,-1.995475,-2.029342,-1.959305,51266,156892.0
+gap:n_facts_median,region,142 - 150,-2.0,-2.0,-2.0,51266,156892.0
+ks_degree,region,142 vs 150,0.203367,0.198296,0.208429,51266,156892.0
+gap:award_rate,region,multiple - 150,0.055084,0.050273,0.059984,10128,26444.0
+gap:occupation_rate:activism_civil_society,region,multiple - 150,0.00362,0.001552,0.0057,10128,26444.0
+gap:occupation_rate:business,region,multiple - 150,0.011254,0.00794,0.014862,10128,26444.0
+gap:occupation_rate:education,region,multiple - 150,0.003417,0.001578,0.005366,10128,26444.0
+gap:occupation_rate:engineering_technology,region,multiple - 150,0.004007,0.001428,0.006608,10128,26444.0
+gap:occupation_rate:film_tv_performing,region,multiple - 150,0.041932,0.035654,0.048793,10128,26444.0
+gap:occupation_rate:humanities_social_sciences,region,multiple - 150,0.011813,0.007083,0.017099,10128,26444.0
+gap:occupation_rate:journalism_media,region,multiple - 150,0.003555,0.000311,0.006782,10128,26444.0
+gap:occupation_rate:law,region,multiple - 150,-0.002681,-0.005284,-2.2e-05,10128,26444.0
+gap:occupation_rate:literature,region,multiple - 150,0.013623,0.008094,0.019266,10128,26444.0
+gap:occupation_rate:medicine,region,multiple - 150,0.001979,-0.000774,0.004708,10128,26444.0
+gap:occupation_rate:military_security,region,multiple - 150,-0.017169,-0.019715,-0.014311,10128,26444.0
+gap:occupation_rate:music,region,multiple - 150,0.001076,-0.004706,0.007029,10128,26444.0
+gap:occupation_rate:natural_sciences,region,multiple - 150,0.032602,0.027366,0.038125,10128,26444.0
+gap:occupation_rate:no_occupation,region,multiple - 150,-0.007661,-0.00933,-0.005854,10128,26444.0
+gap:occupation_rate:nobility_royalty,region,multiple - 150,-0.006916,-0.007916,-0.005937,10128,26444.0
+gap:occupation_rate:other,region,multiple - 150,-0.002941,-0.005784,-0.000278,10128,26444.0
+gap:occupation_rate:politics_government,region,multiple - 150,-0.019959,-0.02461,-0.014894,10128,26444.0
+gap:occupation_rate:religion,region,multiple - 150,-0.009054,-0.01191,-0.006154,10128,26444.0
+gap:occupation_rate:sports,region,multiple - 150,-0.061335,-0.072107,-0.050836,10128,26444.0
+gap:occupation_rate:visual_arts_design,region,multiple - 150,-0.001163,-0.006838,0.003739,10128,26444.0
+gap:degree_mean,region,multiple - 150,1.869393,1.675625,2.078656,10128,26444.0
+gap:degree_median,region,multiple - 150,1.0,1.0,1.0,10128,26444.0
+gap:degree_p90,region,multiple - 150,3.0,3.0,3.0,10128,26444.0
+gap:n_facts_mean,region,multiple - 150,1.009506,0.905681,1.107862,10128,26444.0
+gap:n_facts_median,region,multiple - 150,0.0,0.0,1.0,10128,26444.0
+ks_degree,region,multiple vs 150,0.086701,0.078516,0.09909,10128,26444.0
+gap:award_rate,region,no_region - 150,-0.055194,-0.056229,-0.054174,68707,223785.0
+gap:occupation_rate:activism_civil_society,region,no_region - 150,0.002249,0.001447,0.003021,68707,223785.0
+gap:occupation_rate:business,region,no_region - 150,0.01396,0.012446,0.015416,68707,223785.0
+gap:occupation_rate:education,region,no_region - 150,0.004012,0.003233,0.004862,68707,223785.0
+gap:occupation_rate:engineering_technology,region,no_region - 150,0.004638,0.003553,0.005741,68707,223785.0
+gap:occupation_rate:film_tv_performing,region,no_region - 150,-0.034362,-0.03627,-0.032297,68707,223785.0
+gap:occupation_rate:humanities_social_sciences,region,no_region - 150,-0.005772,-0.00747,-0.003959,68707,223785.0
+gap:occupation_rate:journalism_media,region,no_region - 150,0.001536,0.000155,0.00283,68707,223785.0
+gap:occupation_rate:law,region,no_region - 150,0.007058,0.005793,0.008445,68707,223785.0
+gap:occupation_rate:literature,region,no_region - 150,0.00738,0.005115,0.009611,68707,223785.0
+gap:occupation_rate:medicine,region,no_region - 150,0.00476,0.003522,0.005904,68707,223785.0
+gap:occupation_rate:military_security,region,no_region - 150,0.00575,0.004133,0.007508,68707,223785.0
+gap:occupation_rate:music,region,no_region - 150,-0.036628,-0.038535,-0.034752,68707,223785.0
+gap:occupation_rate:natural_sciences,region,no_region - 150,-0.00204,-0.003769,-0.00019,68707,223785.0
+gap:occupation_rate:no_occupation,region,no_region - 150,0.151532,0.14876,0.154586,68707,223785.0
+gap:occupation_rate:nobility_royalty,region,no_region - 150,0.016494,0.015179,0.017788,68707,223785.0
+gap:occupation_rate:other,region,no_region - 150,0.020849,0.019211,0.022488,68707,223785.0
+gap:occupation_rate:politics_government,region,no_region - 150,0.00763,0.004904,0.010153,68707,223785.0
+gap:occupation_rate:religion,region,no_region - 150,0.04715,0.044912,0.04938,68707,223785.0
+gap:occupation_rate:sports,region,no_region - 150,-0.206568,-0.210277,-0.202698,68707,223785.0
+gap:occupation_rate:visual_arts_design,region,no_region - 150,-0.009628,-0.011743,-0.007388,68707,223785.0
+gap:degree_mean,region,no_region - 150,-3.748704,-3.790934,-3.702161,68707,223785.0
+gap:degree_median,region,no_region - 150,-3.0,-3.0,-3.0,68707,223785.0
+gap:degree_p90,region,no_region - 150,-7.0,-7.0,-7.0,68707,223785.0
+gap:n_facts_mean,region,no_region - 150,-3.219818,-3.248877,-3.189794,68707,223785.0
+gap:n_facts_median,region,no_region - 150,-3.0,-3.0,-3.0,68707,223785.0
+ks_degree,region,no_region vs 150,0.411633,0.407388,0.415995,68707,223785.0
+gap:award_rate,gender_x_region,female|002 - male|002,0.009875,0.006054,0.013904,2358,7709.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|002 - male|002,0.030933,0.023423,0.038621,2358,7709.0
+gap:occupation_rate:business,gender_x_region,female|002 - male|002,0.006678,0.000369,0.013225,2358,7709.0
+gap:occupation_rate:education,gender_x_region,female|002 - male|002,-0.001037,-0.003847,0.0027,2358,7709.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|002 - male|002,-0.00201,-0.005226,0.001461,2358,7709.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|002 - male|002,0.084078,0.070704,0.097149,2358,7709.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|002 - male|002,-0.000497,-0.006549,0.006122,2358,7709.0
+gap:occupation_rate:journalism_media,gender_x_region,female|002 - male|002,0.009904,0.003938,0.016042,2358,7709.0
+gap:occupation_rate:law,gender_x_region,female|002 - male|002,0.010009,0.002969,0.017366,2358,7709.0
+gap:occupation_rate:literature,gender_x_region,female|002 - male|002,0.043567,0.032169,0.054818,2358,7709.0
+gap:occupation_rate:medicine,gender_x_region,female|002 - male|002,0.006852,0.001823,0.012008,2358,7709.0
+gap:occupation_rate:military_security,gender_x_region,female|002 - male|002,-0.021589,-0.024978,-0.017964,2358,7709.0
+gap:occupation_rate:music,gender_x_region,female|002 - male|002,0.025549,0.01502,0.036702,2358,7709.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|002 - male|002,0.014272,0.007931,0.021334,2358,7709.0
+gap:occupation_rate:no_occupation,gender_x_region,female|002 - male|002,-0.017554,-0.021522,-0.013312,2358,7709.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|002 - male|002,-0.005608,-0.008766,-0.002017,2358,7709.0
+gap:occupation_rate:other,gender_x_region,female|002 - male|002,0.00741,0.002245,0.013111,2358,7709.0
+gap:occupation_rate:politics_government,gender_x_region,female|002 - male|002,-0.02872,-0.044793,-0.009883,2358,7709.0
+gap:occupation_rate:religion,gender_x_region,female|002 - male|002,-0.015898,-0.019604,-0.011727,2358,7709.0
+gap:occupation_rate:sports,gender_x_region,female|002 - male|002,-0.161252,-0.183574,-0.138878,2358,7709.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|002 - male|002,0.014912,0.007617,0.02229,2358,7709.0
+gap:degree_mean,gender_x_region,female|002 - male|002,-1.606177,-1.757809,-1.455817,2358,7709.0
+gap:degree_median,gender_x_region,female|002 - male|002,-1.0,-1.0,-1.0,2358,7709.0
+gap:degree_p90,gender_x_region,female|002 - male|002,-5.0,-5.0,-4.0,2358,7709.0
+gap:n_facts_mean,gender_x_region,female|002 - male|002,-1.716501,-1.842256,-1.597771,2358,7709.0
+gap:n_facts_median,gender_x_region,female|002 - male|002,-1.0,-1.0,-1.0,2358,7709.0
+ks_degree,gender_x_region,female|002 vs male|002,0.18431,0.169188,0.200408,2358,7709.0
+gap:award_rate,gender_x_region,female|009 - male|009,0.003776,-0.001177,0.008528,3854,11843.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|009 - male|009,0.014838,0.009241,0.019743,3854,11843.0
+gap:occupation_rate:business,gender_x_region,female|009 - male|009,-0.006985,-0.011779,-0.002244,3854,11843.0
+gap:occupation_rate:education,gender_x_region,female|009 - male|009,0.010385,0.006328,0.01442,3854,11843.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|009 - male|009,-0.007653,-0.009872,-0.005276,3854,11843.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|009 - male|009,0.080345,0.067838,0.091876,3854,11843.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|009 - male|009,0.003097,-0.002165,0.008677,3854,11843.0
+gap:occupation_rate:journalism_media,gender_x_region,female|009 - male|009,0.011214,0.004965,0.01801,3854,11843.0
+gap:occupation_rate:law,gender_x_region,female|009 - male|009,-0.004507,-0.009294,0.000203,3854,11843.0
+gap:occupation_rate:literature,gender_x_region,female|009 - male|009,0.04587,0.037468,0.05541,3854,11843.0
+gap:occupation_rate:medicine,gender_x_region,female|009 - male|009,0.0114,0.0061,0.017042,3854,11843.0
+gap:occupation_rate:military_security,gender_x_region,female|009 - male|009,-0.015577,-0.017811,-0.013444,3854,11843.0
+gap:occupation_rate:music,gender_x_region,female|009 - male|009,0.026992,0.018317,0.036129,3854,11843.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|009 - male|009,0.001734,-0.00466,0.007938,3854,11843.0
+gap:occupation_rate:no_occupation,gender_x_region,female|009 - male|009,-0.011998,-0.015931,-0.007712,3854,11843.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|009 - male|009,0.000661,-0.000642,0.002138,3854,11843.0
+gap:occupation_rate:other,gender_x_region,female|009 - male|009,0.008611,0.002491,0.014442,3854,11843.0
+gap:occupation_rate:politics_government,gender_x_region,female|009 - male|009,-0.055817,-0.065917,-0.045331,3854,11843.0
+gap:occupation_rate:religion,gender_x_region,female|009 - male|009,-0.004425,-0.006941,-0.001668,3854,11843.0
+gap:occupation_rate:sports,gender_x_region,female|009 - male|009,-0.135774,-0.152869,-0.116972,3854,11843.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|009 - male|009,0.027588,0.01923,0.03573,3854,11843.0
+gap:degree_mean,gender_x_region,female|009 - male|009,-0.114021,-0.24392,0.017073,3854,11843.0
+gap:degree_median,gender_x_region,female|009 - male|009,0.0,0.0,0.0,3854,11843.0
+gap:degree_p90,gender_x_region,female|009 - male|009,0.0,0.0,0.0,3854,11843.0
+gap:n_facts_mean,gender_x_region,female|009 - male|009,-0.282744,-0.378866,-0.189825,3854,11843.0
+gap:n_facts_median,gender_x_region,female|009 - male|009,0.0,-1.0,0.0,3854,11843.0
+ks_degree,gender_x_region,female|009 vs male|009,0.062621,0.047184,0.080171,3854,11843.0
+gap:award_rate,gender_x_region,female|019 - male|019,0.01394,0.011742,0.016322,30161,87187.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|019 - male|019,0.017445,0.015695,0.019221,30161,87187.0
+gap:occupation_rate:business,gender_x_region,female|019 - male|019,-0.018077,-0.019726,-0.016463,30161,87187.0
+gap:occupation_rate:education,gender_x_region,female|019 - male|019,0.00734,0.005902,0.008823,30161,87187.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|019 - male|019,-0.011522,-0.012421,-0.010614,30161,87187.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|019 - male|019,0.143262,0.138149,0.148475,30161,87187.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|019 - male|019,0.009243,0.006591,0.011883,30161,87187.0
+gap:occupation_rate:journalism_media,gender_x_region,female|019 - male|019,0.011424,0.008808,0.013936,30161,87187.0
+gap:occupation_rate:law,gender_x_region,female|019 - male|019,-0.035429,-0.037908,-0.032851,30161,87187.0
+gap:occupation_rate:literature,gender_x_region,female|019 - male|019,0.079776,0.075689,0.083883,30161,87187.0
+gap:occupation_rate:medicine,gender_x_region,female|019 - male|019,0.002548,0.001084,0.003939,30161,87187.0
+gap:occupation_rate:military_security,gender_x_region,female|019 - male|019,-0.023722,-0.024779,-0.022682,30161,87187.0
+gap:occupation_rate:music,gender_x_region,female|019 - male|019,0.016155,0.012131,0.020035,30161,87187.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|019 - male|019,-0.003955,-0.006233,-0.001691,30161,87187.0
+gap:occupation_rate:no_occupation,gender_x_region,female|019 - male|019,-0.009336,-0.010782,-0.007835,30161,87187.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|019 - male|019,0.001509,0.000982,0.002081,30161,87187.0
+gap:occupation_rate:other,gender_x_region,female|019 - male|019,0.003995,0.0022,0.005741,30161,87187.0
+gap:occupation_rate:politics_government,gender_x_region,female|019 - male|019,-0.02752,-0.031559,-0.023647,30161,87187.0
+gap:occupation_rate:religion,gender_x_region,female|019 - male|019,-0.009104,-0.010094,-0.00804,30161,87187.0
+gap:occupation_rate:sports,gender_x_region,female|019 - male|019,-0.178968,-0.183821,-0.173909,30161,87187.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|019 - male|019,0.024937,0.021846,0.028071,30161,87187.0
+gap:degree_mean,gender_x_region,female|019 - male|019,-0.643468,-0.731947,-0.55661,30161,87187.0
+gap:degree_median,gender_x_region,female|019 - male|019,-1.0,-1.0,-1.0,30161,87187.0
+gap:degree_p90,gender_x_region,female|019 - male|019,-1.0,-1.0,-1.0,30161,87187.0
+gap:n_facts_mean,gender_x_region,female|019 - male|019,-0.9338,-0.974026,-0.894391,30161,87187.0
+gap:n_facts_median,gender_x_region,female|019 - male|019,0.0,0.0,0.0,30161,87187.0
+ks_degree,gender_x_region,female|019 vs male|019,0.096563,0.090578,0.103345,30161,87187.0
+gap:award_rate,gender_x_region,female|142 - male|142,-0.001195,-0.004224,0.001832,10716,32927.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|142 - male|142,0.009218,0.006785,0.011822,10716,32927.0
+gap:occupation_rate:business,gender_x_region,female|142 - male|142,-0.011126,-0.013416,-0.008626,10716,32927.0
+gap:occupation_rate:education,gender_x_region,female|142 - male|142,0.003043,0.001263,0.004963,10716,32927.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|142 - male|142,-0.005954,-0.007145,-0.00479,10716,32927.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|142 - male|142,0.187394,0.178537,0.197136,10716,32927.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|142 - male|142,-0.01405,-0.016759,-0.011056,10716,32927.0
+gap:occupation_rate:journalism_media,gender_x_region,female|142 - male|142,0.006097,0.003177,0.008963,10716,32927.0
+gap:occupation_rate:law,gender_x_region,female|142 - male|142,-0.009614,-0.011945,-0.007063,10716,32927.0
+gap:occupation_rate:literature,gender_x_region,female|142 - male|142,0.000711,-0.004535,0.00577,10716,32927.0
+gap:occupation_rate:medicine,gender_x_region,female|142 - male|142,0.000324,-0.001515,0.002199,10716,32927.0
+gap:occupation_rate:military_security,gender_x_region,female|142 - male|142,-0.037355,-0.039555,-0.035217,10716,32927.0
+gap:occupation_rate:music,gender_x_region,female|142 - male|142,0.058769,0.052523,0.065247,10716,32927.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|142 - male|142,-0.012764,-0.015294,-0.010028,10716,32927.0
+gap:occupation_rate:no_occupation,gender_x_region,female|142 - male|142,-0.005066,-0.00855,-0.001497,10716,32927.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|142 - male|142,-0.007365,-0.00918,-0.005565,10716,32927.0
+gap:occupation_rate:other,gender_x_region,female|142 - male|142,0.002746,-0.000271,0.005521,10716,32927.0
+gap:occupation_rate:politics_government,gender_x_region,female|142 - male|142,-0.094127,-0.100543,-0.08775,10716,32927.0
+gap:occupation_rate:religion,gender_x_region,female|142 - male|142,-0.0126,-0.014249,-0.011007,10716,32927.0
+gap:occupation_rate:sports,gender_x_region,female|142 - male|142,-0.061146,-0.071152,-0.050975,10716,32927.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|142 - male|142,0.002865,-0.00094,0.006696,10716,32927.0
+gap:degree_mean,gender_x_region,female|142 - male|142,-0.467014,-0.600336,-0.324659,10716,32927.0
+gap:degree_median,gender_x_region,female|142 - male|142,0.0,0.0,0.0,10716,32927.0
+gap:degree_p90,gender_x_region,female|142 - male|142,-1.0,-1.0,-1.0,10716,32927.0
+gap:n_facts_mean,gender_x_region,female|142 - male|142,-0.69061,-0.750826,-0.629622,10716,32927.0
+gap:n_facts_median,gender_x_region,female|142 - male|142,0.0,0.0,0.0,10716,32927.0
+ks_degree,gender_x_region,female|142 vs male|142,0.068392,0.05991,0.077135,10716,32927.0
+gap:award_rate,gender_x_region,female|150 - male|150,-0.01272,-0.014721,-0.010692,27808,82921.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|150 - male|150,0.008646,0.007218,0.010089,27808,82921.0
+gap:occupation_rate:business,gender_x_region,female|150 - male|150,-0.008822,-0.01018,-0.007592,27808,82921.0
+gap:occupation_rate:education,gender_x_region,female|150 - male|150,0.002262,0.00119,0.003388,27808,82921.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|150 - male|150,-0.010411,-0.011228,-0.00959,27808,82921.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|150 - male|150,0.111948,0.10712,0.116811,27808,82921.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|150 - male|150,-0.015144,-0.0175,-0.012411,27808,82921.0
+gap:occupation_rate:journalism_media,gender_x_region,female|150 - male|150,0.011675,0.009363,0.01389,27808,82921.0
+gap:occupation_rate:law,gender_x_region,female|150 - male|150,-0.008495,-0.009889,-0.007042,27808,82921.0
+gap:occupation_rate:literature,gender_x_region,female|150 - male|150,0.039884,0.035948,0.043664,27808,82921.0
+gap:occupation_rate:medicine,gender_x_region,female|150 - male|150,-0.001262,-0.002614,0.00014,27808,82921.0
+gap:occupation_rate:military_security,gender_x_region,female|150 - male|150,-0.035721,-0.037046,-0.034276,27808,82921.0
+gap:occupation_rate:music,gender_x_region,female|150 - male|150,0.035605,0.031568,0.039525,27808,82921.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|150 - male|150,-0.023374,-0.025456,-0.021119,27808,82921.0
+gap:occupation_rate:no_occupation,gender_x_region,female|150 - male|150,0.00901,0.007201,0.011057,27808,82921.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|150 - male|150,0.011257,0.009562,0.013021,27808,82921.0
+gap:occupation_rate:other,gender_x_region,female|150 - male|150,0.007199,0.005084,0.009287,27808,82921.0
+gap:occupation_rate:politics_government,gender_x_region,female|150 - male|150,-0.020801,-0.023933,-0.017665,27808,82921.0
+gap:occupation_rate:religion,gender_x_region,female|150 - male|150,-0.021322,-0.022633,-0.019874,27808,82921.0
+gap:occupation_rate:sports,gender_x_region,female|150 - male|150,-0.085577,-0.092035,-0.079441,27808,82921.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|150 - male|150,-0.006556,-0.010065,-0.003386,27808,82921.0
+gap:degree_mean,gender_x_region,female|150 - male|150,-0.928292,-1.009258,-0.835157,27808,82921.0
+gap:degree_median,gender_x_region,female|150 - male|150,-1.0,-1.0,-1.0,27808,82921.0
+gap:degree_p90,gender_x_region,female|150 - male|150,-1.0,-2.0,-1.0,27808,82921.0
+gap:n_facts_mean,gender_x_region,female|150 - male|150,-1.44767,-1.49513,-1.402417,27808,82921.0
+gap:n_facts_median,gender_x_region,female|150 - male|150,-1.0,-1.0,-1.0,27808,82921.0
+ks_degree,gender_x_region,female|150 vs male|150,0.126278,0.119894,0.132459,27808,82921.0
+gap:award_rate,gender_x_region,female|multiple - male|multiple,0.004339,-0.007638,0.016203,2055,5341.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|multiple - male|multiple,0.0085,0.002502,0.015289,2055,5341.0
+gap:occupation_rate:business,gender_x_region,female|multiple - male|multiple,-0.017219,-0.023935,-0.010441,2055,5341.0
+gap:occupation_rate:education,gender_x_region,female|multiple - male|multiple,0.006164,0.000623,0.011777,2055,5341.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|multiple - male|multiple,-0.015055,-0.018812,-0.01087,2055,5341.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|multiple - male|multiple,0.143257,0.122964,0.163854,2055,5341.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|multiple - male|multiple,-0.008072,-0.01886,0.004346,2055,5341.0
+gap:occupation_rate:journalism_media,gender_x_region,female|multiple - male|multiple,0.008974,-1.1e-05,0.019168,2055,5341.0
+gap:occupation_rate:law,gender_x_region,female|multiple - male|multiple,-0.00944,-0.014177,-0.004209,2055,5341.0
+gap:occupation_rate:literature,gender_x_region,female|multiple - male|multiple,0.053448,0.036469,0.069413,2055,5341.0
+gap:occupation_rate:medicine,gender_x_region,female|multiple - male|multiple,0.000813,-0.005473,0.007365,2055,5341.0
+gap:occupation_rate:military_security,gender_x_region,female|multiple - male|multiple,-0.021083,-0.025114,-0.017264,2055,5341.0
+gap:occupation_rate:music,gender_x_region,female|multiple - male|multiple,0.038465,0.022813,0.054213,2055,5341.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|multiple - male|multiple,-0.026706,-0.037774,-0.014895,2055,5341.0
+gap:occupation_rate:no_occupation,gender_x_region,female|multiple - male|multiple,0.004256,-0.000102,0.009348,2055,5341.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|multiple - male|multiple,0.002969,1.1e-05,0.006304,2055,5341.0
+gap:occupation_rate:other,gender_x_region,female|multiple - male|multiple,0.001541,-0.00481,0.00837,2055,5341.0
+gap:occupation_rate:politics_government,gender_x_region,female|multiple - male|multiple,-0.023465,-0.033469,-0.013672,2055,5341.0
+gap:occupation_rate:religion,gender_x_region,female|multiple - male|multiple,-0.016836,-0.021041,-0.012483,2055,5341.0
+gap:occupation_rate:sports,gender_x_region,female|multiple - male|multiple,-0.148712,-0.171168,-0.125825,2055,5341.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|multiple - male|multiple,0.0182,0.004212,0.033068,2055,5341.0
+gap:degree_mean,gender_x_region,female|multiple - male|multiple,-1.145856,-1.665506,-0.643025,2055,5341.0
+gap:degree_median,gender_x_region,female|multiple - male|multiple,-1.0,-1.0,-1.0,2055,5341.0
+gap:degree_p90,gender_x_region,female|multiple - male|multiple,-2.0,-3.0,0.0,2055,5341.0
+gap:n_facts_mean,gender_x_region,female|multiple - male|multiple,-1.715011,-1.925328,-1.477465,2055,5341.0
+gap:n_facts_median,gender_x_region,female|multiple - male|multiple,-2.0,-2.0,-1.0,2055,5341.0
+ks_degree,gender_x_region,female|multiple vs male|multiple,0.128019,0.106406,0.152733,2055,5341.0
+gap:award_rate,gender_x_region,female|no_region - male|no_region,-0.001101,-0.003093,0.000917,8794,29033.0
+gap:occupation_rate:activism_civil_society,gender_x_region,female|no_region - male|no_region,0.010252,0.007573,0.013082,8794,29033.0
+gap:occupation_rate:business,gender_x_region,female|no_region - male|no_region,-0.008268,-0.011706,-0.004457,8794,29033.0
+gap:occupation_rate:education,gender_x_region,female|no_region - male|no_region,0.007061,0.004524,0.009738,8794,29033.0
+gap:occupation_rate:engineering_technology,gender_x_region,female|no_region - male|no_region,-0.013685,-0.015447,-0.011951,8794,29033.0
+gap:occupation_rate:film_tv_performing,gender_x_region,female|no_region - male|no_region,0.066736,0.060181,0.073273,8794,29033.0
+gap:occupation_rate:humanities_social_sciences,gender_x_region,female|no_region - male|no_region,0.003971,-0.000978,0.008568,8794,29033.0
+gap:occupation_rate:journalism_media,gender_x_region,female|no_region - male|no_region,0.016341,0.012154,0.020177,8794,29033.0
+gap:occupation_rate:law,gender_x_region,female|no_region - male|no_region,-0.013051,-0.015794,-0.010403,8794,29033.0
+gap:occupation_rate:literature,gender_x_region,female|no_region - male|no_region,0.033392,0.027315,0.039969,8794,29033.0
+gap:occupation_rate:medicine,gender_x_region,female|no_region - male|no_region,0.002584,-0.000559,0.005936,8794,29033.0
+gap:occupation_rate:military_security,gender_x_region,female|no_region - male|no_region,-0.040826,-0.043261,-0.038236,8794,29033.0
+gap:occupation_rate:music,gender_x_region,female|no_region - male|no_region,0.017256,0.012162,0.022106,8794,29033.0
+gap:occupation_rate:natural_sciences,gender_x_region,female|no_region - male|no_region,-0.004328,-0.00877,0.000243,8794,29033.0
+gap:occupation_rate:no_occupation,gender_x_region,female|no_region - male|no_region,0.030638,0.022388,0.03837,8794,29033.0
+gap:occupation_rate:nobility_royalty,gender_x_region,female|no_region - male|no_region,0.005734,0.001822,0.009873,8794,29033.0
+gap:occupation_rate:other,gender_x_region,female|no_region - male|no_region,0.019323,0.014431,0.024262,8794,29033.0
+gap:occupation_rate:politics_government,gender_x_region,female|no_region - male|no_region,-0.035742,-0.040795,-0.030579,8794,29033.0
+gap:occupation_rate:religion,gender_x_region,female|no_region - male|no_region,-0.057395,-0.061341,-0.053284,8794,29033.0
+gap:occupation_rate:sports,gender_x_region,female|no_region - male|no_region,-0.052613,-0.060753,-0.045064,8794,29033.0
+gap:occupation_rate:visual_arts_design,gender_x_region,female|no_region - male|no_region,0.01262,0.00699,0.018233,8794,29033.0
+gap:degree_mean,gender_x_region,female|no_region - male|no_region,0.523499,0.408128,0.636211,8794,29033.0
+gap:degree_median,gender_x_region,female|no_region - male|no_region,0.0,0.0,0.0,8794,29033.0
+gap:degree_p90,gender_x_region,female|no_region - male|no_region,2.0,2.0,2.0,8794,29033.0
+gap:n_facts_mean,gender_x_region,female|no_region - male|no_region,0.049988,-0.020699,0.11511,8794,29033.0
+gap:n_facts_median,gender_x_region,female|no_region - male|no_region,0.0,0.0,0.0,8794,29033.0
+ks_degree,gender_x_region,female|no_region vs male|no_region,0.044808,0.038838,0.054747,8794,29033.0
