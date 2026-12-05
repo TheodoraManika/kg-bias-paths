@@ -41,25 +41,80 @@ Degree without award edges gives almost the same picture (6.08 against 6.61), so
 
 This alone does not tell us how much of the model's bias runs though popularity. Shows that the popularity path is real but modest in size.
 
+## 2026-11-28 - Sampling mode decision (issue #22)
+
+Question: how do we sample so every group has at least 200 test queries
+(test fraction = 0.10)?
+
+Data: people_v2 + covariates_v1. 1,499,166 people after dropping 10,469 with
+no attributes. Strata: gender, region, degree (no award edges), birth decade,
+occupation.
+
+What we found:
+1. The 200 minimum counts award edges, not people. Only about 6.6% of people
+   hold an award, so a plain sample of 200,000 (13%) keeps too few. Only male
+   Americas and male Europe would pass. Raising the number of people per
+   group (2,000) adds only about 130 award holders per group, which is also
+   not enough.
+2. Five groups already fail on the full data, so no sampling can fix them:
+   male Africa (95 test edges), female Africa (28), female Oceania (88),
+   female "multiple" (150) and female "no_region" (92). Female Asia passes
+   only if we keep 79% of its award edges. Americas, Asia and Europe pass
+   for both genders.
+
+Decision: oversample mode, keeping ALL award holders and sampling only the
+rest.
+Why: it is the only option where every group that can pass does pass.
+
+Result (seed 42, 200,000 people):
+- 98,311 award holders kept (weight 1) + 101,689 other people sampled
+  (weight about 14 on average).
+- Weights add up to 1,499,166, the full population. No stratum was left out.
+- 84.8% of people are in full strata. Only 380 (0.025%) were merged into the
+  coarsest levels.
+- Groups with fewer than 2,000 people were raised to 2,000 (female Africa,
+  Oceania, multiple). All other_value, missing and multi_valued groups are
+  kept in full.
+- All award edges are kept, so each group has exactly the test edges it has
+  in the full data. The five failing groups stay failing and are reported
+  descriptively, marked as unreliable.
+- Effective sample size is 109,702 (55% of rows). Weights range from 1.0 to
+  22.5.
+
+Rules from now on:
+- Every rate and comparison uses sampling_weight.
+- has_award is used for sampling only. Never use it as a control in the
+  decomposition.
+- "multiple" and "no_region" are strata, not fairness groups.
+
+Next: compare the sample with the full graph (SMD below 0.1), then build
+the splits.
+  
 ## 2026-12-5 - Leakage rules #24
 
-I added leakage handling in src/fairkg/data/splits.py. It scores every relation's pair overlap with P166 in both directions and lists relations above 0.8. It also removes every val/test (person, award) pair from training under P1411 and under all other relations, in either direction. A check then confirms that no val/test (h, P166, t) can be read off training.
+I added leakage handling in src/fairkg/data/splits.py. It scores every relation's pair overlap with P166 in both directions and lists relations above 0.8. 
+It also removes every val/test (person, award) pair from training under P1411 and under all other relations, in either direction. 
+A check then confirms that no val/test (h, P166, t) can be read off training.
 
-On the Wikidata5M splits (20.6M train triples; 43 val and 41 test P166 facts), no relation exceeded 0.8. The highest was P1346 ("winner") at 0.23, a partial inverse. It still exposed 2 val/test facts, which an initial threshold-only version missed. The rules were changed to remove held-out pairs under all relations, so these 2 triples were removed from train. The leak check went from 2 readable triples to 0, and P1411 needed no removals. Nine unit tests pass, including a regression test for the P1346 case.
+On the Wikidata5M splits (20.6M train triples; 43 val and 41 test P166 facts), no relation exceeded 0.8. The highest was P1346 ("winner") at 0.23, a partial inverse. It still exposed 2 val/test facts, which an initial threshold-only version missed. 
+The rules were changed to remove held-out pairs under all relations, so these 2 triples were removed from train. The leak check went from 2 readable triples to 0, and P1411 needed no removals. Nine unit tests pass, including a regression test for the P1346 case.
 
 Limitation: the benchmark val/test hold only 84 P166 facts, so the check should be rerun on the project's own splits once 04_sample_and_split.py produces them.
 
-## 2026-12-5 Train/val/test split with group-size guarantees (#25)
+## 2026-12-5 Train/val/test split with group-size guarantees #25
 
-I built the split in scripts/04_sample_and_split.py, with the logic in src/fairkg/data/split_builder.py and settings in configs/data/splits.yaml. The 170,009 award (P166) triples of the stratified sample were split into train, val and test (10% each, seed 42), stratified by gender, merged region, degree decile, birth era and occupation. The other 12,439 award triples (organisations, and people with missing attributes) stay in training. Val and test each hold 16,999 triples, and a fixed 5,000-query development sample (val_dev5k.npy) is drawn from val.
+I built the split in scripts/04_sample_and_split.py, with the logic in src/fairkg/data/split_builder.py and settings in configs/data/splits.yaml. 
+The 170,009 award (P166) triples of the stratified sample were split into train, val and test (10% each, seed 42), stratified by gender, merged region, degree decile, birth era and occupation. The other 12,439 award triples (organisations, and people with missing attributes) stay in training. 
+Val and test each hold 16,999 triples, and a fixed 5,000-query development sample (val_dev5k.npy) is drawn from val.
 
 Checks, all passed on the real data
 
 Similarity to the pool: the largest standardised mean difference of any covariate between each split and the pool is 0.009, well below the 0.1 limit.
 Training edges: every val and test person keeps at least one training edge. P21 and P27 edges don't count, because they are never used for training.
-Group sizes: every gender × region group has at least 200 test triples. Africa and Oceania were too small, so they were merged, then merged again with Asia into one group (002+009+142). Its smallest gender group has 370 test triples, and the merges are logged in the manifest. The groups no_region, multiple and the "other" gender (1–5 test triples) are reported descriptively only.
+Group sizes: every gender × region group has at least 200 test triples. Africa and Oceania were too small, so they were merged, then merged again with Asia into one group (002+009+142). 
+  Its smallest gender group has 370 test triples, and the merges are logged in the manifest. The groups no_region, multiple and the "other" gender (1–5 test triples) are reported descriptively only.
 Leakage: no val or test (person, award) pair can be read off training through any relation. 1,384 training rows were removed, 1,367 of them under P1346 ("winner"). P1411 ("nominated for") needed no removals. 56 test triples (0.33%) involve an award with no other training edge, and we keep them.
 
 Frozen files: the split is saved as row numbers into one fixed edge array in data/splits/p166_v1_seed42/, with a manifest recording the seed, the sizes per group and a checksum for every file. Every method loads the same files, and the script refuses to overwrite a frozen split.
 
-Limitation: the similarity check compares each split with the pool of award triples. It is not yet the full sample-vs-full comparison.
+Limitation: the similarity check compares each split with the pool of award triples. It is not yet the full sample-vs-full comparison.  
