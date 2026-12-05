@@ -1,0 +1,40 @@
+{
+  "seeds": [
+    42,
+    7,
+    99
+  ],
+  "sizes": [
+    200000,
+    500000
+  ],
+  "n_boot": 1000,
+  "boot_seed": 2026,
+  "ci": 0.95,
+  "sample_files": {
+    "seed42_n200000": "people_v1_sample_oversample_seed42_n200000_awardkept.parquet",
+    "seed7_n200000": "people_v1_sample_oversample_seed7_n200000_awardkept.parquet",
+    "seed99_n200000": "people_v1_sample_oversample_seed99_n200000_awardkept.parquet",
+    "seed42_n500000": "people_v1_sample_oversample_seed42_n500000_awardkept.parquet",
+    "seed7_n500000": "people_v1_sample_oversample_seed7_n500000_awardkept.parquet",
+    "seed99_n500000": "people_v1_sample_oversample_seed99_n500000_awardkept.parquet"
+  },
+  "summary": {
+    "gaps_and_ks": {
+      "numbers": 378,
+      "all_cis_overlap": 378,
+      "share_overlap": 1.0,
+      "not_overlapping": []
+    },
+    "levels": {
+      "numbers": 1170,
+      "all_cis_overlap": 1167,
+      "share_overlap": 0.9974358974358974,
+      "not_overlapping": [
+        "occupation_rate:engineering_technology / gender_x_region / female|009",
+        "occupation_rate:nobility_royalty / gender_x_region / male|009",
+        "occupation_rate:nobility_royalty / gender_x_region / male|multiple"
+      ]
+    }
+  }
+}

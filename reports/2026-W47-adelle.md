@@ -135,3 +135,26 @@ Notes:
 A near-zero SMD for gender, region and degree decile is guaranteed by construction, because the weights use those strata. Occupation and birth era are the less trivial checks, and they match too.
 96 rare categories (under 0.5% of people) are listed but not checked.
 Analyses on the sample must use sampling_weight.
+
+## 2026-12-5 - Robustness of data disparity to sampling seed and sample size
+
+The data disparity table (3.2) was computed for 6 runs: seeds 42, 7 and 99, each at 200k and 500k sampled people (stratified sample, all award holders kept at weight 1, weighted estimates). Every number has a person-level bootstrap 95% CI (1000 resamples). Code: `scripts/05b_disparity_robustness.py`. Output: `reports/tables/robustness/`.
+
+The hypothesis holds: the bias numbers do not depend on which sample is drawn.
+
+CI overlap: the CIs of all six runs overlap for 378/378 gap and KS statistics and for 1167/1170 group-level rates. The three exceptions are small gender×region occupation cells (e.g. nobility/royalty among men in region 009), consistent with chance across 1170 comparisons.
+
+Headline gaps (female − male) were practically identical in all runs:
+  - Facts per person: about −0.92 (CI width ≤ 0.1).
+  - Degree KS statistic: 0.077–0.078.
+  - Recorded award rate: +0.0022 in every run.
+
+Seed vs size (protocol check): for 1425/1548 numbers (92%), the difference between the 200k and 500k means is no larger than the seed-to-seed sd, which counts as "no difference". The remaining 123 differ by at most 0.037, mostly under 0.001. The seed sd comes from only 3 seeds, so it is a noisy yardstick.
+
+Notes:
+Award rates by group are identical across runs by construction: all award holders are kept at weight 1 and the weights restore population totals. The robustness evidence therefore rests on the sample-estimated measures (facts per person, degree, KS, occupation rates).
+Degree is a whole number, so median and 90th-percentile gaps can only be whole numbers (median gap 0, 90th-percentile gap −1 in all runs). Rely on the means and the KS statistic.
+The `missing`, `multi_valued` and `other_value` gender groups have very wide CIs (e.g. `multi_valued` award rate 0.079, CI about [0.049, 0.112]) and are too imprecise for direct comparison.
+Bootstrap CIs ignore the finite-population correction, so they are slightly conservative at 500k (500k of about 1.5M people).
+The train/val/test split (script 04) was not repeated per run, because the table describes people and not test queries, so the split does not affect it.
+Checklist items on GPU, checkpointing and mixed precision do not apply to this data-only experiment.

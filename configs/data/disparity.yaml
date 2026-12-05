@@ -1,0 +1,23 @@
+# Settings for the data disparity table (issue 3.2) and its robustness experiment (#27 / 2.13).
+# Read by scripts/05_data_disparity.py and scripts/05b_disparity_robustness.py.
+
+# The sampling settings (mode, strata, oversampling) are NOT repeated here: the robustness
+# experiment reuses configs/data/sampling.yaml and only changes its `seed` and `sample_size`.
+sampling_config: configs/data/sampling.yaml
+
+# ---- the table --------------------------------------------------------------------------------
+region_reference: "150"     # regions are compared with this one (150 = Europe, the largest)
+n_boot: 1000                # bootstrap rounds (re-draws of the people)
+ci: 0.95                    # confidence level of the intervals
+boot_seed: 2026             # fixed, so the same sample always gives the same intervals
+
+# ---- where the single-sample table (issue 3.2) goes -------------------------------------------
+output:
+  table: reports/tables/data_disparity.csv
+  figure: reports/figures/degree_hist_by_gender.png
+
+# ---- the robustness experiment (#27): every seed is run with every sample size ----------------
+robustness:
+  seeds: [42, 7, 99]
+  sizes: [200000, 500000]
+  out_dir: reports/tables/robustness
