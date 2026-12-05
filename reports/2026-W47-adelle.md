@@ -40,3 +40,11 @@ Women have a larger sahre than men in deciles 1 to 5 (or example 8.0% against 6.
 Degree without award edges gives almost the same picture (6.08 against 6.61), so counting award edges adds only about 0.1 to degree. This means that award edges don't drive the gap.
 
 This alone does not tell us how much of the model's bias runs though popularity. Shows that the popularity path is real but modest in size.
+
+## 2026-12-5 - Leakage rules
+
+I added leakage handling in src/fairkg/data/splits.py. It scores every relation's pair overlap with P166 in both directions and lists relations above 0.8. It also removes every val/test (person, award) pair from training under P1411 and under all other relations, in either direction. A check then confirms that no val/test (h, P166, t) can be read off training.
+
+On the Wikidata5M splits (20.6M train triples; 43 val and 41 test P166 facts), no relation exceeded 0.8. The highest was P1346 ("winner") at 0.23, a partial inverse. It still exposed 2 val/test facts, which an initial threshold-only version missed. The rules were changed to remove held-out pairs under all relations, so these 2 triples were removed from train. The leak check went from 2 readable triples to 0, and P1411 needed no removals. Nine unit tests pass, including a regression test for the P1346 case.
+
+Limitation: the benchmark val/test hold only 84 P166 facts, so the check should be rerun on the project's own splits once 04_sample_and_split.py produces them.
