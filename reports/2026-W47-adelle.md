@@ -136,7 +136,7 @@ A near-zero SMD for gender, region and degree decile is guaranteed by constructi
 96 rare categories (under 0.5% of people) are listed but not checked.
 Analyses on the sample must use sampling_weight.
 
-## 2026-12-5 - Robustness of data disparity to sampling seed and sample size
+## 2026-12-5 - Robustness of data disparity to sampling seed and sample size #27
 
 The data disparity table (3.2) was computed for 6 runs: seeds 42, 7 and 99, each at 200k and 500k sampled people (stratified sample, all award holders kept at weight 1, weighted estimates). Every number has a person-level bootstrap 95% CI (1000 resamples). Code: `scripts/05b_disparity_robustness.py`. Output: `reports/tables/robustness/`.
 
@@ -158,3 +158,36 @@ The `missing`, `multi_valued` and `other_value` gender groups have very wide CIs
 Bootstrap CIs ignore the finite-population correction, so they are slightly conservative at 500k (500k of about 1.5M people).
 The train/val/test split (script 04) was not repeated per run, because the table describes people and not test queries, so the split does not affect it.
 Checklist items on GPU, checkpointing and mixed precision do not apply to this data-only experiment.
+
+## 2026-12-5 - Temporal split for P166 (not available) #26
+
+Question: Do P166 (award received) statements have dates, so we could train on older awards and test on newer ones (a temporal split)?
+
+1. Edit dates (when a fact was entered into Wikidata): not available.
+The Wikidata dumps store only one timestamp per item (modified, the time of the item's latest revision), not one per statement. 
+A date per statement exists only in the full revision history, which is far too large for this project. 
+Wikidata5M and our attributes file have no edit dates either.
+
+2. Award dates (when the award was given): only partly available.
+Some P166 statements have a "point in time" qualifier (P585, sometimes P580 "start time"), e.g. Nobel Prize in Physics → 1903. 
+We measured coverage with scripts/check_award_dates.py (QLever, 5 Dec 2026), counting only dates with at least year precision.
+
+Wikidata5M has 182,448 P166 triples from 107,498 award holders. Only 83,231 of these triples (45.6%) have a year. 
+Coverage is 67.9% for women and 56.5% for men, a gap of 11.4 points. Half of the dated awards are from 1991 or later, with 10% before 1943 and 10% after 2012. 
+A trial split by year (train up to 2007, validation up to 2012, test after 2012) gives only 192 test triples for women and 444 for men. 16,846 of the 2019 triples are no longer on Wikidata in 2026.
+
+Decision rule (fixed before running): coverage ≥ 70%, gender coverage gap ≤ 5 points, ≥ 200 test triples per gender.
+Result: all three fail → temporal split not available. Issue closed.
+Counting only people with a known gender, coverage is still about 58%, so the conclusion holds either way.
+
+Why it would have been a problem anyway:
+
+The test set would contain only dated awards, which tend to be the better-documented ones.
+Women's awards are dated more often than men's, so a split built from dated awards changes the gender mix.
+The graph is one 2019 snapshot, so test people may already have facts in training from after their award (leakage).
+Women in Wikidata are concentrated in later birth decades, so time and gender are tangled.
+
+Open checks:
+
+164,514 of the 182,448 triples have no gender. Probably many award holders aren't humans (films, bands, organisations), but compare with people.parquet to make sure the gender join works.
+Some award years are impossible (−39, 19577). Filter impossible years if award dates are used later.
