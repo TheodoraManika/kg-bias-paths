@@ -1,0 +1,213 @@
+section,by,group,covariate,level,stat,full,sample_weighted,sample_unweighted,smd_weighted,smd_unweighted,checked,status,note
+category_share,all,all,gender,male,share,0.82696,0.82696,0.804555,0.0,-0.057818,True,ok,
+category_share,all,all,gender,female,share,0.171403,0.171403,0.183175,0.0,0.030828,True,ok,
+category_share,all,all,gender,other_value,share,0.00079,0.00079,0.00592,0.0,0.088809,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,gender,missing,share,0.000678,0.000678,0.00508,0.0,0.082236,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,gender,multi_valued,share,0.000169,0.000169,0.00127,0.0,0.041047,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,region,150,share,0.34577,0.34577,0.37424,0.0,0.059339,True,ok,
+category_share,all,all,region,019,share,0.314702,0.314702,0.32704,0.0,0.026432,True,ok,
+category_share,all,all,region,no_region,share,0.149273,0.149273,0.108575,0.0,-0.121669,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,region,142,share,0.104653,0.104653,0.09629,0.0,-0.027821,True,ok,
+category_share,all,all,region,009,share,0.038824,0.038824,0.037585,0.0,-0.006461,True,ok,
+category_share,all,all,region,002,share,0.02914,0.02914,0.025645,0.0,-0.021411,True,ok,
+category_share,all,all,region,multiple,share,0.017639,0.017639,0.030625,0.0,0.084697,True,ok,
+category_share,all,all,degree_decile,8,share,0.1,0.099895,0.120235,-0.000351,0.064674,True,ok,
+category_share,all,all,degree_decile,10,share,0.1,0.100174,0.160805,0.000579,0.181306,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,degree_decile,2,share,0.1,0.099866,0.068745,-0.000449,-0.112629,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,degree_decile,6,share,0.1,0.099896,0.098045,-0.000346,-0.006546,True,ok,
+category_share,all,all,degree_decile,1,share,0.1,0.100231,0.0692,0.000768,-0.110848,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,degree_decile,4,share,0.1,0.099986,0.081515,-4.8e-05,-0.064383,True,ok,
+category_share,all,all,degree_decile,7,share,0.1,0.100237,0.11124,0.000791,0.036578,True,ok,
+category_share,all,all,degree_decile,9,share,0.1,0.099932,0.12998,-0.000224,0.094084,True,ok,
+category_share,all,all,degree_decile,5,share,0.1,0.099878,0.08785,-0.000407,-0.041657,True,ok,
+category_share,all,all,degree_decile,3,share,0.1,0.099906,0.072385,-0.000313,-0.098515,True,ok,
+category_share,all,all,birth_era,1950,share,0.41769,0.41769,0.338155,0.0,-0.164589,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,birth_era,1900,share,0.256192,0.256191,0.35621,-2e-06,0.218288,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,birth_era,1850,share,0.112199,0.112196,0.13113,-1.1e-05,0.057935,True,ok,
+category_share,all,all,birth_era,unknown,share,0.089188,0.08918,0.065845,-2.8e-05,-0.087375,True,ok,
+category_share,all,all,birth_era,1800,share,0.050374,0.050395,0.047805,9.8e-05,-0.011891,True,ok,
+category_share,all,all,birth_era,1750,share,0.021827,0.021818,0.02293,-6.1e-05,0.007459,True,ok,
+category_share,all,all,birth_era,1700,share,0.010521,0.010492,0.01088,-0.000283,0.003494,True,ok,
+category_share,all,all,birth_era,1600,share,0.007307,0.007319,0.004815,0.000136,-0.032115,True,ok,
+category_share,all,all,birth_era,1650,share,0.006664,0.006659,0.006285,-5.3e-05,-0.004722,True,ok,
+category_share,all,all,birth_era,1550,share,0.006107,0.006102,0.003535,-7e-05,-0.037144,True,ok,
+category_share,all,all,birth_era,1500,share,0.00441,0.004399,0.00248,-0.000178,-0.03295,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1450,share,0.002621,0.002639,0.001545,0.000363,-0.023598,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1400,share,0.001598,0.001613,0.00094,0.000375,-0.018473,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,2000,share,0.001374,0.001395,0.00099,0.000556,-0.011179,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1350,share,0.001213,0.001249,0.000725,0.001016,-0.015694,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1300,share,0.001086,0.001095,0.00066,0.000266,-0.014423,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1250,share,0.001015,0.001019,0.000565,0.00013,-0.016004,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1200,share,0.000912,0.000943,0.000495,0.001031,-0.015723,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1150,share,0.000833,0.000819,0.00042,-0.000488,-0.01651,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1100,share,0.000712,0.000698,0.00036,-0.00051,-0.015199,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1050,share,0.000584,0.000578,0.0003,-0.000241,-0.013498,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,1000,share,0.000505,0.000493,0.00025,-0.000518,-0.013125,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,950,share,0.000416,0.00041,0.00021,-0.00031,-0.011657,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,900,share,0.000354,0.000321,0.00017,-0.001789,-0.011379,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,850,share,0.000306,0.000269,0.00014,-0.002201,-0.011127,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,800,share,0.000276,0.000277,0.000145,7.7e-05,-0.009039,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,750,share,0.000259,0.000237,0.000125,-0.001435,-0.0097,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,600,share,0.000245,0.000217,0.000115,-0.001884,-0.009719,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,700,share,0.000237,0.000252,0.000135,0.000943,-0.007467,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,550,share,0.000233,0.00025,0.000125,0.001046,-0.008102,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,650,share,0.000207,0.000183,0.000105,-0.001718,-0.008197,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,500,share,0.000191,0.00022,0.00011,0.001965,-0.006634,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,450,share,0.000163,0.000151,8e-05,-0.000907,-0.007512,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,150,share,0.000155,0.00016,9.5e-05,0.000413,-0.005347,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-100,share,0.000149,0.000147,9e-05,-0.000231,-0.005431,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,300,share,0.000146,0.00019,0.00011,0.003377,-0.003189,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,0,share,0.000143,0.000158,8e-05,0.001228,-0.005946,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,350,share,0.00013,0.000114,6e-05,-0.001485,-0.007188,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,250,share,0.000124,0.000138,8e-05,0.001199,-0.004363,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,200,share,0.000123,0.000129,7e-05,0.000587,-0.005372,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,400,share,0.000117,0.000102,5e-05,-0.001475,-0.007367,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-50,share,0.000109,0.000153,7.5e-05,0.003789,-0.003582,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-150,share,9.4e-05,8.5e-05,5e-05,-0.001007,-0.005191,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,100,share,9.2e-05,0.000129,6.5e-05,0.003549,-0.003053,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-400,share,9e-05,6.8e-05,3.5e-05,-0.002423,-0.006962,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-300,share,8.1e-05,9e-05,5.5e-05,0.000949,-0.003195,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-200,share,8.1e-05,6.8e-05,3.5e-05,-0.001567,-0.00608,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-250,share,8.1e-05,9.4e-05,4.5e-05,0.001425,-0.004505,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-350,share,7.1e-05,8.6e-05,4.5e-05,0.00164,-0.003457,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,50,share,7e-05,7.2e-05,4.5e-05,0.000247,-0.003302,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-450,share,5.2e-05,5.8e-05,3e-05,0.000794,-0.00344,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-500,share,4.5e-05,3.3e-05,2e-05,-0.00193,-0.004342,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-550,share,4.3e-05,1.1e-05,5e-06,-0.006199,-0.007719,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-600,share,2.7e-05,1e-05,5e-06,-0.00395,-0.005557,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-650,share,1.7e-05,3.2e-05,1.5e-05,0.003109,-0.000421,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-700,share,1.1e-05,0.0,0.0,-0.00462,-0.00462,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-800,share,1e-05,0.0,0.0,-0.004473,-0.004473,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-750,share,9e-06,2.2e-05,1e-05,0.003109,0.000213,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1350,share,7e-06,3e-06,5e-06,-0.002088,-0.000941,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1400,share,7e-06,3e-06,5e-06,-0.002088,-0.000941,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-900,share,7e-06,0.0,0.0,-0.003653,-0.003653,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1600,share,7e-06,1.1e-05,5e-06,0.001359,-0.000691,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-950,share,6e-06,0.0,0.0,-0.003465,-0.003465,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1550,share,6e-06,0.0,0.0,-0.003465,-0.003465,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1000,share,5e-06,0.0,0.0,-0.003056,-0.003056,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-850,share,5e-06,0.0,0.0,-0.003056,-0.003056,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1150,share,5e-06,0.0,0.0,-0.003056,-0.003056,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1050,share,4e-06,0.0,0.0,-0.002829,-0.002829,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1700,share,3e-06,0.0,0.0,-0.002583,-0.002583,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1300,share,3e-06,3e-06,5e-06,-0.000385,0.000815,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2300,share,3e-06,0.0,0.0,-0.00231,-0.00231,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1200,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2650,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2500,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2550,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2000,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2600,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1100,share,2e-06,1.2e-05,5e-06,0.003678,0.001603,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1650,share,2e-06,1e-05,5e-06,0.00335,0.001603,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1800,share,2e-06,0.0,0.0,-0.002001,-0.002001,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2700,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-3000,share,1e-06,1.1e-05,5e-06,0.003952,0.00206,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1250,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1500,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1450,share,1e-06,1.1e-05,5e-06,0.003811,0.00206,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1850,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2350,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2750,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2400,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-3100,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-3150,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2250,share,1e-06,0.0,0.0,-0.001633,-0.001633,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2950,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-3300,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-3200,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1900,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1950,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2800,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-4250,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2450,share,1e-06,1.1e-05,5e-06,0.004334,0.002574,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2850,share,1e-06,1e-05,5e-06,0.004159,0.002574,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-1750,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,birth_era,-2200,share,1e-06,0.0,0.0,-0.001155,-0.001155,False,listed,"rare category (< 0.5% of people): listed, not checked"
+category_share,all,all,occupation,sports,share,0.323237,0.323264,0.219245,5.7e-05,-0.235516,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,occupation,politics_government,share,0.096101,0.096152,0.07298,0.000173,-0.083184,True,ok,
+category_share,all,all,occupation,film_tv_performing,share,0.084286,0.084361,0.09539,0.000268,0.038839,True,ok,
+category_share,all,all,occupation,music,share,0.067594,0.067832,0.05929,0.000951,-0.03407,True,ok,
+category_share,all,all,occupation,literature,share,0.0614,0.061216,0.087695,-0.000768,0.100236,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,occupation,visual_arts_design,share,0.04956,0.049463,0.049805,-0.000444,0.00113,True,ok,
+category_share,all,all,occupation,humanities_social_sciences,share,0.040035,0.039994,0.05408,-0.000209,0.066361,True,ok,
+category_share,all,all,occupation,natural_sciences,share,0.039181,0.039225,0.08623,0.000228,0.19499,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,occupation,no_occupation,share,0.038972,0.038741,0.034165,-0.001198,-0.025614,True,ok,
+category_share,all,all,occupation,military_security,share,0.031192,0.031024,0.078765,-0.000967,0.209856,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+category_share,all,all,occupation,law,share,0.030727,0.030829,0.02634,0.00059,-0.026353,True,ok,
+category_share,all,all,occupation,religion,share,0.025874,0.025908,0.018095,0.000213,-0.053072,True,ok,
+category_share,all,all,occupation,journalism_media,share,0.022956,0.022916,0.024015,-0.000265,0.006992,True,ok,
+category_share,all,all,occupation,business,share,0.022373,0.022274,0.01825,-0.00067,-0.029232,True,ok,
+category_share,all,all,occupation,other,share,0.020062,0.020245,0.019155,0.001305,-0.00654,True,ok,
+category_share,all,all,occupation,medicine,share,0.012311,0.012421,0.014985,0.000995,0.02305,True,ok,
+category_share,all,all,occupation,engineering_technology,share,0.011437,0.011393,0.01665,-0.000415,0.044312,True,ok,
+category_share,all,all,occupation,nobility_royalty,share,0.00854,0.008556,0.00649,0.000175,-0.02374,True,ok,
+category_share,all,all,occupation,activism_civil_society,share,0.007431,0.007417,0.00931,-0.000155,0.020628,True,ok,
+category_share,all,all,occupation,education,share,0.00673,0.006767,0.009065,0.000448,0.026377,True,ok,
+numeric_mean,all,all,degree,,mean,6.515878,6.521151,8.566615,0.000746,0.214378,True,ok,raw sample differs by design (oversampling / kept award holders); the weighted sample matches the full data
+numeric_mean,all,all,birth_decade,,mean,1902.539359,1902.572549,1907.12446,0.000211,0.032747,True,ok,
+degree_quantile,all,all,degree,,q10,2.0,2.0,2.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,all,all,degree,,q50,5.0,5.0,6.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,all,all,degree,,q90,12.0,12.0,15.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,all,all,degree,,q99,30.0,31.0,53.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,all,all,has_award,,rate,0.065577,0.065577,0.491555,0.0,1.079887,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,gender,female,degree,,q10,2.0,2.0,2.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,female,degree,,q50,5.0,5.0,5.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,female,degree,,q90,11.0,11.0,15.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,female,degree,,q99,33.0,33.0,54.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,gender,female,has_award,,rate,0.067427,0.067427,0.472936,0.0,1.026445,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,gender,male,degree,,q10,2.0,2.0,2.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,male,degree,,q50,5.0,5.0,6.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,male,degree,,q90,12.0,12.0,15.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,male,degree,,q99,30.0,30.0,53.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,gender,male,has_award,,rate,0.065256,0.065256,0.502769,0.0,1.109514,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,gender,missing,degree,,q10,1.0,1.0,1.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,missing,degree,,q50,1.0,1.0,1.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,missing,degree,,q90,4.0,4.0,4.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,missing,degree,,q99,14.0,14.0,14.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,gender,missing,has_award,,rate,0.00689,0.00689,0.00689,0.0,0.0,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,gender,multi_valued,degree,,q10,1.0,1.0,1.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,multi_valued,degree,,q50,4.0,4.0,4.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,multi_valued,degree,,q90,10.0,10.0,10.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,multi_valued,degree,,q99,33.0,33.0,33.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,gender,multi_valued,has_award,,rate,0.07874,0.07874,0.07874,0.0,0.0,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,gender,other_value,degree,,q10,1.0,1.0,1.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,other_value,degree,,q50,4.0,4.0,4.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,other_value,degree,,q90,10.0,10.0,10.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,gender,other_value,degree,,q99,32.0,32.0,32.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,gender,other_value,has_award,,rate,0.048142,0.048142,0.048142,0.0,0.0,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,002,degree,,q10,1.0,1.0,1.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,002,degree,,q50,4.0,4.0,4.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,002,degree,,q90,11.0,11.0,11.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,002,degree,,q99,20.0,20.0,22.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,002,has_award,,rate,0.020442,0.020442,0.174108,0.0,0.536923,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,009,degree,,q10,2.0,2.0,2.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,009,degree,,q50,4.0,4.0,4.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,009,degree,,q90,8.0,8.0,10.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,009,degree,,q99,19.0,19.0,25.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,009,has_award,,rate,0.052867,0.052867,0.409339,0.0,0.933166,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,019,degree,,q10,2.0,2.0,3.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,019,degree,,q50,5.0,5.0,6.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,019,degree,,q90,12.0,12.0,15.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,019,degree,,q99,35.0,35.0,63.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,019,has_award,,rate,0.073153,0.073153,0.527657,0.0,1.141558,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,142,degree,,q10,1.0,1.0,2.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,142,degree,,q50,4.0,4.0,5.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,142,degree,,q90,11.0,11.0,14.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,142,degree,,q99,29.0,30.0,70.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,142,has_award,,rate,0.056854,0.056854,0.463184,0.0,1.045198,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,150,degree,,q10,2.0,2.0,3.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,150,degree,,q50,6.0,6.0,7.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,150,degree,,q90,14.0,14.0,17.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,150,degree,,q99,32.0,32.0,47.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,150,has_award,,rate,0.08041,0.08041,0.556889,0.0,1.18988,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,multiple,degree,,q10,3.0,3.0,3.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,multiple,degree,,q50,7.0,7.0,8.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,multiple,degree,,q90,17.0,17.0,22.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,multiple,degree,,q99,56.0,53.0,86.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,multiple,has_award,,rate,0.135494,0.135494,0.58498,0.0,1.059575,False,listed,reported for comparison; the weighted rate should equal the full rate
+degree_quantile,region,no_region,degree,,q10,1.0,1.0,1.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,no_region,degree,,q50,3.0,3.0,3.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,no_region,degree,,q90,7.0,7.0,8.0,,,False,listed,reported side by side; no SMD for quantiles
+degree_quantile,region,no_region,degree,,q99,20.0,20.0,24.0,,,False,listed,reported side by side; no SMD for quantiles
+award_rate,region,no_region,has_award,,rate,0.025216,0.025216,0.259866,0.0,0.712509,False,listed,reported for comparison; the weighted rate should equal the full rate
