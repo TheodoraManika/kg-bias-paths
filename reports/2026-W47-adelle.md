@@ -118,3 +118,20 @@ Leakage: no val or test (person, award) pair can be read off training through an
 Frozen files: the split is saved as row numbers into one fixed edge array in data/splits/p166_v1_seed42/, with a manifest recording the seed, the sizes per group and a checksum for every file. Every method loads the same files, and the script refuses to overwrite a frozen split.
 
 Limitation: the similarity check compares each split with the pool of award triples. It is not yet the full sample-vs-full comparison.  
+
+## 2026-12-5 Sample vs full graph issue #23
+
+I added compare_sample_to_full to src/fairkg/data/sampling.py. It compares the 200,000-person stratified sample with the full people table (1,499,166 people) and writes reports/tables/sample_vs_full.csv. 
+For each covariate it reports the category shares, the SMD (standardised mean difference), the degree quantiles (10/50/90/99) and the award rate, overall and by gender and region. Every number is computed twice: weighted by sampling_weight, and raw. 
+The check uses the weighted values, because the sample is oversampled on purpose. Ten tests pass in tests/test_sampling_compare.py.
+
+CSV:
+All 51 checked rows pass. The largest weighted |SMD| is 0.0013, against a limit of 0.1, so there are no exceptions to explain.
+The raw sample differs by design, with raw SMDs up to 0.24 for occupation and 0.21 for degree. The weights remove those differences.
+The full data has a 6.6% award rate. The raw sample has 49.2% because every award holder is kept, and the weighted rate is exactly 6.6%, in every gender and region group.
+Degree quantiles (10/50/90/99): 2 / 5 / 12 / 30 in the full data, 2 / 5 / 12 / 31 in the weighted sample and 2 / 6 / 15 / 53 in the raw sample.
+
+Notes:
+A near-zero SMD for gender, region and degree decile is guaranteed by construction, because the weights use those strata. Occupation and birth era are the less trivial checks, and they match too.
+96 rare categories (under 0.5% of people) are listed but not checked.
+Analyses on the sample must use sampling_weight.
