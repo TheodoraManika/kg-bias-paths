@@ -72,3 +72,56 @@ def test_negative_sampler_returns_k_negatives_per_positive_and_keeps_the_relatio
     assert negatives.shape == (5, 4, 3)
     assert torch.equal(negatives[:, :, 1], triples[:5, 1:2].expand(5, 4))  # relation unchanged
     assert negatives.min() >= 0 and negatives.max() < 10
+
+
+@pytest.mark.parametrize(
+    ("name", "kind", "gamma"),
+    [
+        ("distmult", "margin", 1.0),
+        ("distmult", "ce", 0.0),
+        ("rotate", "margin", 1.0),
+        ("rotate", "ce", 6.0),
+    ],
+)
+def test_a_decoder_can_overfit_100_triples(name: str, kind: str, gamma: float) -> None:
+    """The loss must go to about 0 on a tiny batch, and the true tails must then rank well.
+
+    Free entity vectors stand in for the encoder. The loss only compares each true triple with
+    K random fakes, so the ranks against ALL entities are good but not perfect.
+    RotatE scores are never positive, so its cross-entropy needs a positive offset gamma.
+    """
+    from torch import nn
+
+    from fairkg.eval.ranking import filtered_ranks, rank_metrics
+
+    torch.manual_seed(0)
+    n_entities, n_relations, dim = 50, 3, 16
+    triples = torch.stack(
+        [
+            torch.randint(0, n_entities, (100,)),
+            torch.randint(0, n_relations, (100,)),
+            torch.randint(0, n_entities, (100,)),
+        ],
+        dim=1,
+    )
+    emb = nn.Parameter(torch.randn(n_entities, dim) * 0.1)
+    decoder = Decoder(name, n_relations, dim)
+    sampler = make_negative_sampler(triples, n_entities, n_relations, num_negatives=8)
+    optimizer = torch.optim.Adam([emb, *decoder.parameters()], lr=0.05)
+
+    losses = []
+    for _ in range(300):
+        negatives = sampler.sample(triples)[0]
+        loss = link_prediction_loss(decoder, emb, triples, negatives, kind=kind, gamma=gamma)
+        optimizer.zero_grad()
+        loss.backward()
+        optimizer.step()
+        losses.append(loss.item())
+
+    assert losses[-1] < 0.15
+    assert losses[-1] < losses[0] / 5
+
+    with torch.no_grad():
+        scores = decoder.score_tails(emb[triples[:, 0]], triples[:, 1], emb)
+    mrr = rank_metrics(filtered_ranks(scores, triples[:, 2], [], [], ties="realistic"))["mrr"]
+    assert mrr > 0.5  # 50 candidates: an untrained model has MRR of about 0.09
