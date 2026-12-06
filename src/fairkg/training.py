@@ -401,7 +401,7 @@ def load_training_data(config: dict) -> tuple[TrainingData, FeatureStore]:
         num_relations=graph["num_relations"],
     )
     fcfg = config["features"]
-    if fcfg["source"] == "file":
+    if fcfg["source"] in ("file", "graphvite"):  # graphvite: the converted file, dev-only
         store = load_features(fcfg["path"])
     elif fcfg["source"] == "random":
         store = random_features(graph["num_nodes"], fcfg["dim"], fcfg["seed"])
@@ -423,6 +423,8 @@ def run(
     A crash is logged as a failure and then raised again.
     """
     config = copy.deepcopy(config)
+    if config["features"]["source"] == "graphvite":  # trained on val/test: development only
+        config["run"]["dev_only"] = True
     if smoke:
         config["name"] += "_smoke"
         config["train"].update(epochs=1, max_batches=SMOKE_BATCHES)
