@@ -38,6 +38,19 @@ def load_config(path: str | pathlib.Path, _seen: tuple = ()) -> dict:
     return deep_merge(load_config(path.parent / base, (*_seen, path)), config)
 
 
+def set_value(config: dict, key: str, value) -> None:
+    """Set a nested value by its dotted key, e.g. "train.lr". The key must already exist."""
+    *parents, last = key.split(".")
+    node = config
+    for part in parents:
+        if not isinstance(node, dict) or part not in node:
+            raise KeyError(f"unknown config key {key!r}")
+        node = node[part]
+    if not isinstance(node, dict) or last not in node:
+        raise KeyError(f"unknown config key {key!r}")
+    node[last] = value
+
+
 def apply_overrides(config: dict, overrides: list[str]) -> dict:
     """Return a copy of `config` with command-line overrides like "train.lr=0.01" applied.
 
@@ -49,15 +62,7 @@ def apply_overrides(config: dict, overrides: list[str]) -> dict:
         if "=" not in item:
             raise ValueError(f"override {item!r} must look like key=value")
         key, raw = item.split("=", 1)
-        *parents, last = key.split(".")
-        node = config
-        for part in parents:
-            if not isinstance(node, dict) or part not in node:
-                raise KeyError(f"unknown config key {key!r}")
-            node = node[part]
-        if not isinstance(node, dict) or last not in node:
-            raise KeyError(f"unknown config key {key!r}")
-        node[last] = yaml.safe_load(raw)
+        set_value(config, key, yaml.safe_load(raw))
     return config
 
 
