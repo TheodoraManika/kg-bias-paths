@@ -159,7 +159,7 @@ def training_step(encoder, decoder, data, sampler, store, triples, config, devic
     embeddings = embed(encoder, sampler, store, seeds, device, drop_pairs)
 
     def local(ids: torch.Tensor) -> torch.Tensor:  # row of a node in the embeddings
-        return torch.searchsorted(seeds, ids).to(device)
+        return torch.searchsorted(seeds, ids.contiguous()).to(device)
 
     k = len(negative_tails)
     positives = torch.stack([local(heads), relations.to(device), local(tails)], dim=1)
@@ -352,7 +352,12 @@ def fit(
 
 
 def load_training_data(config: dict) -> tuple[TrainingData, FeatureStore]:
-    """The real Wikidata5M data: the split-aware graph, the split's P166 triples, the eval cache."""
+    """The data of a run: Wikidata5M (the split-aware graph, the split's P166 triples, the eval
+    cache) or, with data.source=synthetic, the synthetic graph with planted bias."""
+    if config["data"].get("source", "wikidata") == "synthetic":
+        from fairkg.data.synthetic import load_synthetic_training_data
+
+        return load_synthetic_training_data(config)
     from fairkg.constants import PROCESSED_DIR, ROOT, VERSION
     from fairkg.data.features import load_features, random_features
     from fairkg.data.graph import graph_path, graph_settings, load_graph

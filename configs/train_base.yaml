@@ -11,6 +11,8 @@ run:
   dev_only: false            # true: never used for final report tables (see GraphVite loader)
 
 data:
+  source: wikidata           # wikidata | synthetic (the planted-bias graph of scripts/08)
+  synthetic_dir: data/synthetic/default   # used when source is synthetic
   split_seed: 42             # which frozen split (data/splits/p166_v1_seed<seed>/)
   relations: true            # the graph with the reduced relations (87 relations, 174 edge types)
 

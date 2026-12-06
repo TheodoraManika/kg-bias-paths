@@ -102,3 +102,7 @@ GENERIC_ANCHORS = {
     "Q20826540",  # scholar
     "Q3400985",  # academic
 }
+
+# ---- synthetic graph (src/fairkg/data/synthetic.py, scripts/08_make_synthetic_graph.py) ------
+
+SYNTHETIC_DIR = ROOT / "data" / "synthetic"
