@@ -131,6 +131,20 @@ def count_heldout_edges(graph: dict, heldout: np.ndarray) -> int:
     return int((np.isin(forward, in_graph) | np.isin(inverse, in_graph)).sum())
 
 
+def count_heldout_pairs(graph: dict, pairs: np.ndarray) -> int:
+    """How many held-out (head, tail) node pairs are linked in the graph by ANY relation, in
+    either direction. Stricter than `count_heldout_edges`: it also catches an answer that can be
+    read off through another relation (for example "nominated for").
+    """
+    pairs = np.asarray(pairs, dtype=np.int64).reshape(-1, 2)
+    num_nodes = graph["num_nodes"]
+    source, target = graph["edge_index"].numpy()
+    in_graph = source.astype(np.int64) * num_nodes + target
+    forward = pairs[:, 0] * num_nodes + pairs[:, 1]
+    backward = pairs[:, 1] * num_nodes + pairs[:, 0]
+    return int((np.isin(forward, in_graph) | np.isin(backward, in_graph)).sum())
+
+
 def birth_bucket_labels() -> list[str]:
     """Names of the birth buckets, in node order (the "unknown" node comes after the last one).
 

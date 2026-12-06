@@ -124,3 +124,11 @@ def test_every_allowed_combination_writes_a_different_file() -> None:
 
 def test_a_seed_of_zero_still_counts_as_a_split() -> None:
     assert gr.graph_settings(split_seed=0) == "split0_nosens_inv"
+
+
+def test_pairs_are_found_in_either_direction_and_under_any_relation() -> None:
+    graph = gr.build_graph(np.array([[0, 0, 1], [2, 1, 3]]), NUM_NODES, NUM_RELATIONS)
+    # (1, 0) is stored as 1 -> 0 (the inverse of the first edge); (3, 2) as the inverse of the second
+    pairs = np.array([[0, 1], [1, 0], [3, 2], [4, 5]])
+    assert gr.count_heldout_pairs(graph, pairs) == 3
+    assert gr.count_heldout_pairs(graph, np.zeros((0, 2), dtype=int)) == 0
