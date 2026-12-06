@@ -15,7 +15,7 @@
 # If a script fails, delete the half-written output so the next make does not skip the step.
 .DELETE_ON_ERROR:
 .PHONY: help all setup check test lint ci status raw-check attributes occupations \
-        edges graph graph-decade people covariates clean
+        edges relations graph graph-decade graph-rel people covariates clean
 
 # The scripts import the fairkg package from src/ (it is not installed).
 export PYTHONPATH := src
@@ -36,6 +36,8 @@ W5M_FILES   := $(RAW_W5M)/wikidata5m_transductive_train.txt \
 EDGES       := $(PROCESSED)/edges_train_v1.npy
 GRAPH       := $(PROCESSED)/graph_v1_train_nosens_inv.pt
 GRAPH_DECADE := $(PROCESSED)/graph_v1_train_nosens_inv_decade.pt
+GRAPH_REL   := $(PROCESSED)/graph_v1_train_nosens_inv_rel.pt
+RELATIONS   := configs/data/relations.yaml
 OCC_CLASSES := configs/data/occupation_classes_p279.yaml
 REGIONS     := configs/data/regions.yaml
 PEOPLE      := $(PROCESSED)/people_v2.parquet
@@ -50,7 +52,7 @@ help: ## show this list
 all: raw-check edges graph people covariates ## raw-check, edges, graph, people, covariates (no internet)
 
 status: ## show which outputs exist
-	@for f in $(W5M_FILES) $(ATTRIBUTES) $(OCC_CLASSES) $(EDGES) $(GRAPH) $(GRAPH_DECADE) $(PEOPLE) $(COVARIATES); do \
+	@for f in $(W5M_FILES) $(ATTRIBUTES) $(OCC_CLASSES) $(EDGES) $(GRAPH) $(GRAPH_DECADE) $(GRAPH_REL) $(RELATIONS) $(PEOPLE) $(COVARIATES); do \
 		if [ -f "$$f" ]; then printf "  [x] %s\n" "$$f"; else printf "  [ ] %s\n" "$$f"; fi; \
 	done
 
@@ -111,6 +113,15 @@ graph-decade: $(GRAPH_DECADE) ## 02c --decade: the graph variant with birth-deca
 $(GRAPH_DECADE): $(EDGES) $(PEOPLE)
 	$(PY) scripts/02c_build_graph.py --decade
 
+# The relations the R-GCN keeps (86 + "other"); the graph variant that applies them fits in GPU memory.
+relations: $(RELATIONS) ## 02b: configs/data/relations.yaml (kept relations, the rest become "other")
+$(RELATIONS): $(EDGES) $(PEOPLE)
+	$(PY) scripts/02b_select_relations.py
+
+graph-rel: $(GRAPH_REL) ## 02c --relations: the graph with the reduced relations (use this for the R-GCN)
+$(GRAPH_REL): $(EDGES) $(RELATIONS)
+	$(PY) scripts/02c_build_graph.py --relations
+
 # Never overwrites a versioned file, so it only runs if people_v2 is missing.
 people: $(PEOPLE) ## 02: one row per human (gender, birth decade, regions, occupations, awards)
 $(PEOPLE): $(W5M_FILES) $(ATTRIBUTES) $(OCC_CLASSES) $(REGIONS)
@@ -133,4 +144,4 @@ $(SPLITS): $(EDGES) $(PEOPLE) $(COVARIATES)
 # `people`, because that script refuses to overwrite an existing versioned file.
 clean: ## delete the built files in data/processed (raw data is kept)
 	rm -f $(PROCESSED)/edges_*_v1.npy $(PROCESSED)/entity2id_v1.json $(PROCESSED)/relation2id_v1.json
-	rm -f $(GRAPH) $(GRAPH_DECADE) $(PEOPLE) $(COVARIATES)
+	rm -f $(GRAPH) $(GRAPH_DECADE) $(GRAPH_REL) $(PEOPLE) $(COVARIATES)
