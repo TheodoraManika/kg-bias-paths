@@ -35,6 +35,16 @@ PEOPLE_FILE = "people_v2.parquet"  # in PROCESSED_DIR; built by scripts/02_build
 
 SENSITIVE_RELATIONS = ("P21", "P27")  # sex or gender, country of citizenship
 
+# ---- relation selection (src/fairkg/data/relations.py, scripts/02b_select_relations.py) -----
+
+RELATIONS_FILE = ROOT / "configs" / "data" / "relations.yaml"
+# Always kept, whatever their frequency: the two prediction tasks (award, occupation).
+MUST_KEEP_RELATIONS = ("P166", "P106")
+# Keep relations, most frequent first, until they cover this share of the person edges
+# (without the sensitive ones) or until MAX_KEPT_RELATIONS is reached. The rest become "other".
+RELATION_COVERAGE = 0.99
+MAX_KEPT_RELATIONS = 100
+
 # ---- graph (src/fairkg/data/graph.py, scripts/02c_build_graph.py) ---------------------------
 
 # The settings are part of the file name, so a different setting writes a new file.
@@ -44,6 +54,9 @@ SENSITIVE_RELATIONS = ("P21", "P27")  # sex or gender, country of citizenship
 GRAPH_SETTINGS = "train_nosens_inv"
 # Variant: the same graph plus a "born in decade" edge from every person to a birth-bucket node.
 GRAPH_DECADE_SETTINGS = "train_nosens_inv_decade"
+# Variant: the relations are reduced to the kept ones plus "other" (configs/data/relations.yaml),
+# so the R-GCN has ~200 edge types instead of 1,644 and fits in GPU memory.
+GRAPH_RELATIONS_SETTINGS = "train_nosens_inv_rel"
 GRAPH_DECADE_DEFAULT = False  # True: a plain run of 02c builds the decade variant
 
 # Birth buckets: everything before EARLY_UNTIL in one node, COARSE_WIDTH-year buckets up to
