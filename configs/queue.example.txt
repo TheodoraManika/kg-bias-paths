@@ -1,0 +1,16 @@
+# An example queue for scripts/run_queue.py: one line = the arguments of scripts/train.py.
+# Lines starting with # are ignored. Copy this file and edit it; the queue smoke-tests every line
+# first and skips the ones that fail.
+
+# plain R-GCN baseline, three seeds (issue #47)
+--config configs/baselines/rgcn.yaml --set seed=1
+--config configs/baselines/rgcn.yaml --set seed=2
+--config configs/baselines/rgcn.yaml --set seed=3
+
+# depth sweep: 0, 1, 2, 3 layers (one neighbour count per layer)
+--config configs/baselines/rgcn.yaml --set name=rgcn_depth0 --set encoder.num_layers=0 --set "train.num_neighbors=[]"
+--config configs/baselines/rgcn.yaml --set name=rgcn_depth1 --set encoder.num_layers=1 --set "train.num_neighbors=[10]"
+--config configs/baselines/rgcn.yaml --set name=rgcn_depth3 --set encoder.num_layers=3 --set "train.num_neighbors=[10, 10, 10]"
+
+# RotatE decoder: the ce loss needs a positive score offset
+--config configs/baselines/rgcn.yaml --set name=rgcn_rotate --set decoder=rotate --set loss.kind=ce --set loss.gamma=6.0

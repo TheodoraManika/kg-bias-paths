@@ -39,8 +39,17 @@ def main() -> None:
     config = apply_overrides(config, args.set)
 
     metrics = training.run(config, smoke=args.smoke, resume=args.resume)
-    keys = ("test_mrr", "test_hits_10", "best_val_mrr", "epochs_run", "train_time_s", "peak_gpu_mb")
-    print(json.dumps({k: metrics[k] for k in keys}, indent=2))
+    keys = (
+        "test_mrr",
+        "test_hits_10",
+        "best_val_mrr",
+        "epochs_run",
+        "train_time_s",
+        "peak_gpu_mb",
+        "run_dir",
+    )
+    # one line that scripts/run_queue.py reads
+    print("RESULT", json.dumps({k: metrics[k] for k in keys}))
 
 
 if __name__ == "__main__":
