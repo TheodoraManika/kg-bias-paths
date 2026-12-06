@@ -200,3 +200,8 @@ def test_ranks_agree_with_pykeens_evaluator_including_ties_and_filters() -> None
     ours_avg = rk.filtered_ranks(scores, target, rows, cols, ties="realistic")
     assert torch.equal(ours_opt, theirs["optimistic"])
     assert torch.allclose(ours_avg, theirs["realistic"])
+
+
+def test_empty_filter_given_as_plain_lists_is_accepted() -> None:
+    scores = torch.tensor([[0.1, 0.9, 0.5]])
+    assert rk.filtered_ranks(scores, torch.tensor([2]), [], []).tolist() == [2.0]

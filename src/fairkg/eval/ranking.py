@@ -33,7 +33,10 @@ def filtered_ranks(scores, target, filter_rows, filter_cols, ties="optimistic") 
 
     true_score = scores.gather(1, torch.as_tensor(target).unsqueeze(1))
     candidates = scores.clone()
-    candidates[torch.as_tensor(filter_rows), torch.as_tensor(filter_cols)] = float("nan")
+    candidates[
+        torch.as_tensor(filter_rows, dtype=torch.long),
+        torch.as_tensor(filter_cols, dtype=torch.long),
+    ] = float("nan")
 
     ranks = Ranks.from_scores(true_score=true_score, all_scores=candidates)
     return getattr(ranks, ties).double()
