@@ -75,6 +75,62 @@ def build_graph(
     }
 
 
+def graph_settings(
+    split_seed: int | None = None, decade: bool = False, relations: bool = False
+) -> str:
+    """The settings part of the graph file name, one name per allowed combination.
+
+    split_seed: the graph is built from the rows the frozen split of this seed allows for
+                training (NOT the raw train file); the seed is in the name, so the graph of one
+                split never overwrites the graph of another. None: the raw train file.
+    decade:     plus a "born in decade" node and edge per person
+    relations:  relations reduced to the kept ones plus "other" (configs/data/relations.yaml)
+    Without any option this is GRAPH_SETTINGS, so the old file names do not change.
+    """
+    if decade and relations:
+        raise ValueError("decade and relations cannot be combined yet")
+    name = "train" if split_seed is None else f"split{split_seed}"
+    return f"{name}_nosens_inv" + ("_decade" if decade else "") + ("_rel" if relations else "")
+
+
+def split_train_edges(edges: np.ndarray, train_rows: np.ndarray) -> np.ndarray:
+    """The (head, relation, tail) rows of the canonical edge array that the split allows for
+    training (`train.npy` of the frozen split). Use these, not the raw train file, to build the
+    message-passing graph: the raw file still contains the val and test awards.
+    """
+    rows = np.asarray(train_rows)
+    if len(np.unique(rows)) != len(rows):
+        raise ValueError("train_rows has duplicate rows: an edge would be counted twice")
+    if len(rows) and (rows.min() < 0 or rows.max() >= len(edges)):
+        raise ValueError("train_rows has rows outside the edge array")
+    return np.asarray(edges)[rows]
+
+
+def count_heldout_edges(graph: dict, heldout: np.ndarray) -> int:
+    """How many of the held-out (head, relation, tail) triples can be read off the graph.
+
+    A triple counts if its edge (head -> tail) or its inverse edge (tail -> head, relation + R)
+    is in the graph. The triples use the ORIGINAL relation ids; a reduced graph carries its
+    relation_map, which is applied here. For a graph built from the split this must be 0:
+    check it before a training run.
+    """
+    triples = np.asarray(heldout, dtype=np.int64).reshape(-1, 3)
+    relation_map = graph["settings"].get("relation_map")
+    if relation_map is not None:
+        relation = np.asarray(relation_map, dtype=np.int64)[triples[:, 1]]
+        triples = np.column_stack([triples[:, 0], relation, triples[:, 2]])[relation >= 0]
+    num_nodes, num_types = graph["num_nodes"], graph["num_edge_types"]
+
+    def key(source, target, edge_type):
+        return (np.asarray(source, dtype=np.int64) * num_nodes + target) * num_types + edge_type
+
+    in_graph = key(*graph["edge_index"].numpy(), graph["edge_type"].numpy())
+    head, relation, tail = triples.T
+    forward = key(head, tail, relation)
+    inverse = key(tail, head, relation + graph["num_relations"])
+    return int((np.isin(forward, in_graph) | np.isin(inverse, in_graph)).sum())
+
+
 def birth_bucket_labels() -> list[str]:
     """Names of the birth buckets, in node order (the "unknown" node comes after the last one).
 
