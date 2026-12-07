@@ -15,7 +15,8 @@
 # If a script fails, delete the half-written output so the next make does not skip the step.
 .DELETE_ON_ERROR:
 .PHONY: help all setup check test lint ci status raw-check attributes occupations \
-        edges relations graph graph-decade graph-rel people covariates clean
+        edges relations graph graph-decade graph-rel people covariates splits eval-cache \
+        graph-split transe-inputs official-data smoke tune queue clean
 
 # The scripts import the fairkg package from src/ (it is not installed).
 export PYTHONPATH := src
@@ -136,6 +137,47 @@ SPLITS     := data/splits/p166_v1_seed$(SPLIT_SEED)/manifest.json
 splits: $(SPLITS) ## 04: frozen train/val/test split + val_dev5k
 $(SPLITS): $(EDGES) $(PEOPLE) $(COVARIATES)
 	$(PY) scripts/04_sample_and_split.py --seed $(SPLIT_SEED)
+
+# ---- the official run's inputs (split seed 42): make official-data -------------------------------
+# The graph is built from the split's train rows (the raw train graph still holds the val and test
+# awards). 02c refuses to save it if any val or test edge can be read off it.
+EVAL_CACHE  := data/cache/eval_p166_v1_seed$(SPLIT_SEED)/manifest.json
+GRAPH_SPLIT := $(PROCESSED)/graph_v1_split$(SPLIT_SEED)_nosens_inv_rel.pt
+TRANSE_VEC  := data/embeddings/transe_inputs_split$(SPLIT_SEED)_d128.npy
+
+eval-cache: $(EVAL_CACHE) ## 09: candidate sets, filter lists and groups of the split
+$(EVAL_CACHE): $(SPLITS)
+	$(PY) scripts/09_build_eval_cache.py --seed $(SPLIT_SEED)
+
+graph-split: $(GRAPH_SPLIT) ## 02c --split --relations: the leak-free graph the R-GCN trains on
+$(GRAPH_SPLIT): $(SPLITS) $(RELATIONS)
+	$(PY) scripts/02c_build_graph.py --split --relations --split-seed $(SPLIT_SEED)
+
+transe-inputs: $(TRANSE_VEC) ## 06: frozen TransE input vectors (~10 min, GPU)
+$(TRANSE_VEC): $(SPLITS)
+	$(PY) scripts/06_train_transe_inputs.py --split-seed $(SPLIT_SEED)
+
+official-data: $(SPLITS) $(EVAL_CACHE) $(GRAPH_SPLIT) $(TRANSE_VEC) ## all inputs of the official run
+	@git diff --quiet docs/data_audit/ || { echo "docs/data_audit/ changed: this split differs from the team's"; exit 1; }
+	@echo "official data ready (seed $(SPLIT_SEED))"
+
+# ---- the official run: smoke test, tune, overnight queue ------------------------------------------
+# QUEUE is the file the overnight run reads (default queue.txt); CONFIG is what is smoke-tested and tuned.
+QUEUE  ?= queue.txt
+CONFIG ?= configs/baselines/rgcn_transe.yaml
+TUNED  := configs/tuned/$(basename $(notdir $(CONFIG))).yaml
+
+smoke: $(EVAL_CACHE) $(TRANSE_VEC) $(GRAPH_SPLIT) ## one tiny training run (about a minute) to check everything is wired up
+	$(PY) scripts/train.py --config $(CONFIG) --smoke
+
+tune: $(TUNED) ## scripts/tune.py: the Optuna search (an hour or more), writes configs/tuned/
+$(TUNED): $(EVAL_CACHE) $(TRANSE_VEC) $(GRAPH_SPLIT)
+	$(PY) scripts/tune.py --config $(CONFIG)
+
+# Runs every line of $(QUEUE); the lines point at the tuned config, so tune first.
+queue: $(TUNED) $(QUEUE) ## the overnight run: every line of queue.txt (4 h limit per run)
+	nohup env PYTHONPATH=src $(PY) scripts/run_queue.py $(QUEUE) --timeout-hours 4 > queue.out 2>&1 &
+	@echo "started; follow it with: tail -f queue.out   (summary: runs/queue/<timestamp>/summary.md)"
 
 # ---- clean-up -------------------------------------------------------------------------------
 
