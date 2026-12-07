@@ -1,2 +1,4 @@
-model: rgcn
+# Plain R-GCN baseline (issue #47): the encoder of #39 with a DistMult decoder, no fairness terms.
+base: ../train_base.yaml
+name: rgcn_distmult
 seed: 2

@@ -1,0 +1,65 @@
+# Settings shared by every training run (issue #41). A method's config names this file as its
+# `base:` and only states what differs. Override one value on the command line with
+#   uv run scripts/train.py --config configs/baselines/rgcn.yaml --set train.lr=0.0005
+# The resolved config (base + overrides) is saved in the run folder.
+
+name: rgcn
+seed: 2
+device: auto                 # auto = the GPU if there is one
+
+run:
+  dev_only: false            # true: never used for final report tables (see GraphVite loader)
+
+data:
+  split_seed: 42             # which frozen split (data/splits/p166_v1_seed<seed>/)
+  relations: true            # the graph with the reduced relations (87 relations, 174 edge types)
+
+features:
+  source: random             # random | file   (file = the frozen TransE vectors of script 06)
+  path: null                 # the .npy file when source is file
+  dim: 128                   # size of the random features
+  seed: 0
+
+encoder:
+  num_layers: 2              # 0-3: the depth sweep (0 = no message passing)
+  hidden_dim: 128
+  num_bases: 30              # basis decomposition
+
+decoder: distmult            # distmult | rotate
+
+loss:
+  kind: margin               # margin | ce
+  gamma: 1.0                 # margin, or the score offset of ce (RotatE with ce needs about 6)
+  num_negatives: 64          # award candidates shared by every positive of a batch
+
+train:
+  lr: 0.001
+  weight_decay: 0.0
+  batch_size: 256            # positive triples per step
+  epochs: 100
+  eval_every: 1              # validate every N epochs, on the fixed 5k dev sample
+  patience: 5                # stop after this many validations without improvement
+  min_delta: 0.0
+  num_neighbors: [10, 10]    # sampled neighbours per hop; one entry per encoder layer
+  eval_batch_size: 512
+  amp: false                 # bfloat16 on the GPU
+  max_batches: null          # steps per epoch (null = a full epoch); smoke runs use a few
+
+eval:
+  val_queries: null          # use only the first N validation queries (null = all 5,000)
+  test_queries: null
+
+# Loss terms and modules of Versions A and B. They are not implemented yet: a non-zero value
+# stops the run, so a config can never silently ignore a setting.
+fairness:
+  lambda_cf: 0.0
+  mu: 0.0
+  lambda_adv: 0.0
+  lambda_ind: 0.0
+  lambda_rec: 0.0
+modules:
+  a: false                   # degree-robust aggregation
+  b: false                   # two-channel model
+
+tuning:
+  n_trials: 20               # the same budget for every method

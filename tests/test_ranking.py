@@ -205,3 +205,11 @@ def test_ranks_agree_with_pykeens_evaluator_including_ties_and_filters() -> None
 def test_empty_filter_given_as_plain_lists_is_accepted() -> None:
     scores = torch.tensor([[0.1, 0.9, 0.5]])
     assert rk.filtered_ranks(scores, torch.tensor([2]), [], []).tolist() == [2.0]
+
+
+@pytest.mark.skipif(not torch.cuda.is_available(), reason="needs a GPU")
+def test_ranks_on_the_gpu_with_targets_and_filters_from_the_cpu() -> None:
+    """Scores are on the GPU, the targets and filter lists (numpy, from the cache) on the CPU."""
+    scores = torch.tensor([[0.1, 0.9, 0.5, 0.8]], device="cuda")
+    ranks = rk.filtered_ranks(scores, np.array([2]), np.array([0]), np.array([1]))
+    assert ranks.tolist() == [2.0]  # column 1 is filtered; only column 3 beats the target

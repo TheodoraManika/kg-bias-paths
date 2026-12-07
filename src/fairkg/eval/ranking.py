@@ -31,12 +31,12 @@ def filtered_ranks(scores, target, filter_rows, filter_cols, ties="optimistic") 
     if torch.isnan(scores).any():  # PyKEEN reads NaN as "filtered", so catch real NaNs first
         raise ValueError("scores contain NaN (a diverged model?); ranks would be meaningless")
 
-    true_score = scores.gather(1, torch.as_tensor(target).unsqueeze(1))
+    target = torch.as_tensor(target, device=scores.device)  # the cache gives numpy arrays
+    true_score = scores.gather(1, target.unsqueeze(1))
     candidates = scores.clone()
-    candidates[
-        torch.as_tensor(filter_rows, dtype=torch.long),
-        torch.as_tensor(filter_cols, dtype=torch.long),
-    ] = float("nan")
+    rows = torch.as_tensor(filter_rows, dtype=torch.long, device=scores.device)
+    cols = torch.as_tensor(filter_cols, dtype=torch.long, device=scores.device)
+    candidates[rows, cols] = float("nan")
 
     ranks = Ranks.from_scores(true_score=true_score, all_scores=candidates)
     return getattr(ranks, ties).double()
