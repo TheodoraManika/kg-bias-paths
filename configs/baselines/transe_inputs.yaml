@@ -1,0 +1,26 @@
+# TransE vectors used as the frozen input features of the R-GCN (issue #31).
+# Run:  PYTHONPATH=src uv run python scripts/06_train_transe_inputs.py
+# The output is data/embeddings/transe_inputs_split<seed>_d<dim>.npy (+ .json with its sha256).
+# Use it in a training run with  --set features.source=file --set features.path=<that file>.
+
+name: transe_inputs
+seed: 2
+
+data:
+  split_seed: 42             # trained on the TRAINING rows of this split only: the val and test
+                             # awards must not be in the vectors (sensitive relations are not
+                             # in the split's training rows either, and this is asserted)
+
+transe:
+  dim: 128
+  p_norm: 2.0                # the vectors are exported with unit length in this norm
+  margin: 1.0
+  lr: 0.01                   # SparseAdam
+  batch_size: 16384
+  epochs: 50
+
+eval:
+  val_queries: 5000          # the sanity MRR (award prediction on the dev sample)
+
+output:
+  dir: data/embeddings
