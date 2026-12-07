@@ -1,0 +1,6 @@
+# R-GCN on frozen TransE input vectors (make transe-inputs builds the file).
+base: rgcn.yaml
+name: rgcn_transe
+features:
+  source: file
+  path: data/embeddings/transe_inputs_split42_d128.npy
