@@ -16,7 +16,7 @@
 .DELETE_ON_ERROR:
 .PHONY: help all setup check test lint ci status raw-check attributes occupations \
         edges relations graph graph-decade graph-rel people covariates splits eval-cache \
-        graph-split transe-inputs official-data clean
+        graph-split transe-inputs official-data smoke tune queue clean
 
 # The scripts import the fairkg package from src/ (it is not installed).
 export PYTHONPATH := src
@@ -160,6 +160,24 @@ $(TRANSE_VEC): $(SPLITS)
 official-data: $(SPLITS) $(EVAL_CACHE) $(GRAPH_SPLIT) $(TRANSE_VEC) ## all inputs of the official run
 	@git diff --quiet docs/data_audit/ || { echo "docs/data_audit/ changed: this split differs from the team's"; exit 1; }
 	@echo "official data ready (seed $(SPLIT_SEED))"
+
+# ---- the official run: smoke test, tune, overnight queue ------------------------------------------
+# QUEUE is the file the overnight run reads (default queue.txt); CONFIG is what is smoke-tested and tuned.
+QUEUE  ?= queue.txt
+CONFIG ?= configs/baselines/rgcn_transe.yaml
+TUNED  := configs/tuned/$(basename $(notdir $(CONFIG))).yaml
+
+smoke: $(EVAL_CACHE) $(TRANSE_VEC) $(GRAPH_SPLIT) ## one tiny training run (about a minute) to check everything is wired up
+	$(PY) scripts/train.py --config $(CONFIG) --smoke
+
+tune: $(TUNED) ## scripts/tune.py: the Optuna search (an hour or more), writes configs/tuned/
+$(TUNED): $(EVAL_CACHE) $(TRANSE_VEC) $(GRAPH_SPLIT)
+	$(PY) scripts/tune.py --config $(CONFIG)
+
+# Runs every line of $(QUEUE); the lines point at the tuned config, so tune first.
+queue: $(TUNED) $(QUEUE) ## the overnight run: every line of queue.txt (4 h limit per run)
+	nohup env PYTHONPATH=src $(PY) scripts/run_queue.py $(QUEUE) --timeout-hours 4 > queue.out 2>&1 &
+	@echo "started; follow it with: tail -f queue.out   (summary: runs/queue/<timestamp>/summary.md)"
 
 # ---- clean-up -------------------------------------------------------------------------------
 
