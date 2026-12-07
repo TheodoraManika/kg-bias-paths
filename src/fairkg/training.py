@@ -454,5 +454,6 @@ def run(
     except Exception:
         run_logging.finish_run(meta, {}, "failure")
         raise
+    metrics["run_dir"] = meta["run_dir"]  # relative to the repository root
     run_logging.finish_run(meta, metrics, "success")
     return metrics
