@@ -63,5 +63,23 @@ modules:
   a: false                   # degree-robust aggregation
   b: false                   # two-channel model
 
+# Hyperparameter search (scripts/tune.py, issue #42). Every method gets the same budget
+# (n_trials), baselines included: under-tuned baselines exaggerate gains. Trials run on a small
+# subset, optimise the validation MRR and never touch the test set. A method's config can replace
+# `space` (for example RotatE with the ce loss needs a larger loss.gamma).
 tuning:
-  n_trials: 20               # the same budget for every method
+  n_trials: 20
+  epochs: 10                 # epochs per trial (the full runs use train.epochs)
+  subset:
+    train_triples: 30000     # a fixed random subset of the training triples
+    val_queries: 2000        # the first N queries of the dev sample
+  pruner:                    # median rule: stop a trial that is worse than the median at the same epoch
+    startup_trials: 5        # trials that are never pruned
+    warmup_epochs: 2
+  space:
+    train.lr: {type: float, low: 0.0003, high: 0.01, log: true}
+    train.weight_decay: {type: float, low: 0.000001, high: 0.001, log: true}
+    encoder.hidden_dim: {type: categorical, choices: [64, 128, 256]}
+    encoder.num_bases: {type: categorical, choices: [10, 30, 60]}
+    loss.num_negatives: {type: categorical, choices: [16, 64, 128]}
+    loss.gamma: {type: float, low: 0.5, high: 6.0}

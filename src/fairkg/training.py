@@ -232,11 +232,13 @@ def fit(
     run_dir: Path,
     resume: bool = False,
     on_eval: Callable[[int, float], None] | None = None,
+    evaluate_test: bool = True,
 ) -> dict:
     """Train, validate every `train.eval_every` epochs, stop early, then test once.
 
     Checkpoints in run_dir: last.pt every epoch (for `resume`), best.pt = best validation MRR.
     `on_eval(epoch, val_mrr)` is called after every validation (the Optuna pruner uses it).
+    `evaluate_test=False` never touches the test set (hyperparameter search): test_* are None.
     Returns the metrics: test_mrr, test_hits_*, best_val_mrr, history, train_time_s, peak_gpu_mb.
     """
     check_toggles(config)
@@ -330,7 +332,10 @@ def fit(
     encoder.load_state_dict(saved["encoder"])
     decoder.load_state_dict(saved["decoder"])
     # rule 3: the test set, once, with the checkpoint chosen on validation
-    test = evaluate(encoder, decoder, data, sampler, store, data.test, device, config)
+    if evaluate_test:
+        test = evaluate(encoder, decoder, data, sampler, store, data.test, device, config)
+    else:
+        test = {"mrr": None, "hits@1": None, "hits@3": None, "hits@10": None, "n": 0}
 
     return {
         "test_mrr": test["mrr"],
