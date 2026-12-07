@@ -1,0 +1,65 @@
+{
+  "best_value": 0.18782518400331538,
+  "best_trial": 17,
+  "best_params": {
+    "train.lr": 0.0021513302142803113,
+    "train.weight_decay": 1.643929362636599e-05,
+    "encoder.hidden_dim": 64,
+    "encoder.num_bases": 60,
+    "loss.num_negatives": 128,
+    "loss.gamma": 3.9651184116175062
+  },
+  "n_trials": 20,
+  "n_completed": 11,
+  "n_pruned": 9,
+  "subset": {
+    "train_triples": 30000,
+    "val_queries": 2000
+  },
+  "epochs_per_trial": 10,
+  "space": {
+    "train.lr": {
+      "type": "float",
+      "low": 0.0003,
+      "high": 0.01,
+      "log": true
+    },
+    "train.weight_decay": {
+      "type": "float",
+      "low": 1e-06,
+      "high": 0.001,
+      "log": true
+    },
+    "encoder.hidden_dim": {
+      "type": "categorical",
+      "choices": [
+        64,
+        128,
+        256
+      ]
+    },
+    "encoder.num_bases": {
+      "type": "categorical",
+      "choices": [
+        10,
+        30,
+        60
+      ]
+    },
+    "loss.num_negatives": {
+      "type": "categorical",
+      "choices": [
+        16,
+        64,
+        128
+      ]
+    },
+    "loss.gamma": {
+      "type": "float",
+      "low": 0.5,
+      "high": 6.0
+    }
+  },
+  "seed": 2,
+  "date": "2026-12-07"
+}

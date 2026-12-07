@@ -1,0 +1,11 @@
+# Best of 20 Optuna trials (scripts/tune.py): validation MRR 0.1878. Written 2026-12-07.
+base: ../baselines/rgcn_transe.yaml
+train:
+  lr: 0.0021513302142803113
+  weight_decay: 1.643929362636599e-05
+encoder:
+  hidden_dim: 64
+  num_bases: 60
+loss:
+  num_negatives: 128
+  gamma: 3.9651184116175062
