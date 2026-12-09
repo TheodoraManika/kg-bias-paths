@@ -1,0 +1,7 @@
+# Best of 20 Optuna trials (scripts/tune.py): validation MRR 0.1724. Written 2026-12-09.
+base: ../baselines/rotate.yaml
+train:
+  lr: 0.02159040850185149
+  batch_size: 16384
+embedding:
+  margin: 5.196864109517188
