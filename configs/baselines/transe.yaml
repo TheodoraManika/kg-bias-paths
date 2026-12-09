@@ -1,2 +1,4 @@
+# TransE baseline (issue #46): one vector per entity, translation h + r = t.
+base: ../shallow_base.yaml
+name: transe
 model: transe
-seed: 2

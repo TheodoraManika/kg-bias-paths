@@ -138,7 +138,7 @@ def write_best_config(
         "n_trials": budget,
         "n_completed": len(completed),
         "n_pruned": sum(t.state == optuna.trial.TrialState.PRUNED for t in study.trials),
-        "subset": config["tuning"]["subset"],
+        "subset": config["tuning"].get("subset"),
         "epochs_per_trial": config["tuning"]["epochs"],
         "space": config["tuning"]["space"],
         "seed": config["seed"],

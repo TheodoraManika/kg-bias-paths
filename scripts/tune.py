@@ -15,7 +15,7 @@ configs/tuned/<name>.yaml (+ .json with the details); the full run loads them:
 import argparse
 from pathlib import Path
 
-from fairkg import training
+from fairkg import shallow, training
 from fairkg.constants import ROOT
 from fairkg.tuning import tune
 from fairkg.utils.config import apply_overrides, load_config
@@ -35,10 +35,19 @@ def main() -> None:
     if out.exists() and not args.force:
         raise SystemExit(f"{out} already exists; use --force to replace it")
 
-    data, store = training.load_training_data(config)
-    study = tune(
-        config, data, store, out, n_trials=args.n_trials, base_config_path=Path(args.config)
-    )
+    if config.get("model") in shallow.MODELS:  # TransE / RotatE (issue #46)
+        study = shallow.tune(
+            config,
+            shallow.load_shallow_data(config),
+            out,
+            n_trials=args.n_trials,
+            base_config_path=Path(args.config),
+        )
+    else:
+        data, store = training.load_training_data(config)
+        study = tune(
+            config, data, store, out, n_trials=args.n_trials, base_config_path=Path(args.config)
+        )
     print(f"best validation MRR {study.best_value:.4f} with {study.best_trial.params}")
     print(f"written {out}")
 

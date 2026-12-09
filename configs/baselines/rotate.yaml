@@ -1,2 +1,6 @@
+# RotatE baseline (issue #46): one complex vector per entity, a relation is a rotation.
+base: ../shallow_base.yaml
+name: rotate
 model: rotate
-seed: 2
+embedding:
+  dim: 64                    # complex numbers: 64 + 64 reals = the 128 numbers of TransE

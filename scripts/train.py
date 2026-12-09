@@ -6,6 +6,8 @@ Run from the repository root:
     ... --set train.lr=0.0005 --set encoder.num_layers=1     override single settings
     ... --resume runs/<run folder>      continue a crashed or disconnected run
 
+A config with `model: transe` or `rotate` (the shallow baselines, issue #46) trains PyG's model of
+that name instead (src/fairkg/shallow.py); the commands are the same.
 The config can name a `base:` file (configs/train_base.yaml); every setting is explained there.
 Each run writes runs/<date>_<name>_<seed>/ (resolved config, meta, metrics, checkpoints) and one
 row in runs/logs/experiment_log.csv. The test set is evaluated once, at the end, with the
@@ -18,7 +20,7 @@ import argparse
 import json
 from pathlib import Path
 
-from fairkg import training
+from fairkg import shallow, training
 from fairkg.utils.config import apply_overrides, load_config
 
 
@@ -38,7 +40,12 @@ def main() -> None:
         parser.error("give --config (or --resume)")
     config = apply_overrides(config, args.set)
 
-    metrics = training.run(config, smoke=args.smoke, resume=args.resume)
+    if config.get("model") in shallow.MODELS:  # TransE / RotatE: configs/baselines/transe.yaml
+        if args.resume:
+            parser.error("--resume is only for R-GCN runs")
+        metrics = shallow.run(config, smoke=args.smoke)
+    else:
+        metrics = training.run(config, smoke=args.smoke, resume=args.resume)
     keys = (
         "test_mrr",
         "test_hits_10",

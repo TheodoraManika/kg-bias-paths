@@ -1,0 +1,48 @@
+# Settings shared by the shallow baselines TransE and RotatE (issue #46). A baseline's config names
+# this file as its `base:` and states what differs. Run with scripts/train.py (the `model` key
+# tells it to use src/fairkg/shallow.py instead of the R-GCN loop), tune with scripts/tune.py.
+#
+# The model is PyG's TransE / RotatE: one learned vector per entity, no message passing. It trains
+# on the TRAINING rows of the frozen split (no val/test award, no sensitive edge), all relations,
+# with PyG's random corruption of heads and tails. Val and test use the same award candidates,
+# filters and queries as the R-GCN (the evaluation cache).
+name: shallow
+seed: 2
+device: auto
+model: transe                # transe | rotate
+
+data:
+  split_seed: 42
+
+embedding:
+  dim: 128                   # RotatE counts complex numbers: it uses half this size (same parameters)
+  margin: 1.0
+  p_norm: 2.0                # TransE only
+
+train:
+  lr: 0.01                   # SparseAdam: only the rows of a batch get an update
+  batch_size: 16384
+  epochs: 100
+  eval_every: 5              # validate every N epochs, on the fixed 5k dev sample
+  patience: 3                # stop after this many validations without improvement
+  min_delta: 0.0
+  eval_batch_size: 128       # 128 queries x 7,112 awards per scoring step (256 used 11 GB of the 15 GB)
+  max_batches: null          # steps per epoch (null = a full epoch); smoke runs use a few
+
+eval:
+  val_queries: null          # use only the first N validation queries (null = all 5,000)
+  test_queries: null
+
+# Same budget as every other method (scripts/tune.py). A trial trains on all the training rows for
+# `epochs` epochs and returns the best validation MRR on the first `val_queries` queries.
+tuning:
+  n_trials: 20
+  epochs: 10
+  val_queries: 2000
+  pruner:
+    startup_trials: 5
+    warmup_epochs: 5
+  space:
+    train.lr: {type: float, low: 0.001, high: 0.05, log: true}
+    embedding.margin: {type: float, low: 0.5, high: 6.0}
+    train.batch_size: {type: categorical, choices: [4096, 16384, 65536]}
