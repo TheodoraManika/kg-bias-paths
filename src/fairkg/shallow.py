@@ -82,13 +82,14 @@ def fit(
     config: dict,
     data: ShallowData,
     run_dir: Path,
-    on_eval: Callable[[int, float], None] | None = None,
+    on_eval: Callable[[int, float], bool] | None = None,
     evaluate_test: bool = True,
 ) -> dict:
     """Train, validate every `train.eval_every` epochs, stop early, then test once.
 
     best.pt = the model state with the best validation MRR; the test set is evaluated once with it
-    (`evaluate_test=False` never touches it: the tuning). Returns the metrics like training.fit.
+    (`evaluate_test=False` never touches it: the tuning). `on_eval(epoch, val_mrr)` returning True
+    ends the run (`pruned` in the result). Returns the metrics like training.fit.
     """
     run_dir = Path(run_dir)
     run_dir.mkdir(parents=True, exist_ok=True)
@@ -109,6 +110,7 @@ def fit(
         torch.cuda.reset_peak_memory_stats()
     started = time.perf_counter()
     best_val, best_epoch, bad_checks, history, stopped_early = float("-inf"), 0, 0, [], False
+    pruned = False
     for epoch in range(1, tcfg["epochs"] + 1):
         model.train()
         epoch_start = time.perf_counter()
@@ -132,10 +134,12 @@ def fit(
                 torch.save(model.state_dict(), run_dir / "best.pt")
             else:
                 bad_checks += 1
-            if on_eval is not None:
-                on_eval(epoch, val["mrr"])
+            if on_eval is not None and on_eval(epoch, val["mrr"]):
+                pruned = True  # the tuning gives up on this trial; return, do not raise (see tune)
         entry["time_s"] = time.perf_counter() - epoch_start
         history.append(entry)
+        if pruned:
+            break
         if bad_checks >= tcfg["patience"]:
             stopped_early = True
             break
@@ -161,6 +165,7 @@ def fit(
         "best_epoch": best_epoch,
         "epochs_run": len(history),
         "stopped_early": stopped_early,
+        "pruned": pruned,
         "train_time_s": train_time,
         "peak_gpu_mb": peak,
         "history": history,
@@ -247,22 +252,29 @@ def tune(
             set_value(trial_config, key, value)
         trial_config["train"]["epochs"] = tcfg["epochs"]
 
-        def on_eval(epoch: int, val_mrr: float) -> None:
+        def on_eval(epoch: int, val_mrr: float) -> bool:
             trial.report(val_mrr, epoch)
-            if trial.should_prune():
-                raise optuna.TrialPruned()
+            return trial.should_prune()
 
+        # Pruning must not raise inside fit: the exception would keep fit's model and optimizer
+        # states on the GPU while the next trial starts, which ran the later trials out of memory.
+        pruned = False
         try:
             with tempfile.TemporaryDirectory() as folder:
                 metrics = fit(
                     trial_config, data, Path(folder), on_eval=on_eval, evaluate_test=False
                 )
+            pruned = metrics["pruned"]
         except torch.OutOfMemoryError:  # a setting too big for the GPU is a bad trial, not a crash
-            raise optuna.TrialPruned() from None
-        finally:
-            gc.collect()  # the finished trial's model and optimizer states must not pile up
-            if torch.cuda.is_available():
-                torch.cuda.empty_cache()
+            pruned = True
+            optuna.logging.get_logger("optuna").warning(
+                f"trial {trial.number} ran out of GPU memory and is pruned"
+            )
+        gc.collect()  # the finished trial's model and optimizer states must be gone
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+        if pruned:
+            raise optuna.TrialPruned()
         return metrics["best_val_mrr"]
 
     study.optimize(objective, n_trials=budget)

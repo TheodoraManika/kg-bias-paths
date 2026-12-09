@@ -128,6 +128,12 @@ def test_smoke_mode_runs_a_few_batches_under_its_own_name(run_folder) -> None:
     assert list((run_folder / "runs").glob("*_smoke_*"))
 
 
+def test_a_run_ends_when_on_eval_asks_for_it_and_says_so(tmp_path) -> None:
+    config = toy_config(epochs=40, eval_every=2)
+    metrics = shallow.fit(config, toy_data(), tmp_path, on_eval=lambda epoch, mrr: epoch >= 4)
+    assert metrics["pruned"] and metrics["epochs_run"] == 4
+
+
 def test_a_trial_that_runs_out_of_gpu_memory_is_pruned_not_fatal(tmp_path, monkeypatch) -> None:
     calls = []
 
