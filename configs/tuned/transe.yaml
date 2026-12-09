@@ -1,0 +1,7 @@
+# Best of 20 Optuna trials (scripts/tune.py): validation MRR 0.0669. Written 2026-12-09.
+base: ../baselines/transe.yaml
+train:
+  lr: 0.010324104223879091
+  batch_size: 65536
+embedding:
+  margin: 1.7430660033232974

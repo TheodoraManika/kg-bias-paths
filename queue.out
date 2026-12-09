@@ -1,0 +1,42 @@
+6 lines; logs and summary in /home/theodora/Documents/kg-bias-paths/runs/queue/2026-12-07_12-14-58
+[5] success in 21 min
+[6] success in 34 min
+[7] success in 14 min
+[10] success in 81.9 s
+[11] success in 8 min
+[12] skipped: smoke test failed (exit 1: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 15.47 GiB of which 62.19 MiB is free. Process 969082 has 22.47 MiB memory in use. Including non-PyTorch memory, this process has 14.71 GiB memory in use. Of the allocated memory 13.84 GiB is allocated by PyTorch, and 730.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf))
+# Overnight queue: 6 lines, 5 succeeded, 1 skipped (79 min in total)
+
+| # | command | status | time | test MRR | test Hits@10 | run folder |
+|---|---|---|---|---|---|---|
+| 5 | `--config configs/tuned/rgcn_transe.yaml --set seed=1` | success | 21 min | 0.2735 | 0.5141 | runs/2026-12-07_12-15-47_rgcn_transe_1 |
+| 6 | `--config configs/tuned/rgcn_transe.yaml --set seed=2` | success | 34 min | 0.2859 | 0.5293 | runs/2026-12-07_12-37-16_rgcn_transe_2 |
+| 7 | `--config configs/tuned/rgcn_transe.yaml --set seed=3` | success | 14 min | 0.2642 | 0.5022 | runs/2026-12-07_13-12-20_rgcn_transe_3 |
+| 10 | `--config configs/tuned/rgcn_transe.yaml --set name=rgcn_transe_depth0 --set encoder.num_layers=0 --set "train.num_neighbors=[]"` | success | 81.9 s | 0.0548 | 0.1462 | runs/2026-12-07_13-26-44_rgcn_transe_depth0_2 |
+| 11 | `--config configs/tuned/rgcn_transe.yaml --set name=rgcn_transe_depth1 --set encoder.num_layers=1 --set "train.num_neighbors=[10]"` | success | 8 min | 0.2178 | 0.4616 | runs/2026-12-07_13-28-51_rgcn_transe_depth1_2 |
+| 12 | `--config configs/tuned/rgcn_transe.yaml --set name=rgcn_transe_depth3 --set encoder.num_layers=3 --set "train.num_neighbors=[10, 10, 10]"` | skipped | 45.2 s | N/A | N/A | N/A |
+
+## What went wrong
+
+### 12: `--config configs/tuned/rgcn_transe.yaml --set name=rgcn_transe_depth3 --set encoder.num_layers=3 --set "train.num_neighbors=[10, 10, 10]"` (skipped)
+smoke test failed (exit 1: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 15.47 GiB of which 62.19 MiB is free. Process 969082 has 22.47 MiB memory in use. Including non-PyTorch memory, this process has 14.71 GiB memory in use. Of the allocated memory 13.84 GiB is allocated by PyTorch, and 730.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf))
+```
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/theodora/Documents/kg-bias-paths/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/theodora/Documents/kg-bias-paths/src/fairkg/models/encoders.py", line 42, in forward
+    x = layer(x, edge_index, edge_type)
+  File "/home/theodora/Documents/kg-bias-paths/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/theodora/Documents/kg-bias-paths/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/theodora/Documents/kg-bias-paths/.venv/lib/python3.14/site-packages/torch_geometric/nn/conv/rgcn_conv.py", line 270, in forward
+    out = out + (h @ weight[i])
+          ~~~~^~~~~~~~~~~~~~~~~
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 24.00 MiB. GPU 0 has a total capacity of 15.47 GiB of which 62.19 MiB is free. Process 969082 has 22.47 MiB memory in use. Including non-PyTorch memory, this process has 14.71 GiB memory in use. Of the allocated memory 13.84 GiB is allocated by PyTorch, and 730.00 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)
+```
+
+
+written /home/theodora/Documents/kg-bias-paths/runs/queue/2026-12-07_12-14-58/summary.md

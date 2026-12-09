@@ -1,0 +1,37 @@
+{
+  "best_value": 0.06692154368726642,
+  "best_trial": 5,
+  "best_params": {
+    "train.lr": 0.010324104223879091,
+    "embedding.margin": 1.7430660033232974,
+    "train.batch_size": 65536
+  },
+  "n_trials": 20,
+  "n_completed": 6,
+  "n_pruned": 14,
+  "subset": null,
+  "epochs_per_trial": 10,
+  "space": {
+    "train.lr": {
+      "type": "float",
+      "low": 0.001,
+      "high": 0.05,
+      "log": true
+    },
+    "embedding.margin": {
+      "type": "float",
+      "low": 0.5,
+      "high": 6.0
+    },
+    "train.batch_size": {
+      "type": "categorical",
+      "choices": [
+        4096,
+        16384,
+        65536
+      ]
+    }
+  },
+  "seed": 2,
+  "date": "2026-12-09"
+}
