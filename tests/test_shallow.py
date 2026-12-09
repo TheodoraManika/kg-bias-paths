@@ -128,6 +128,24 @@ def test_smoke_mode_runs_a_few_batches_under_its_own_name(run_folder) -> None:
     assert list((run_folder / "runs").glob("*_smoke_*"))
 
 
+def test_a_trial_that_runs_out_of_gpu_memory_is_pruned_not_fatal(tmp_path, monkeypatch) -> None:
+    calls = []
+
+    def fit_that_runs_out_of_memory(*args, **kwargs):
+        calls.append(1)
+        raise torch.OutOfMemoryError("CUDA out of memory")
+
+    monkeypatch.setattr(shallow, "fit", fit_that_runs_out_of_memory)
+    config = toy_config()
+    config["tuning"]["space"] = {
+        "train.lr": {"type": "float", "low": 0.01, "high": 0.1, "log": True}
+    }
+    # the search goes on after the first OOM; only the final "nothing to write" error is left
+    with pytest.raises(RuntimeError, match="no trial finished"):
+        shallow.tune(config, toy_data(), tmp_path / "t.yaml", n_trials=2)
+    assert len(calls) == 2
+
+
 def test_tuning_writes_the_best_settings_and_never_evaluates_the_test_set(tmp_path) -> None:
     config = toy_config()
     config["tuning"].update(epochs=4, n_trials=3)

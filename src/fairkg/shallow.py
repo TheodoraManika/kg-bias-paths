@@ -12,6 +12,7 @@ validation MRR, kept for the fairness analysis.
 
 import copy
 import dataclasses
+import gc
 import json
 import tempfile
 import time
@@ -251,8 +252,17 @@ def tune(
             if trial.should_prune():
                 raise optuna.TrialPruned()
 
-        with tempfile.TemporaryDirectory() as folder:
-            metrics = fit(trial_config, data, Path(folder), on_eval=on_eval, evaluate_test=False)
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                metrics = fit(
+                    trial_config, data, Path(folder), on_eval=on_eval, evaluate_test=False
+                )
+        except torch.OutOfMemoryError:  # a setting too big for the GPU is a bad trial, not a crash
+            raise optuna.TrialPruned() from None
+        finally:
+            gc.collect()  # the finished trial's model and optimizer states must not pile up
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
         return metrics["best_val_mrr"]
 
     study.optimize(objective, n_trials=budget)
