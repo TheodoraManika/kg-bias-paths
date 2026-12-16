@@ -1,0 +1,220 @@
+scope,by,group,people_n,people_weighted,share_of_people,award_holders_n,award_holders_weighted,award_rate,p166_facts_weighted,approx_test_triples,note
+sample,gender,female,36635,256961.0,0.171403,17326.0,17326.0,0.067427,26986.0,,
+sample,gender,male,160911,1239751.0,0.82696,80901.0,80901.0,0.065256,142908.0,,
+sample,gender,multi_valued,254,254.0,0.000169,20.0,20.0,0.07874,30.0,,
+sample,gender,other_value,1184,1184.0,0.00079,57.0,57.0,0.048142,77.0,,
+sample,gender,missing,1016,1016.0,0.000678,7.0,7.0,0.00689,8.0,,
+sample,region_single,002,5129,43685.0,0.02914,893.0,893.0,0.020442,1233.0,,
+sample,region_single,009,7517,58203.0,0.038824,3077.0,3077.0,0.052867,4117.0,,
+sample,region_single,019,65408,471791.0,0.314702,34513.0,34513.0,0.073153,56843.0,,
+sample,region_single,142,19258,156892.0,0.104653,8920.0,8920.0,0.056854,13139.0,,
+sample,region_single,150,74848,518366.0,0.34577,41682.0,41682.0,0.08041,79476.0,,
+sample,region_single,multiple,6125,26444.0,0.017639,3583.0,3583.0,0.135494,7944.0,,
+sample,region_single,no_region,21715,223785.0,0.149273,5643.0,5643.0,0.025216,7257.0,,
+sample,region_any,(more than one region),6125,26444.0,0.017639,3583.0,3583.0,0.135494,7944.0,,subset of the rows above: these people are counted in each of their regions
+sample,region_any,002,5889,48345.904694,0.032249,1159.0,1159.0,0.023973,1716.0,,overlapping: a person with several regions is counted in each of them
+sample,region_any,009,8138,61477.848559,0.041008,3367.0,3367.0,0.054768,4664.0,,overlapping: a person with several regions is counted in each of them
+sample,region_any,019,69124,486897.328137,0.324779,36787.0,36787.0,0.075554,61944.0,,overlapping: a person with several regions is counted in each of them
+sample,region_any,142,21425,165127.946746,0.110147,10288.0,10288.0,0.062303,16301.0,,overlapping: a person with several regions is counted in each of them
+sample,region_any,150,79930,540353.002747,0.360436,44714.0,44714.0,0.08275,86262.0,,overlapping: a person with several regions is counted in each of them
+sample,region_any,no_region,21715,223785.0,0.149273,5643.0,5643.0,0.025216,7257.0,,overlapping: a person with several regions is counted in each of them
+sample,gender_x_region,female|002,2000,7709.0,0.005142,220.0,220.0,0.028538,284.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,female|009,2000,11843.0,0.0079,662.0,662.0,0.055898,885.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,female|019,12881,87187.0,0.058157,7372.0,7372.0,0.084554,10989.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,female|142,3985,32927.0,0.021964,1840.0,1840.0,0.055881,2535.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,female|150,11107,82921.0,0.055311,5783.0,5783.0,0.069741,9871.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,female|multiple,2000,5341.0,0.003563,742.0,742.0,0.138925,1498.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,female|no_region,2662,29033.0,0.019366,707.0,707.0,0.024352,924.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|002,3106,35953.0,0.023982,671.0,671.0,0.018663,947.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|009,5452,46295.0,0.030881,2413.0,2413.0,0.052122,3230.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|019,51728,383805.0,0.256012,27102.0,27102.0,0.070614,45800.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|142,15126,123818.0,0.082591,7067.0,7067.0,0.057076,10587.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|150,63449,435153.0,0.290263,35883.0,35883.0,0.082461,69580.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|multiple,4094,21072.0,0.014056,2836.0,2836.0,0.134586,6439.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,male|no_region,17956,193655.0,0.129175,4929.0,4929.0,0.025452,6325.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,missing|002,3,3.0,2e-06,0.0,0.0,0.0,0.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,missing|019,17,17.0,1.1e-05,0.0,0.0,0.0,0.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,missing|142,11,11.0,7e-06,1.0,1.0,0.090909,1.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,missing|150,8,8.0,5e-06,0.0,0.0,0.0,0.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,missing|no_region,977,977.0,0.000652,6.0,6.0,0.006141,7.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|002,5,5.0,3e-06,0.0,0.0,0.0,0.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|009,12,12.0,8e-06,1.0,1.0,0.083333,1.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|019,114,114.0,7.6e-05,7.0,7.0,0.061404,10.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|142,42,42.0,2.8e-05,7.0,7.0,0.166667,11.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|150,46,46.0,3.1e-05,4.0,4.0,0.086957,7.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|multiple,4,4.0,3e-06,0.0,0.0,0.0,0.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,multi_valued|no_region,31,31.0,2.1e-05,1.0,1.0,0.032258,1.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|002,15,15.0,1e-05,2.0,2.0,0.133333,2.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|009,53,53.0,3.5e-05,1.0,1.0,0.018868,1.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|019,668,668.0,0.000446,32.0,32.0,0.047904,44.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|142,94,94.0,6.3e-05,5.0,5.0,0.053191,5.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|150,238,238.0,0.000159,12.0,12.0,0.05042,18.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|multiple,27,27.0,1.8e-05,5.0,5.0,0.185185,7.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+sample,gender_x_region,other_value|no_region,89,89.0,5.9e-05,0.0,0.0,0.0,0.0,,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender,female,256961,256961.0,0.171403,17326.0,17326.0,0.067427,26986.0,,
+full_graph,gender,male,1239751,1239751.0,0.82696,80901.0,80901.0,0.065256,142908.0,,
+full_graph,gender,multi_valued,254,254.0,0.000169,20.0,20.0,0.07874,30.0,,
+full_graph,gender,other_value,1184,1184.0,0.00079,57.0,57.0,0.048142,77.0,,
+full_graph,gender,missing,1016,1016.0,0.000678,7.0,7.0,0.00689,8.0,,
+full_graph,region_single,002,43685,43685.0,0.02914,893.0,893.0,0.020442,1233.0,,
+full_graph,region_single,009,58203,58203.0,0.038824,3077.0,3077.0,0.052867,4117.0,,
+full_graph,region_single,019,471791,471791.0,0.314702,34513.0,34513.0,0.073153,56843.0,,
+full_graph,region_single,142,156892,156892.0,0.104653,8920.0,8920.0,0.056854,13139.0,,
+full_graph,region_single,150,518366,518366.0,0.34577,41682.0,41682.0,0.08041,79476.0,,
+full_graph,region_single,multiple,26444,26444.0,0.017639,3583.0,3583.0,0.135494,7944.0,,
+full_graph,region_single,no_region,223785,223785.0,0.149273,5643.0,5643.0,0.025216,7257.0,,
+full_graph,region_any,(more than one region),26444,26444.0,0.017639,3583.0,3583.0,0.135494,7944.0,,subset of the rows above: these people are counted in each of their regions
+full_graph,region_any,002,48244,48244.0,0.032181,1159.0,1159.0,0.024024,1716.0,,overlapping: a person with several regions is counted in each of them
+full_graph,region_any,009,61359,61359.0,0.040929,3367.0,3367.0,0.054874,4664.0,,overlapping: a person with several regions is counted in each of them
+full_graph,region_any,019,486657,486657.0,0.324618,36787.0,36787.0,0.075591,61944.0,,overlapping: a person with several regions is counted in each of them
+full_graph,region_any,142,165515,165515.0,0.110405,10288.0,10288.0,0.062158,16301.0,,overlapping: a person with several regions is counted in each of them
+full_graph,region_any,150,540376,540376.0,0.360451,44714.0,44714.0,0.082746,86262.0,,overlapping: a person with several regions is counted in each of them
+full_graph,region_any,no_region,223785,223785.0,0.149273,5643.0,5643.0,0.025216,7257.0,,overlapping: a person with several regions is counted in each of them
+full_graph,gender_x_region,female|002,7709,7709.0,0.005142,220.0,220.0,0.028538,284.0,28.4,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,female|009,11843,11843.0,0.0079,662.0,662.0,0.055898,885.0,88.5,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,female|019,87187,87187.0,0.058157,7372.0,7372.0,0.084554,10989.0,1098.9,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,female|142,32927,32927.0,0.021964,1840.0,1840.0,0.055881,2535.0,253.5,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,female|150,82921,82921.0,0.055311,5783.0,5783.0,0.069741,9871.0,987.1,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,female|multiple,5341,5341.0,0.003563,742.0,742.0,0.138925,1498.0,149.8,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,female|no_region,29033,29033.0,0.019366,707.0,707.0,0.024352,924.0,92.4,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|002,35953,35953.0,0.023982,671.0,671.0,0.018663,947.0,94.7,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|009,46295,46295.0,0.030881,2413.0,2413.0,0.052122,3230.0,323.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|019,383805,383805.0,0.256012,27102.0,27102.0,0.070614,45800.0,4580.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|142,123818,123818.0,0.082591,7067.0,7067.0,0.057076,10587.0,1058.7,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|150,435153,435153.0,0.290263,35883.0,35883.0,0.082461,69580.0,6958.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|multiple,21072,21072.0,0.014056,2836.0,2836.0,0.134586,6439.0,643.9,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,male|no_region,193655,193655.0,0.129175,4929.0,4929.0,0.025452,6325.0,632.5,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,missing|002,3,3.0,2e-06,0.0,0.0,0.0,0.0,0.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,missing|019,17,17.0,1.1e-05,0.0,0.0,0.0,0.0,0.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,missing|142,11,11.0,7e-06,1.0,1.0,0.090909,1.0,0.1,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,missing|150,8,8.0,5e-06,0.0,0.0,0.0,0.0,0.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,missing|no_region,977,977.0,0.000652,6.0,6.0,0.006141,7.0,0.7,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|002,5,5.0,3e-06,0.0,0.0,0.0,0.0,0.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|009,12,12.0,8e-06,1.0,1.0,0.083333,1.0,0.1,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|019,114,114.0,7.6e-05,7.0,7.0,0.061404,10.0,1.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|142,42,42.0,2.8e-05,7.0,7.0,0.166667,11.0,1.1,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|150,46,46.0,3.1e-05,4.0,4.0,0.086957,7.0,0.7,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|multiple,4,4.0,3e-06,0.0,0.0,0.0,0.0,0.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,multi_valued|no_region,31,31.0,2.1e-05,1.0,1.0,0.032258,1.0,0.1,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|002,15,15.0,1e-05,2.0,2.0,0.133333,2.0,0.2,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|009,53,53.0,3.5e-05,1.0,1.0,0.018868,1.0,0.1,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|019,668,668.0,0.000446,32.0,32.0,0.047904,44.0,4.4,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|142,94,94.0,6.3e-05,5.0,5.0,0.053191,5.0,0.5,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|150,238,238.0,0.000159,12.0,12.0,0.05042,18.0,1.8,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|multiple,27,27.0,1.8e-05,5.0,5.0,0.185185,7.0,0.7,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,gender_x_region,other_value|no_region,89,89.0,5.9e-05,0.0,0.0,0.0,0.0,0.0,before merging small regions; approx_test_triples = test fraction x P166 facts
+full_graph,excluded,no_attributes,10469,10469.0,,,,,,,not in the 2026 attribute snapshot; not part of any group above
+full_graph,gender_qid,Q1052281 (trans woman),509,509.0,0.00034,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q48270 (non-binary),254,254.0,0.000169,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q2449503 (trans man),148,148.0,9.9e-05,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q121307100,32,32.0,2.1e-05,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q18116794,31,31.0,2.1e-05,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q121307094,19,19.0,1.3e-05,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q12964198,13,13.0,9e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q301702,11,11.0,7e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q138806923,10,10.0,7e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q15145779,9,9.0,6e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q138806924,9,9.0,6e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q15145778,8,8.0,5e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q505371,7,7.0,5e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q189125,7,7.0,5e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q27679766,4,4.0,3e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q44148,4,4.0,3e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q1097630,3,3.0,2e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q1399232,3,3.0,2e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q27679684,3,3.0,2e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q859614,3,3.0,2e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q43445,2,2.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q660882,2,2.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q17148251,2,2.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,3a899af93d6b92a47e9a46ae55b16eb8,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,194cef8b6b28be84e306b3275f541803,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,488ef456e42139a25431d9ed5f31df4d,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,9b33fde86f514fce5e47eca0574d8ca0,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,d200f052259ea92ad840faaaad82de2f,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,62c18b86d680e05133f0b83a4ebcfaac,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q56315990,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,fe5f148d708ec3e84409d281c8652503,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,5809d57bfc8997f55e3977aa8d2e95f0,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,135188d3dfcc68fb7da1e0f258ba9f0c,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,1e888e43214befbec6d138fd8515b2f6,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,1ac8fb5a6c800d399d18392d86a14c3f,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,3b06ba6d1283b66101b0526a6efcbb14,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,76ecdb355a81056e5f6abfb958fa821c,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,12046f969633dd017105c85de743544d,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,bd4075f489014c5df6e7721abc1d6c1b,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,10c962e033a65cf2974ae3dbe4fd4317,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,2863a0ecc8e8f93d8297fd14479533a9,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,403956d7e5c15ea42155fd7e9dba34e3,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,e5904c6356bbb2459daf37d6c969c37c,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q1289754,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q124637723,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,a380a036c0317fa5bcdb0f60a88f6284,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,71a262838265e3ab29085bbe7c3f848a,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,f3edd4db8f90f4ed31941c6ccb8b1973,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,37b8b8920a1b20d4a3213e84458b6418,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,b0f6950ab985a8fb218387d659d2a2d1,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,4cde4e3389f556aa6d711ad8642ae9d7,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,1c543b791cd801677a1363e7e2f57064,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,7c89701a1268664ad77df1a52dc894da,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,d25cd3ee5a6b81342c717d75c76c630b,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,a21bb9007ee2588fa69b75d97482d037,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,4b1c42522766d9e5473f7c78a447c0d8,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,bd1c50c2aeb9280517105b9826cc09ec,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,14ba8e70de537f1068bd53177156995d,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,be357a61dfeec706fd7dc31061c73027,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q48796147,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,7970cf134be9a6fe332b621553233585,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,484f6b9be8308491765a2c1824a30a98,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,c3b86b270dd03d003c14ac5c752d8b72,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,161911c349b47d8a12eb74c581dc9ce4,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,3504ea3da5a82ce44e048261556e4449,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,e0f546d25aefc4191566bdf1a03eab22,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,44f6ca1c94b9e56829101e03931bdb8e,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,bc9c9e19e45366e52b4f9361ffe6bde6,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,9f05f8efde33f2b92e832444b8685f97,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,c1a57ff65c0b73d6b874d68a60ff07a9,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,1619e0f9e77ea6eab3d7055913d89d23,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,2aeff84e1fbddb97dac49ef7d7219b80,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,44903504e7b6a2b8b992e472f1aa230e,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,4d0500719cb05cba1bdd2f9a55659502,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,88ff002f22b83c76469607b416a967f3,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,7e43f353a7715a13a352e16ce2bc7b5f,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,5cfe26eb19f9b11b3a8ec9a5bfd0fe74,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q93954933,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,2b2cf8b7ff70be8af45fa81c52dc8770,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,4d268e0375c837a4f70d0b96d3e789fc,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,ac00f0e6cee385a24fb520c22ad17d2a,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,d39af41a46f054f8f4e24dcae0730ce3,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,0712771a96c76096f2266a72a1045400,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,651a154739eff877409e387ac16b9bd0,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,032588114e00b18dbfcfeb4089cd9a9d,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,6a08a58632e111386b21ca16265d3ddc,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,3cc7f0d2bca6786178fdf4522afa02cc,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,c20ca3887baf5f1b2f873aabd1fd32d5,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,54661123e485e0c58386e244f945191b,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,1109eef239740fb424f80a628d116988,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,4457e80eb25adac9d92d0a98301bbf2c,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,aab58418b57cac59cc93cbbe310de10b,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q746411,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,c2bd2754d8bffb38365aac2ce1bce273,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,ded747165331a0cacfbed022dd4d6c68,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,5db8fe7cac2983f336d26715436a464f,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,b97721cd522d7f3e608b0f54a1025a8f,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,566a2d26554302220aabc930b8fd209e,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,902d22847488d2cfb9c50708b6580d49,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q96000630,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,1692264d39630ec0cc7a2d2aa056888a,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,f18c77b96b1789856edbcff5f107e4ab,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,ffa60c2c06961a3f35e93bb9ff97afaf,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,775de7a736d5cb39fe8cfe160b1d260b,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,457293ce2b71aef903521fb5a1d97cb6,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,73e54ff9610a91d9da0286977a947093,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,f1f9cf0a40319f465bcd47ffed0037d7,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,e0dfc08dc8f8cc175785f13952a27d5c,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,18e42f5013e79fd348b1e64c00ac8892,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,9f152688cbcc5eebb6388d6919cb18c7,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,Q3277905,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,f682e57510aeaf1f898542eaa56c3510,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,f8613aca9cb0eb22a2ea6cc5d8eeeb26,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"
+full_graph,gender_qid,f54a3664c9cc1d5f4a2537aceff2006d,1,1.0,1e-06,,,,,,"exact P21 value, from script 02; not available for the sample"

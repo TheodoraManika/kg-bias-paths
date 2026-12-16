@@ -1,0 +1,24 @@
+level,group,gender,region,pool_triples,train_triples,val_triples,test_triples,min_required,decision,reason,split_status,agrees_with_split,people_full,people_sample_weighted,award_holders_full
+gender,female,female,all,26986,21590,2698,2698,200,compare_directly,"analysed gender with 2,698 test triples",,,256961.0,256961.0,17326.0
+gender,male,male,all,142908,114328,14290,14290,200,compare_directly,"analysed gender with 14,290 test triples",,,1239751.0,1239751.0,80901.0
+gender,other,other,all,115,93,11,11,200,descriptive_only,"not a compared gender; all other P21 values together have 11 test triples, minimum 200",,,2454.0,2454.0,84.0
+region,002+009+142,all,002+009+142,18489,14793,1848,1848,200,compare_directly,"every analysed gender has at least 200 test triples (male 1,476 / female 370)",,,258780.0,258780.0,12890.0
+region,019,all,019,56843,45475,5684,5684,200,compare_directly,"every analysed gender has at least 200 test triples (male 4,580 / female 1,099)",,,471791.0,471791.0,34513.0
+region,150,all,150,79476,63582,7947,7947,200,compare_directly,"every analysed gender has at least 200 test triples (male 6,958 / female 987)",,,518366.0,518366.0,41682.0
+region,multiple,all,multiple,7944,6354,795,795,200,descriptive_only,not a geographic region (people with several or no region); test triples: male 644 / female 150,,,26444.0,26444.0,3583.0
+region,no_region,all,no_region,7257,5807,725,725,200,descriptive_only,not a geographic region (people with several or no region); test triples: male 632 / female 92,,,223785.0,223785.0,5643.0
+gender_x_region,female|002+009+142,female,002+009+142,3704,2964,370,370,200,compare_directly,370 test triples (minimum 200),ok,True,52479.0,52479.0,2722.0
+gender_x_region,female|019,female,019,10989,8791,1099,1099,200,compare_directly,"1,099 test triples (minimum 200)",ok,True,87187.0,87187.0,7372.0
+gender_x_region,female|150,female,150,9871,7897,987,987,200,compare_directly,987 test triples (minimum 200),ok,True,82921.0,82921.0,5783.0
+gender_x_region,female|multiple,female,multiple,1498,1198,150,150,200,descriptive_only,not a geographic region; only 150 test triples (minimum 200),descriptive_only,True,5341.0,5341.0,742.0
+gender_x_region,female|no_region,female,no_region,924,740,92,92,200,descriptive_only,not a geographic region; only 92 test triples (minimum 200),descriptive_only,True,29033.0,29033.0,707.0
+gender_x_region,male|002+009+142,male,002+009+142,14764,11812,1476,1476,200,compare_directly,"1,476 test triples (minimum 200)",ok,True,206066.0,206066.0,10151.0
+gender_x_region,male|019,male,019,45800,36640,4580,4580,200,compare_directly,"4,580 test triples (minimum 200)",ok,True,383805.0,383805.0,27102.0
+gender_x_region,male|150,male,150,69580,55664,6958,6958,200,compare_directly,"6,958 test triples (minimum 200)",ok,True,435153.0,435153.0,35883.0
+gender_x_region,male|multiple,male,multiple,6439,5151,644,644,200,descriptive_only,not a geographic region,ok_not_required,True,21072.0,21072.0,2836.0
+gender_x_region,male|no_region,male,no_region,6325,5061,632,632,200,descriptive_only,not a geographic region,ok_not_required,True,193655.0,193655.0,4929.0
+gender_x_region,other|002+009+142,other,002+009+142,21,17,2,2,200,descriptive_only,gender is not one of the compared genders; only 2 test triples (minimum 200),descriptive_only,True,235.0,235.0,17.0
+gender_x_region,other|019,other,019,54,44,5,5,200,descriptive_only,gender is not one of the compared genders; only 5 test triples (minimum 200),descriptive_only,True,799.0,799.0,39.0
+gender_x_region,other|150,other,150,25,21,2,2,200,descriptive_only,gender is not one of the compared genders; only 2 test triples (minimum 200),descriptive_only,True,292.0,292.0,16.0
+gender_x_region,other|multiple,other,multiple,7,5,1,1,200,descriptive_only,gender is not one of the compared genders; not a geographic region; only 1 test triples (minimum 200),descriptive_only,True,31.0,31.0,5.0
+gender_x_region,other|no_region,other,no_region,8,6,1,1,200,descriptive_only,gender is not one of the compared genders; not a geographic region; only 1 test triples (minimum 200),descriptive_only,True,1097.0,1097.0,7.0

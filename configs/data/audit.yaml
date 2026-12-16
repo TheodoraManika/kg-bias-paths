@@ -1,0 +1,27 @@
+# Settings for the group-size audit (issue #29), read by scripts/05_data_audit.py.
+
+# Where the people / covariates files and their column names are described (not repeated here).
+sampling_config: configs/data/sampling.yaml
+
+# The frozen split whose test triples decide which groups are compared directly. The sample the
+# split was built from (written in its manifest.json) is the sample that is audited.
+split_dir: data/splits/p166_v1_seed42
+sample: null          # or a path to another sample parquet; null = the sample named in the manifest
+
+# Exact P21 values other than male/female, counted by script 02 (full graph only).
+other_gender_values: docs/data_audit/people_other_gender_values.csv
+
+# Readable names for the exact values (docs/definitions.md, section 3.1). Unknown values keep their QID.
+gender_qid_names:
+  Q48270: non-binary
+  Q1052281: trans woman
+  Q2449503: trans man
+
+# Used only to record which attribute snapshot the counts come from.
+regions_config: configs/data/regions.yaml
+
+output:
+  group_sizes: reports/tables/group_sizes.csv
+  group_decision: reports/tables/group_decision.csv
+  decision_text: reports/tables/group_decision.md
+  run_log: reports/tables/group_audit_run.json
