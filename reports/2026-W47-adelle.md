@@ -204,3 +204,6 @@ Built the group index: gender, region, training-graph degree and a degree bucket
 Saved everything to `data/cache/eval_p166_v1_seed42/` as small `.npy` files plus a manifest.
 Checked that the cache loads in under 10 s and that the group counts match the split.
 Wrote tests on a small fake graph that compare each step to a slow loop version, and ran the script on fake data about the size of the real data. All tests passed.
+
+## 2026-12-16 - Compute group sizes/deciding groups to analyze
+We compare men and women overall, as there aren't enough multi-gendered/non-binary individuals. We specifically compare men and women inside Europe, the Americas and the merged Africa/Oceania/Asia region. We'll report how many people there are and how many test facts we have, but we're not going to compare those results.

@@ -1,0 +1,37 @@
+{
+  "people_total": 1509635,
+  "people_eligible": 1499166,
+  "people_without_attributes": 10469,
+  "people_with_a_p21_value": 1498150,
+  "gender_status_counts": {
+    "female": 256961,
+    "male": 1239751,
+    "multi_valued": 254,
+    "other_value": 1184,
+    "missing": 1016
+  },
+  "sampled_people": 200000,
+  "sample_weight_total": 1499166.0,
+  "min_test_per_group": 200,
+  "analysed_genders": [
+    "male",
+    "female"
+  ],
+  "region_map": {
+    "002": "002+009+142",
+    "009": "002+009+142",
+    "019": "019",
+    "142": "002+009+142",
+    "150": "150",
+    "multiple": "multiple",
+    "no_region": "no_region"
+  },
+  "assignment_rule": "male / female = the only P21 value is Q6581097 / Q6581072; several distinct values = multi_valued; any other single value = other_value; no value = missing (docs/definitions.md, section 3.2)",
+  "gender_qid_rows_add_up": true,
+  "decision_disagrees_with_split_status": 0,
+  "split": "p166_v1_seed42",
+  "split_created_utc": "2026-12-05T08:40:39+00:00",
+  "sample_file": "people_v1_sample_oversample_seed42_n200000_awardkept.parquet",
+  "attribute_snapshot": "attributes_2026-10-25.tsv",
+  "config": "configs/data/audit.yaml"
+}
